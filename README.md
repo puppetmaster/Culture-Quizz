@@ -4,7 +4,7 @@ Quiz familial en français où enfants, ados et adultes s'affrontent à armes é
 
 Site et téléchargement : <https://puppetmaster.github.io/Culture-Quizz/>
 
-- Français et anglais, une langue par personne si on veut : chacun lit ses questions dans sa langue, les autres suivent la traduction. Les textes sont dans `langues/`. Les modes voiture et voyage restent en français
+- Français, anglais, espagnol, portugais, allemand et norvégien, une langue par personne si on veut : chacun lit ses questions dans sa langue, les autres suivent la traduction. Les textes sont dans `langues/`. Les modes voiture et voyage restent en français
 - 1 038 questions, dont 449 difficiles, avec une bibliothèque pour en chercher, en ajouter ou en masquer
 - Quinze thèmes, au choix ou tirés au hasard : animaux, sciences, musique, films, jeux, sport, cuisine…
 - Sentier ou paroi, cinq jokers, 56 défis et des surprises entre les manches (désactivables)
