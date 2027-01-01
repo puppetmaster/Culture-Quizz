@@ -9,6 +9,7 @@ swap(/<link rel="stylesheet" href="https:\/\/fonts[^>]*>/, '<link rel="styleshee
 swap('<script src="questions.js">', '<script src="native.js"></script><script src="questions.js">');
 writeFileSync('www/index.html', h);
 for (const f of ['questions.js', 'voyage.js']) cpSync('../' + f, 'www/' + f);
+cpSync('../langues', 'www/langues', { recursive: true });
 let css = '';
 for (const [s, range] of [['latin-ext', 'U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20C0'], ['latin', 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212']]) {
   cpSync(`node_modules/@fontsource-variable/archivo/files/archivo-${s}-standard-normal.woff2`, `www/archivo-${s}.woff2`);
