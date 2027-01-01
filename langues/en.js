@@ -24,7 +24,7 @@ Manches => Rounds
 Chrono (sauf 4 à 6 ans) => Timer (not for ages 4 to 6)
 Questions, à chaque âge => Questions, for every age
 Thème de chaque question => Topic of each question
-Surprises et coups tordus => Surprises and dirty tricks
+Surprises et coups tordus => Surprises and sneaky tricks
 Sans => Off
 Avec => On
 Les deux => Both
@@ -131,7 +131,7 @@ Question finale, 4 étapes en jeu => Final question, worth 4 steps
 Manche {} sur {} => Round {} of {}
 À toi, {} ! => Your turn, {}!
 Choisis ta voie et joue ! => Choose your route and play!
-Le hasard a choisi le thème. => Chance has picked the topic.
+Le hasard a choisi le thème. => The topic was picked at random.
 Choisis ta voie, puis un thème. => Choose your route, then a topic.
 Choisis ton thème. => Choose your topic.
 Une étape de plus par bonne réponse. => One extra step for each right answer.
@@ -148,7 +148,7 @@ Paroi => Cliff
 , sans risque => , no risk
 , plus dur => , harder
 Corde : zéro chute => Rope: no fall
-Raté : −{} => Miss: −{}
+Raté : −{} => Wrong: −{}
 Thème mystère {} => Mystery topic {}
 Jouer => Play
 Sur qui ? À sa prochaine question, les réponses seront cachées sous la neige : choix à l'aveugle ! => Who's the target? On their next question, the answers will be hidden under the snow: a blind choice!
@@ -177,9 +177,9 @@ Défi du refuge => Mountain hut challenge
 {}, en scène ! => {}, you're on!
 Les autres votent : pouce levé ou pouce baissé ? => The others vote: thumbs up or thumbs down?
 Réussi : +2 => Success: +2
-Raté, mais bravo => Missed, but well done
+Raté, mais bravo => Not quite, but well done
 Autre défi => Another challenge
-On continue => Let's go on
+On continue => Let's carry on
 , par la paroi => , on the cliff
 La marmotte affirme : « {} » => The marmot claims: "{}"
 Les réponses sont sous la neige ! => The answers are under the snow!
@@ -194,7 +194,7 @@ On reste sur place. => You stay where you are.
 Bravo à vous deux ! => Well done, both of you!
 Bravo ! => Well done!
 On passe ! => Moving on!
-Raté, ce sera pour la prochaine ! => Missed! Better luck next time!
+Raté, ce sera pour la prochaine ! => Oops! Better luck next time!
 La bonne réponse : {} => The right answer: {}
 Continuer => Continue
 Qui vient t'aider ? => Who will help you?
@@ -280,7 +280,7 @@ Dis ton prénom à l'envers, puis présente-toi avec ce nouveau nom. => Say your
 Parle comme un robot jusqu'à ton prochain tour. => Talk like a robot until your next turn.
 Raconte une blague, même très mauvaise. => Tell a joke, even a terrible one.
 Trouve cinq mots qui riment avec « montagne ». => Find five words that rhyme with "snow".
-Imite un GPS de très mauvaise humeur. => Imitate a sat nav in a very bad mood.
+Imite un GPS de très mauvaise humeur. => Imitate a GPS in a very bad mood.
 Commente ton petit déjeuner à voix basse, comme un documentaire sur les animaux. => Describe your breakfast in a whisper, like a wildlife documentary.
 Parle de tes pieds comme si c'étaient deux grandes vedettes. => Talk about your feet as if they were two big celebrities.
 Invente le nom et le slogan d'un dentifrice goût raclette. => Invent the name and slogan of a cheese-flavoured toothpaste.
@@ -360,7 +360,7 @@ opurtamvfw2k|What do you taste food with?|👅 Your tongue|👂 Your ears|🦶 Y
 1xqnb7cn09c4a|How many eyes do you have?|2|1|4
 1753exb1sblwar|What is 2 + 1?|3|2|5
 1753ft81sbm01s|What is 2 + 2?|4|3|5
-1iburbe135jph2|What shape is a football (a soccer ball)?|⚪ Round|🔺 A triangle|🟥 A square
+1iburbe135jph2|What shape is a football (a soccer ball)?|⚪ Round|🔺 Triangular|🟥 Square
 uugqagq92jc8|How many sides does a triangle have?|3|4|2
 1lw9xxer15uxk|Which number comes just after 5?|6|4|8
 n2quku127jkg2|What is 3 + 1?|4|2|6
@@ -407,7 +407,7 @@ dmg58f1xfpfgr|Which of these is a musical instrument?|🎸 The guitar|🛏️ Th
 rnfqa412b7qxw|Which instrument has black and white keys?|🎹 The piano|🥁 The drum|🎺 The trumpet
 tph00014pdf8y|Which instrument do you blow into?|🎺 The trumpet|🥁 The drum|🎹 The piano
 v9toj79vbl2l|What do you do at the cinema?|🎬 Watch a film|🏊 Swim|🛏️ Sleep in a bed
-1mql1jl10cssrv|Which little orange fish does his dad look for all over the ocean?|🐠 Nemo|🐋 Willy|🦈 Bruce
+1mql1jl10cssrv|Which little orange fish gets lost, so his dad looks for him all over the ocean?|🐠 Nemo|🐋 Willy|🦈 Bruce
 1g7o8m91i16w6l|In "Frozen", what does Elsa make with her hands?|❄️ Ice|🔥 Fire|🍫 Chocolate
 q4etjl19txpwb|Who is Elsa's little sister?|👧 Anna|🧜 Ariel|👸 Cinderella
 kkwgdm5jgumq|What colour are the Minions?|🟡 Yellow|🔴 Red|🟢 Green
@@ -447,7 +447,7 @@ hdqpan1sorar3|Which fruit is long and yellow, and has to be peeled?|🍌 The ban
 1l85zo91yxobpb|How many legs does a spider have?|8|6|10|4||That is why a spider is not an insect: insects have 6.
 lylj5tllnoc3|What is the fastest land animal?|The cheetah|The lion|The horse|The ostrich||It can go faster than 100 km/h, but only over short distances.
 1hfhdfx1vkfxtd|What is a baby horse called?|A foal|A calf|A fawn|A kid
-1vi42eg9ktqh6|What is a baby frog called?|A tadpole|A fry|A caterpillar|A duckling
+1vi42eg9ktqh6|What is a baby frog called?|A tadpole|A cygnet|A caterpillar|A duckling
 1kfhm4t5din1v|Which of these animals is a mammal?|The dolphin|The shark|The tuna|The sardine||Dolphins breathe air and feed their young with milk.
 ms3pgn185x1mv|What is the biggest animal in the world?|The blue whale|The elephant|The giraffe|The great white shark
 1q0ukilpg7hq5|What does the giant panda mainly eat?|Bamboo|Fish|Honey|Insects
@@ -499,11 +499,11 @@ m9yj6k1fudtjm|In which country are the pyramids of Giza?|Egypt|Mexico|Greece|Ind
 10x0gf712gdv3|Which country is shaped like a boot?|Italy|Spain|Portugal|Sweden
 xewgju8mfe1s|What is the highest mountain in the world?|Mount Everest|Mont Blanc|Kilimanjaro|Mount Vesuvius||It is about 8,849 metres high.
 jul3fv139qqe5|Which language is spoken in Brazil?|Portuguese|Spanish|Brazilian|English
-1spkk7rh0ckwj|On which continent do wild kangaroos live?|Oceania|Africa|Europe|America
+1spkk7rh0ckwj|On which continent do wild kangaroos live?|Australia (Oceania)|Africa|Europe|South America
 nc3gnm1qp2vcc|What is the capital of Spain?|Madrid|Barcelona|Seville|Lisbon
 v5fqcd7pe8x7|What is the capital of Germany?|Berlin|Munich|Hamburg|Vienna
 1l48guq1lli2lu|Which river flows through Paris?|The Seine|The Loire|The Rhône|The Garonne
-v1c70ss3my6m|On which continent is Egypt?|Africa|America|Europe|Oceania
+v1c70ss3my6m|On which continent is Egypt?|Africa|South America|Europe|Oceania
 1lgaovt1a2mkl3|In which country is the Great Wall?|China|Japan|India|Thailand
 pvgqfin6373g|In which city is the Statue of Liberty?|New York|Los Angeles|London|Chicago||It was a gift from France to the United States.
 zs75dx1i14xm7|What are the colours of the Italian flag?|Green, white, red|Blue, white, red|Black, yellow, red|Green, yellow, blue
@@ -522,7 +522,7 @@ nlxej1x4ayjh|What is the capital of Belgium?|Brussels|Bruges|Liège|Antwerp
 1ljowmtpcipjd|What were the kings of ancient Egypt called?|Pharaohs|Emperors|Tsars|Sultans
 f88hxo1ipijce|Which famous tower opened in Paris in 1889?|The Eiffel Tower|The Montparnasse Tower|The Leaning Tower of Pisa|Big Ben
 c5zcfb1odsy87|Which prehistoric animal looked like a very hairy elephant?|The mammoth|The triceratops|The bison|The velociraptor
-wb3zz912pjkc9|Which writing did the ancient Egyptians use?|Hieroglyphs|The Latin alphabet|Runes|Braille
+wb3zz912pjkc9|Which kind of writing did the ancient Egyptians use?|Hieroglyphs|The Latin alphabet|Runes|Braille
 zzjtm51lgnz5d|Which heroine helped free the French city of Orléans in 1429?|Joan of Arc|Marie Curie|Eleanor of Aquitaine|Marie Antoinette
 zmbbrh10t4oq9|What does France celebrate on 14 July?|Its national day|The armistice of 1918|Labour Day|Epiphany
 573vcs1cuhbqo|What are Viking ships called?|Longships|Submarines|Ocean liners|Pedal boats
@@ -530,9 +530,9 @@ zmbbrh10t4oq9|What does France celebrate on 14 July?|Its national day|The armist
 1l60doz1xfgkg3|What were pharaohs placed in after being mummified?|A sarcophagus|A Viking ship|An amphora|A safe
 34bnk8lesooe|Which moving bridge protected the entrance to a castle?|The drawbridge|The suspension bridge|The viaduct|The footbridge
 jbozpw1t3nv6y|Which people from the North attacked by ship in the Middle Ages?|The Vikings|The Aztecs|The Egyptians|The Incas
-m2iztipbz8hw|What did people often write with before pens were invented?|A goose feather|A glue brush|A felt-tip pen|A sewing machine
+m2iztipbz8hw|What did people often write with before modern pens were invented?|A goose-feather quill|A glue brush|A felt-tip pen|A sewing machine
 1r6179k1n7y9ze|Which language did the Romans speak?|Latin|French|English|Russian
-1u8p972197dj3o|In what did a sheep, a rooster and a duck take to the sky in 1783?|A hot-air balloon|A plane|A rocket|An airship||It happened at Versailles, in front of King Louis XVI.
+1u8p972197dj3o|What carried a sheep, a rooster and a duck up into the sky in 1783?|A hot-air balloon|A plane|A rocket|An airship||It happened at Versailles, in front of King Louis XVI.
 7xu0j7k5ghud|Under which Paris monument is the Tomb of the Unknown Soldier?|The Arc de Triomphe|The Eiffel Tower|Notre-Dame|The Louvre
 1fjz3ux1cw9xjb|At which school does Harry Potter learn magic?|Hogwarts|Durmstrang|Beauxbatons|Narnia
 mbl380l00dmu|Who wrote "The Little Prince"?|Antoine de Saint-Exupéry|Jules Verne|Roald Dahl|Hergé
@@ -546,7 +546,7 @@ hm31ar1vvh6n1|In "The Jungle Book", what is the bear called?|Baloo|Bagheera|Kaa|
 1rgx70t1hvu03f|What are the three primary colours of paint taught at school?|Blue, red, yellow|Green, orange, purple|Black, white, grey|Pink, green, brown
 vuzg26195kcyq|What do you call a painting that shows a person's face?|A portrait|A landscape|A still life|A fresco
 1lhpm921p4xhm0|What is the Japanese art of paper folding called?|Origami|Kimono|Karaoke|Judo
-rabm65g338ub|On what does a painter mix the colours?|The palette|The easel|The frame|The chisel
+rabm65g338ub|What does a painter mix colours on?|The palette|The easel|The frame|The chisel
 m56cy61wuuois|Who makes statues?|A sculptor|A violin maker|A dancer|A singer
 v6qlecy8kho0|How many strings does a violin have?|4|6|5|8
 t42zmb32rzdv|How many strings does a classical guitar have?|6|4|5|8
@@ -562,7 +562,7 @@ xlm9phgppffn|In "Frozen", what animal is Sven?|A reindeer|A horse|A wolf|A dog
 1vw9sn0kuh6cu|What colour is Shrek the ogre?|Green|Blue|Red|Purple
 6l01v7aa0pwd|In "Inside Out", what colour is Anger?|Red|Blue|Yellow|Green
 7u53lcn495zq|Who is Asterix's best friend?|Obelix|Getafix|Cacofonix|Vitalstatistix
-x8b17citi3dg|What is Tintin's dog called?|Snowy|Dogmatix|Rantanplan|Fido
+x8b17citi3dg|What is Tintin's dog called?|Snowy|Dogmatix|Rin Tin Can|Fido
 1l2bck0f0lojs|Which Gaul carries menhirs around?|Obelix|Asterix|Getafix|Cacofonix
 1t8vu4j1mehh9z|Who is Mickey's girlfriend?|Minnie|Daisy|Clarabelle|Marguerite
 t9le621j99zd8|What animal is Donald?|A duck|A goose|A swan|A chicken
@@ -572,7 +572,7 @@ t9le621j99zd8|What animal is Donald?|A duck|A goose|A swan|A chicken
 k56atiqqaorq|In which city does the series "Miraculous" take place?|Paris|New York|London|Tokyo
 1t7a45y1qx2tsu|Which giant fruit does SpongeBob live in?|A pineapple|A watermelon|A coconut|A banana
 1mypsvntyysnx|How many squares are there on a chessboard?|64|100|32|81
-11hdmb34vuuw9|In which board game do you buy streets and hotels?|Monopoly|Cluedo|Ludo|Scrabble
+11hdmb34vuuw9|In which board game do you buy streets and hotels?|Monopoly|Cluedo (Clue)|Ludo|Scrabble
 6zap0wdj7u46|Which yellow Pokémon goes everywhere with Ash?|Pikachu|Bulbasaur|Charmander|Squirtle
 1e32bseybnhr2|What colour is Mario's cap?|Red|Green|Blue|Yellow
 81rwwopd1iva|In which video game do you build a world out of cube-shaped blocks?|Minecraft|Mario Kart|FIFA|Tetris
@@ -787,7 +787,7 @@ uegnttlahisf|What is 25 × 16?|400|350|420|450
 todiet1b45kl3|Which number logically follows 1, 1, 2, 3, 5, 8?|13|11|12|16
 otcgty1ba00le|What is three eighths of 80?|30|24|32|40
 nqh3eizj8z8w|What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Hamilton
-1347wzz15hblw1|Which strait separates Spain and Morocco?|Gibraltar|The Bosphorus|Messina|Hormuz
+1347wzz15hblw1|Which strait separates Spain and Morocco?|The Strait of Gibraltar|The Bosphorus|The Strait of Messina|The Strait of Hormuz
 1lavq131lj4qtb|What is the longest river in France?|The Loire|The Seine|The Rhône|The Garonne||It is just over 1,000 kilometres long.
 1tl2cyrctkggl|What is the capital of Kazakhstan?|Astana|Almaty|Tashkent|Bishkek
 767c061pbbbzc|In which country is the city of Timbuktu?|Mali|Niger|Senegal|Chad
@@ -843,16 +843,16 @@ qaesqvmb34hx|Which helmet-wearing French duo created the hit "One More Time"?|Da
 1uoqm0s1cgjrlc|Who plays Jack Dawson in the film "Titanic"?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp
 1isgwekr3rqdk|In which series do you find Ross, Rachel and Chandler?|Friends|Seinfeld|How I Met Your Mother|Beverly Hills, 90210
 1hjp1rs27q7s0|Which secret agent has the number 007?|James Bond|Jason Bourne|Ethan Hunt|Jack Bauer
-1452raqs5ltas|In which film does Marty McFly travel in a DeLorean?|Back to the Future|Terminator|Blade Runner|Total Recall
-1pkohbj1s9zatf|In "Game of Thrones", which animal is the emblem of the Stark family?|The wolf|The lion|The stag|The dragon
-1klqijwetj60o|Which French film of 2011 stars Omar Sy and François Cluzet?|The Intouchables|The Artist|Polisse|La Haine
+1452raqs5ltas|In which film does Marty McFly travel in a DeLorean?|Back to the Future|The Terminator|Blade Runner|Total Recall
+1pkohbj1s9zatf|In "Game of Thrones", which animal is the emblem of the Stark family?|The direwolf|The lion|The stag|The dragon
+1klqijwetj60o|Which French film of 2011 stars Omar Sy and François Cluzet?|The Intouchables (Untouchable)|The Artist|Polisse|La Haine
 w8kvfd1uibchb|Who created Tintin?|Hergé|André Franquin|Albert Uderzo|Morris
 49onac1wkp1rk|Who drew the first adventures of Asterix?|Albert Uderzo|Hergé|Peyo|Morris
 12vxbpr1xkrf77|Who created the Smurfs?|Peyo|Hergé|Marcel Gotlib|Jean Roba
 56a4rjporok9|How many letters does each player draw at the start of a game of Scrabble?|7|6|8|9
 1qcy2w51y03fyf|Which video game born in the Soviet Union is about fitting falling pieces together?|Tetris|Pac-Man|Pong|Space Invaders
-1ck2p1c7a9czi|In draughts on a 100-square board, how many pieces does each player start with?|20|12|16|24
-uo00k3r705fl|In which board game do you look for the culprit, the weapon and the room?|Cluedo|Risk|Monopoly|Scrabble
+1ck2p1c7a9czi|In draughts (checkers) on a 100-square board, how many pieces does each player start with?|20|12|16|24
+uo00k3r705fl|In which board game do you look for the culprit, the weapon and the room?|Cluedo (Clue)|Risk|Monopoly|Scrabble
 ky5qdsqpnhek|In which city is the Roland-Garros tournament played?|Paris|Nice|Lyon|Monte Carlo
 17uzfglvj6vcz|How many events are there in a decathlon?|10|7|12|5
 2qvl0g13lcmlc|In which year did France win its first men's football World Cup?|1998|1984|2000|2018
@@ -953,11 +953,11 @@ yllx2p1a1y325|What is a baby hare called?|A leveret|A kitten|A piglet|A fawn||A 
 n4bli91df9lpb|What do you call an animal that eats only plants?|A herbivore|A carnivore|An omnivore|An insectivore
 1syp321os1q9b|How do fish breathe under water?|With gills|With lungs|With their fins|With their scales
 1dgp9py1xdjmek|What is the largest fish in the world?|The whale shark|The great white shark|The swordfish|The tuna||The blue whale is bigger, but it is a mammal.
-17jo7jh1blxdjt|What is an elephant's call named?|Trumpeting|Roaring|Neighing|Bleating
+17jo7jh1blxdjt|What do you call the loud sound an elephant makes with its trunk?|Trumpeting|Roaring|Neighing|Bleating
 o9w2mntdqn7p|What is a baby deer called?|A fawn|A kid|A piglet|A leveret
 g0g4t3x9d95x|What is a male sheep called?|A ram|A billy goat|A bull|A gander
 azgp0bsd7emb|What do you call an animal that mostly eats meat?|A carnivore|A herbivore|A rodent|A ruminant
-19oy7l31vteulz|What is the smallest bird in the world?|A hummingbird|A sparrow|A tit|A robin
+19oy7l31vteulz|What is the smallest bird in the world?|A hummingbird|A sparrow|A wren|A robin
 1h8abqn1gd4gl3|About how long does a worker bee live in summer?|A few weeks|One day|5 years|20 years
 58u44lsj2uzn|Which of these animals is a crustacean?|The crab|The mussel|The sardine|The jellyfish
 4jsnty1lb4plw|What is a baby duck called?|A duckling|A chick|A gosling|A cuckoo
@@ -965,12 +965,12 @@ azgp0bsd7emb|What do you call an animal that mostly eats meat?|A carnivore|A her
 1smmt7m7mxh3u|At what temperature does water boil at sea level?|100 °C|50 °C|80 °C|200 °C
 nx1n9410v97fq|What do you call the change from liquid water to vapour?|Evaporation|Condensation|Melting|Freezing
 szp8ec18xcu4g|Which instrument is used to look at the stars?|The telescope|The microscope|The periscope|The stethoscope
-sfhz1eqlizh6|What makes a wind farm's turbines turn?|The wind|Oil|Coal|The tide
+sfhz1eqlizh6|What turns the huge blades of the tall white turbines you see on hills?|The wind|Oil|Coal|The tide
 vyupwm11523kq|What do you weigh things with?|Scales|A thermometer|A compass|A stopwatch
 1ms2gue6mm2fg|Which planet is closest to the Sun?|Mercury|Venus|Mars|Neptune
 tfxrjxg9yon3|How long does the Earth take to go around the Sun?|One year|One month|One day|One century
 6agpt4ddb9rg|Which is the biggest planet in the solar system?|Jupiter|Saturn|Earth|Neptune
-1dvncigijayaq|How long does the Earth take to spin once on itself?|About 24 hours|About one hour|About one month|About one year
+1dvncigijayaq|How long does the Earth take to spin once on its axis?|About 24 hours|About one hour|About one month|About one year
 10iqwxwc9lgos|What goes around the Earth?|The Moon|The Sun|Mars|Venus
 7la42u1vbnwa|How many teeth does an adult usually have, including wisdom teeth?|32|28|24|20
 1r69sb419w9kxy|What do you call the first teeth, which start to fall out at around six?|Milk teeth|Wisdom teeth|Permanent teeth|Tusks
@@ -1003,7 +1003,7 @@ w4fsb31pew0on|Which king of France was guillotined during the Revolution?|Louis 
 2tkwze1vpozuc|Which scientist developed a vaccine against rabies in 1885?|Louis Pasteur|Pierre Curie|Gustave Eiffel|Thomas Edison
 1w2hy221miarym|In Julius Caesar's time, what did the Romans call the land that is now France?|Gaul|Germania|Hispania|Helvetia
 138qgn819udpiq|Which stone did prehistoric people shape into tools?|Flint|Chalk|Slate|Coal
-1tc31v011qk9wy|In which palace did Louis XIV settle his court?|Versailles|Chambord|Chenonceau|Amboise
+1tc31v011qk9wy|In which palace did Louis XIV set up his court?|Versailles|Chambord|Chenonceau|Amboise
 1nqp1vf1usp3xt|How long was Louis XIV king of France?|72 years|20 years|45 years|10 years
 pby654o78cwu|Which ancient people of the Americas built Machu Picchu?|The Incas|The Vikings|The Gauls|The Romans
 1dv9orb1crcauf|What is the period when humans began to farm and raise animals called?|The Neolithic|The Palaeolithic|The Renaissance|Antiquity
@@ -1036,7 +1036,7 @@ gbj8pr1wiu8jh|Who is the great villain of "Star Wars" with the black helmet?|Dar
 1htbv6p104i76b|During which Mexican festival does the film "Coco" take place?|The Day of the Dead|Christmas|Carnival|Easter
 1ap9dbo1pfsgks|In which region of Gaul is Asterix's village?|Armorica|Provence|Alsace|Corsica
 1iv8zjpynrdij|What is SpongeBob's squirrel friend called?|Sandy|Pearl|Karen|Mrs Puff
-mnwomz1m8btb5|Which not-so-clever dog follows Lucky Luke on his adventures?|Rantanplan|Snowy|Dogmatix|Snoopy
+mnwomz1m8btb5|Which not-so-clever dog follows Lucky Luke on his adventures?|Rin Tin Can (Rantanplan)|Snowy|Dogmatix|Snoopy
 kw9pxidy9gau|What is Charlie Brown's dog called?|Snoopy|Scooby-Doo|Pluto|Snowy
 a9us311lrwodv|What is the first name of Parker, the boy who becomes Spider-Man?|Peter|Bruce|Clark|Tony
 16lc0gx1apm5il|In chess, which piece must you protect at all costs?|The king|The queen|The rook|The bishop
@@ -1050,7 +1050,7 @@ f9h3m7dc4mfj|How long is a rugby union match, without stoppages?|80 minutes|90 m
 t2uqp81jnahg2|In which sport do you use a foil?|Fencing|Archery|Golf|Horse riding
 1lvwd7s1b2w2uq|Which jersey does the best climber wear in the Tour de France?|The polka dot jersey|The green jersey|The yellow jersey|The white jersey
 16kijixlvhgch|How many finger holes does a classic bowling ball have?|3|1|2|5
-1sgklga2bc238|Which sport is played on a tatami mat?|Judo|Tennis|Rowing|Skiing
+1sgklga2bc238|Which sport is practised on a tatami mat?|Judo|Tennis|Rowing|Skiing
 16040m61es7qtg|Which cereal is couscous most often made from?|Durum wheat|Rye|Oats|Buckwheat
 1x9s54gtuyg3k|Which vegetable is sauerkraut made from?|Cabbage|Turnip|Leek|Endive
 9bbc25widymb|Which Italian cheese goes on a margherita pizza?|Mozzarella|Roquefort|Camembert|Comté
@@ -1075,7 +1075,7 @@ dznuc97jcffp|What is the chemical symbol for sodium?|Na|So|S|Sn||It comes from t
 uj3iih1xjpxuv|What is the unit of force?|The newton|The joule|The watt|The pascal
 2k6hji1scouuu|What is the chemical symbol for copper?|Cu|Co|Cr|Ca
 i5jjso1glfops|What is the unit of electric current?|The ampere|The volt|The ohm|The watt
-11veweqdzy7tm|In which galaxy is the solar system?|The Milky Way|Andromeda|The Triangulum|The Sombrero
+11veweqdzy7tm|In which galaxy is the solar system?|The Milky Way|The Andromeda Galaxy|The Triangulum Galaxy|The Sombrero Galaxy
 19pe7261whz3wq|Which gas do plants take from the air to make their sugars?|Carbon dioxide|Oxygen|Nitrogen|Hydrogen
 4ovrmn1wotztb|What is Jupiter's largest moon?|Ganymede|Europa|Io|Callisto
 1bjg5k09p5uig|Which planet spins almost on its side?|Uranus|Mars|Saturn|Mercury
@@ -1103,7 +1103,7 @@ o9reqpz1mdy|In which country is the ancient city of Petra?|Jordan|Egypt|Lebanon|
 5awxsybc6ttu|What is the capital of South Korea?|Seoul|Pyongyang|Busan|Tokyo
 xar6e8h07ngs|In which country is the Chernobyl power plant?|Ukraine|Russia|Belarus|Poland
 dapcme1il85iu|In which country is the temple of Angkor Wat?|Cambodia|Thailand|Vietnam|India
-4qwnj81k85gq0|Which strait separates France and England?|The Strait of Dover|Gibraltar|The Bosphorus|The Bering Strait
+4qwnj81k85gq0|Which strait separates France and England?|The Strait of Dover|The Strait of Gibraltar|The Bosphorus|The Bering Strait
 12kermxeqs6gb|What is the capital of Senegal?|Dakar|Bamako|Abidjan|Conakry
 v8s4jg1qbum4o|Which country has the largest population in South America?|Brazil|Argentina|Colombia|Peru
 1mimpihr8esvt|In which year did the Second World War begin in Europe?|1939|1936|1940|1941
@@ -1281,13 +1281,13 @@ hdv9a71758aov|Which country hosted the first football World Cup, in 1930?|Urugua
 1b2kdh4h63dis|Which Belgian cyclist is nicknamed "the Cannibal"?|Eddy Merckx|Tom Boonen|Roger De Vlaeminck|Philippe Gilbert
 110p5vm1usr22y|Which player scored two goals in the 1998 World Cup final?|Zinedine Zidane|Thierry Henry|Youri Djorkaeff|Lilian Thuram
 13qw2v51kyr9ht|Which Frenchwoman won the French Open in 2000?|Mary Pierce|Amélie Mauresmo|Marion Bartoli|Nathalie Tauziat
-173ws7p1ylcp97|How heavy is a competition pétanque ball?|650 to 800 g|300 to 400 g|1 to 1.2 kg|900 to 950 g
+173ws7p1ylcp97|How heavy is a competition pétanque boule?|650 to 800 g|300 to 400 g|1 to 1.2 kg|900 to 950 g
 1c63zvf14r8qkp|Which grape variety is Chablis made from?|Chardonnay|Sauvignon|Riesling|Chenin
 cg53hpo20cn|What is garam masala?|A spice mix|A flatbread|A green tea|A fragrant rice
 8nw92z12lxiut|Which sauce is a béchamel enriched with cheese?|Mornay|Soubise|Nantua|Gribiche
 rba1vs1egrcyk|Which region does Pouilly-Fuissé wine come from?|Burgundy|Alsace|Champagne|Provence
 54gv091dbv70n|What is the main ingredient of tahini?|Sesame|Chickpeas|Peanuts|Almonds
-1pedazu13zlfhs|What do you call slowly cooking meat in its own fat?|Confit|Blanching|Poaching|Searing
+1pedazu13zlfhs|What do you call slowly cooking meat in its own fat?|Making confit|Blanching|Poaching|Searing
 jz35i0z2hgwu|Which country does goulash come from?|Hungary|Poland|Austria|Romania
 `,propres:`
 N|petits|m|In the song, what twinkles up above the world so high?|⭐ A little star|🚗 A car|🧦 A sock
@@ -1300,7 +1300,7 @@ N|enfants|c|How many letters are there in the English alphabet?|26|24|25|28
 N|enfants|c|Which bear comes from Peru and loves marmalade?|Paddington|Baloo|Yogi|Winnie-the-Pooh
 N|enfants|m|In the song, what is falling down, my fair lady?|London Bridge|Big Ben|The Eiffel Tower|The castle
 N|enfants|g|What are the colours of the Union Jack, the British flag?|Red, white, blue|Green, white, red|Black, yellow, red|Blue, yellow, white
-N|enfants|h|What did people use before electric light to see at night?|Candles|Torches with batteries|Televisions|Headlights
+N|enfants|h|Before electric light, what did people use to see at night?|Candles|Torches with batteries|Televisions|Headlights
 N|ados|c|What does the idiom "it's raining cats and dogs" mean?|It is raining very hard|Pets are falling|It is about to snow|The weather is fine
 N|ados|c|What is the past tense of "to teach"?|Taught|Teached|Tought|Touch
 N|ados|c|Which word means the opposite of "ancient"?|Modern|Old|Huge|Antique
@@ -1315,12 +1315,12 @@ N|adultes|h|Who was the first president of the United States?|George Washington|
 N|adultes|p|Who played the title role in "Mary Poppins" in 1964?|Julie Andrews|Audrey Hepburn|Judy Garland|Grace Kelly
 N|adultes|j|In English-language Scrabble, how many points is the letter Q worth?|10|8|5|4||Only Q and Z are worth 10.
 N|adultes|u|What is the main ingredient of traditional Scottish porridge?|Oats|Barley|Rice|Wheat
-D|petits|m|In the lullaby, who had fleece as white as snow?|🐑 Mary's little lamb|🐻 The bear|🐈 The cat
+D|petits|m|In the nursery rhyme, whose fleece was white as snow?|🐑 Mary's little lamb|🐻 The bear|🐈 The cat
 D|petits|c|In the rhyme, what did the three little kittens lose?|🧤 Their mittens|🎩 Their hats|🔑 Their keys
 D|enfants|c|Which word is the plural of "mouse"?|Mice|Mouses|Meese|Mousse
 D|enfants|c|In "Alice's Adventures in Wonderland", which animal is always late?|The White Rabbit|The Cheshire Cat|The Dormouse|The March Hare
 D|enfants|h|In which ship did Francis Drake sail around the world?|The Golden Hind|The Mayflower|The Victory|The Titanic
-D|ados|c|What is a word that reads the same backwards, like "level"?|A palindrome|An anagram|A synonym|An acronym
+D|ados|c|What do you call a word that reads the same backwards, like "level"?|A palindrome|An anagram|A synonym|An acronym
 D|ados|c|Which Shakespeare play has the line "To be, or not to be"?|Hamlet|Macbeth|Othello|King Lear
 D|ados|h|Which document did King John seal in 1215?|Magna Carta|The Declaration of Independence|The Domesday Book|The Bill of Rights
 D|adultes|c|Who wrote "Ulysses", published in 1922?|James Joyce|Samuel Beckett|W. B. Yeats|Oscar Wilde

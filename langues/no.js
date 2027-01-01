@@ -5,7 +5,7 @@
 Sentier ou paroi ? => Sti eller fjellvegg?
 Par le sentier, une bonne réponse vaut 2 étapes. Par la paroi, elle en vaut 3, mais une erreur fait redescendre d'une étape. La question finale compte double. => På stien gir et riktig svar 2 steg. I fjellveggen gir det 3, men en feil sender deg ned et steg. Det siste spørsmålet teller dobbelt.
 Le sac à dos => Ryggsekken
-Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Fem hjelpemidler, ett av hvert per spill. Halvt-halvt tar bort gale svar. Duo ber en motspiller om hjelp og deler stegene. Bytt gir deg et annet spørsmål. Tauet hindrer et fall i fjellveggen. Snøballen tvinger noen på høyde med deg eller foran deg til å svare i blinde.
+Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Fem hjelpemidler, og hvert av dem kan brukes én gang per spill. 50/50 tar bort gale svar. Duo ber en motspiller om hjelp og deler stegene. Bytt gir deg et annet spørsmål. Tauet hindrer et fall i fjellveggen. Snøballen tvinger noen på høyde med deg eller foran deg til å svare i blinde.
 Les surprises => Overraskelsene
 Entre deux manches, la montagne s'en mêle : vent, verglas, brouillard, marmotte bavarde, ou défi à jouer devant tout le monde. Sans surprises, on joue le quiz tout simple. En voiture, tout se joue à la voix, sans défi ni écran pour la personne qui conduit. => Mellom to runder blander fjellet seg inn: vind, is, tåke, et skravlete murmeldyr eller en utfordring foran alle. Uten overraskelser spiller man en helt vanlig quiz. Bilmodus spilles med stemmen, bare på fransk.
 Pour les tout-petits => For de minste
@@ -76,7 +76,7 @@ Question => Spørsmål
 Bonne réponse => Riktig svar
 Mauvaise réponse => Galt svar
 Autre mauvaise réponse (facultatif) => Et galt svar til (valgfritt)
-Anecdote après la réponse (facultatif) => Visste du at, etter svaret (valgfritt)
+Anecdote après la réponse (facultatif) => «Visste du at …» etter svaret (valgfritt)
 Pour qui => For hvem
 Thème => Tema
 Enregistrer => Lagre
@@ -133,7 +133,7 @@ Manche {} sur {} => Runde {} av {}
 Choisis ta voie et joue ! => Velg vei og spill!
 Le hasard a choisi le thème. => Tilfeldighetene har valgt tema.
 Choisis ta voie, puis un thème. => Velg vei, og så et tema.
-Choisis ton thème. => Velg ditt tema.
+Choisis ton thème. => Velg et tema.
 Une étape de plus par bonne réponse. => Ett steg ekstra for hvert riktig svar.
 La paroi paie plus, mais glisse plus. => Fjellveggen gir mer, men er glattere.
 Thèmes cachés. => Skjulte temaer.
@@ -154,7 +154,7 @@ Jouer => Spill
 Sur qui ? À sa prochaine question, les réponses seront cachées sous la neige : choix à l'aveugle ! => Mot hvem? Ved neste spørsmål ligger svarene under snøen: Det blir å velge i blinde!
 M'encorder => Bruk tauet
 Boule de neige => Snøball
-Paf ! {} a de la neige plein les lunettes. => Pang! {} har snø over hele brillene.
+Paf ! {} a de la neige plein les lunettes. => Pang! {} har fått brillene fulle av snø.
 Paf ! {} ressemble à un bonhomme de neige. => Pang! {} ser ut som en snømann.
 Paf ! {} a un glaçon dans le cou. => Pang! {} har en istapp i nakken.
 Paf ! {} cherche encore d'où c'est venu. => Pang! {} lurer fortsatt på hvor den kom fra.
@@ -164,7 +164,7 @@ Vent dans le dos => Medvind
 Verglas sur la paroi => Is i fjellveggen
 Ça brille, c'est beau, ça glisse. Pendant cette manche, la paroi rapporte 4 étapes, mais une chute en coûte 2. => Det glitrer, det er vakkert, det er glatt. I denne runden gir fjellveggen 4 steg, men et fall koster 2.
 Brouillard => Tåke
-On ne voit plus ses propres chaussures. Pendant cette manche, les thèmes sont cachés : choisissez à l'aveugle. => Man ser ikke sine egne sko. I denne runden er temaene skjult: Velg i blinde.
+On ne voit plus ses propres chaussures. Pendant cette manche, les thèmes sont cachés : choisissez à l'aveugle. => Man ser ikke engang sine egne sko. I denne runden er temaene skjult: Velg i blinde.
 La marmotte sait tout => Murmeldyret vet alt
 Enfin, c'est elle qui le dit. Pendant cette manche, elle souffle une réponse à chaque question : vrai ou faux ? Une bonne réponse vaut 1 étape, 2 par la paroi. => Det sier det i hvert fall selv. I denne runden hvisker det et svar til hvert spørsmål: sant eller usant? Et riktig svar gir 1 steg, eller 2 i fjellveggen.
 Le télésiège est réparé ! => Stolheisen virker igjen!
@@ -198,7 +198,7 @@ Raté, ce sera pour la prochaine ! => Bom! Bedre lykke neste gang!
 La bonne réponse : {} => Det riktige svaret: {}
 Continuer => Fortsett
 Qui vient t'aider ? => Hvem hjelper deg?
-Moitié-moitié => Halvt-halvt
+Moitié-moitié => 50/50
 Moitié<span>-moitié</span> => 50/50
 Changer de question => Bytt spørsmål
 Changer<span> de question</span> => Bytt<span> spørsmål</span>
@@ -251,7 +251,7 @@ La réponse était sous l'autre caillou. => Svaret lå under den andre steinen.
 Un caillou dans la chaussure, sûrement. => Sikkert en stein i skoen.
 Et hop, sur les fesses ! => Hopp sann, rett på rumpa!
 Glissade artistique : 9 sur 10. => Kunstnerisk sklitur: 9 av 10.
-Descente express, sans supplément ! => Ekspress ned, uten tillegg!
+Descente express, sans supplément ! => Ekspresstur ned, helt gratis!
 Le caillou avait l'air solide, pourtant. => Den steinen så jo så solid ut.
 Toboggan improvisé ! => Improvisert sklie!
 Léo => Leo
@@ -389,7 +389,7 @@ pogjyuibwnj6|Hva tar vi på hendene når det er kaldt?|🧤 Votter|👟 Tøfler|
 1cvebfe171d7zk|Hva mister Askepott når hun løper fra ballet?|👠 Skoen|🎩 Hatten|☂️ Paraplyen
 130dvu316fzinr|Hvem vil spise Rødhette?|🐺 Ulven|🐰 Kaninen|🐻 Bjørnen
 149dbfmwgmuqs|Hvor mange små griser er det i eventyret?|3|2|7
-1on4yz2t56buk|Hvem kommer med gaver, rød drakt og hvitt skjegg?|🎅 Julenissen|🧜 Havfrua|🤖 Roboten
+1on4yz2t56buk|Hvem har rød drakt og hvitt skjegg og kommer med gaver?|🎅 Julenissen|🧜 Havfrua|🤖 Roboten
 1h7dphjt2fgo7|Hva vokser på Pinocchio når han lyver?|👃 Nesa|🦶 Føttene|👂 Ørene
 15dmglp1upr7nh|Hva flyr heksa på?|🧹 En sopelime|🛴 En sparkesykkel|🚲 En sykkel
 1qzlzukzod6vq|Hvilket hus i eventyret om de tre små grisene tåler ulven?|🧱 Det av murstein|🌾 Det av halm|🪵 Det av tre
@@ -410,15 +410,15 @@ v9toj79vbl2l|Hva gjør vi på kino?|🎬 Ser en film|🏊 Svømmer|🛏️ Sover
 1mql1jl10cssrv|Hvilken liten oransje fisk leter pappaen etter i hele havet?|🐠 Nemo|🐋 Willy|🦈 Bruce
 1g7o8m91i16w6l|Hva lager Elsa med hendene i «Frost»?|❄️ Is|🔥 Ild|🍫 Sjokolade
 q4etjl19txpwb|Hvem er lillesøsteren til Elsa?|👧 Anna|🧜 Ariel|👸 Askepott
-kkwgdm5jgumq|Hvilken farge har Minions?|🟡 Gule|🔴 Røde|🟢 Grønne
+kkwgdm5jgumq|Hvilken farge har Minions?|🟡 Gul|🔴 Rød|🟢 Grønn
 dlflov11saa0x|Hvilken farge har Peppa Gris?|🌸 Rosa|🟢 Grønn|🔵 Blå
 j3tzue174cxm|Hva slags dyr er Peppa?|🐷 En gris|🐱 En katt|🐰 En kanin
 1jrw4hsjuc6xy|Hvilke dyr er heltene i «Paw Patrol»?|🐶 Hunder|🐱 Katter|🐟 Fisker
 10ng8h81svicpc|Hva slags dyr er Mikke?|🐭 En mus|🐶 En hund|🐻 En bjørn
-1xorb6f1a3xfx1|Hvilken farge har smurfene?|🔵 Blå|🔴 Røde|🟡 Gule
+1xorb6f1a3xfx1|Hvilken farge har smurfene?|🔵 Blå|🔴 Rød|🟡 Gul
 1qa9utxe41q8n|Hva slags dyr er Ole Brumm, vennen til Nasse Nøff?|🐻 En bjørn|🐯 En tiger|🐴 Et esel
 1ugzb3g1gydml2|Hva har Spider-Man på ansiktet?|🕷️ En maske|🕶️ Briller|🎩 En hatt
-13w58yv1s51zqv|Hva gjør den som leter, først når vi leker gjemsel?|🔢 Teller|😴 Sover|🍰 Spiser
+13w58yv1s51zqv|Hva må den som skal lete, gjøre først når vi leker gjemsel?|🔢 Telle|😴 Sove|🍰 Spise
 1x6zo11wzvjal|Hvor mange sider har en vanlig terning?|6|2|10
 1vsk75o11yljia|Hvilke fargerike klosser bygger vi hus og borger med?|🧱 Lego|🧩 Puslespill|🎲 Terninger
 1ni78so1yf2dpu|Hvilket leketøy er en berømt dukke?|👱‍♀️ Barbie|🤖 Buzz Lightyear|🚗 Lynet McQueen
@@ -429,7 +429,7 @@ lo4c0d938ndx|Hvor mange hjul har en sykkel?|2|4|6
 17p1we318p0fg1|Hvor svømmer man?|🏊 I svømmehallen|📚 På biblioteket|🎬 På kino
 qvhgbi1vh674k|Hva har vi på hodet når vi sykler?|⛑️ En hjelm|👑 En krone|🧦 En sokk
 3rx6629af3u2|Hva har vi på oss når vi svømmer?|🩱 En badedrakt|🧥 En frakk|🥾 Støvler
-nxr62c1dfkzc4|Hvilken av disse er frukt eller bær?|🍓 Jordbæret|🥕 Gulrota|🧀 Osten
+nxr62c1dfkzc4|Hva er rødt og søtt og har små prikker utenpå?|🍓 Jordbæret|🥕 Gulrota|🧀 Osten
 t1rp3x5esuwb|Hvilken farge har en moden banan?|🟡 Gul|🔵 Blå|🟣 Lilla
 1khp2wy1cpievw|Hva spiser man suppe med?|🥄 En skje|🔪 En kniv|✏️ En blyant
 1qjff3k1ad19u4|Hvilken farge har et modent jordbær?|🔴 Rødt|🔵 Blått|⚫ Svart
@@ -452,7 +452,7 @@ lylj5tllnoc3|Hvilket landdyr er raskest?|Geparden|Løven|Hesten|Strutsen||Den ka
 ms3pgn185x1mv|Hvilket dyr er størst i verden?|Blåhvalen|Elefanten|Sjiraffen|Hvithaien
 1q0ukilpg7hq5|Hva spiser kjempepandaen mest av?|Bambus|Fisk|Honning|Insekter
 gxfu9e1342cu4|Hvilken fugl kan ikke fly?|Strutsen|Dua|Svanen|Måken
-17880p1g2e7nr|Hva heter hjortens hunn?|Hind (kolle)|Geit|Purke|Søye
+17880p1g2e7nr|Hva heter hjortens hunn?|Kolle|Geit|Purke|Søye
 1mm02pm1uqpdxk|Hvor bor moldvarpen?|Under jorda|I trærne|I vannet|I bikuber
 14cyiezf30uux|Hva gjør murmeldyret om vinteren?|Sover vintersøvn|Trekker sørover|Graver innsjøer|Legger egg
 1hwcj381jfr4ac|Hva heter huset til biene hos en birøkter?|Bikube|Hi|Kaninbur|Hule
@@ -477,7 +477,7 @@ gsd5tv7747ld|Hva trekker til seg jern?|En magnet|En svamp|Et speil|Et stearinlys
 sodeuyc10boo|Hva går jorda rundt?|Sola|Månen|Mars|Polarstjernen
 10klalsulbwo|Hvilken planet er kjent for de store ringene sine?|Saturn|Mars|Venus|Merkur
 1lvpvgt1u3mv5p|Hvor mange planeter er det i solsystemet?|8|7|9|10||Pluto har vært regnet som en dvergplanet siden 2006.
-7sw3joidctby|Hvilket tre får eikenøtter?|Eika|Grana|Bjørka|Epletreet
+7sw3joidctby|Hvilket tre får nøtter som ser ut som om de har en liten hatt på?|Eika|Grana|Bjørka|Epletreet
 mog79j1cyfgj1|Hvilket organ pumper blodet rundt i kroppen?|Hjertet|Hjernen|Magen|Leveren
 14y4fpm1iwq4nu|Hvilken sans bruker vi med huden?|Følesansen|Luktesansen|Smakssansen|Hørselen
 bmk2w1137w5eh|Hvilket organ tenker du med?|Hjernen|Leveren|Magen|Hjertet
@@ -515,7 +515,7 @@ nlxej1x4ayjh|Hva heter hovedstaden i Belgia?|Brussel|Brugge|Liège|Antwerpen
 13s86x7fkmt6l|Ved hvilket hav ligger Marseille og Nice?|Middelhavet|Den engelske kanal|Nordsjøen|Svartehavet
 1i425u612garsg|Hvilket land har et lønneblad på flagget?|Canada|Japan|Sveits|Brasil
 1h726u31j242qp|Hvilke farger har Japans flagg?|Hvitt og rødt|Blått og gult|Grønt og hvitt|Svart og rødt
-6d9ea31nxyydl|Hvor bodde borgherrene i middelalderen?|I borger|I igloer|I pyramider|I skyskrapere
+6d9ea31nxyydl|Hvor bodde mektige adelsmenn i middelalderen?|I borger|I igloer|I pyramider|I skyskrapere
 38ofu51uju1y9|Hvilken konge av Frankrike ble kalt Solkongen?|Ludvig 14.|Henrik 4.|Frans 1.|Ludvig 16.
 1rrlgmocjiza|Hvem malte i Lascaux-hulen i Frankrike?|Steinaldermennesker|Riddere|Romere|Sjørøvere
 1wjwdc4h785n4|Hvilket folk arrangerte gladiatorkamper på arenaen?|Romerne|Vikingene|Inkaene|Mayaene
@@ -525,7 +525,7 @@ c5zcfb1odsy87|Hvilket forhistorisk dyr lignet en veldig hårete elefant?|Mammute
 wb3zz912pjkc9|Hvilken skrift brukte de gamle egypterne?|Hieroglyfer|Det latinske alfabetet|Runer|Blindeskrift
 zzjtm51lgnz5d|Hvilken heltinne hjalp til med å befri byen Orléans i 1429?|Jeanne d'Arc|Marie Curie|Eleanor av Aquitaine|Marie Antoinette
 zmbbrh10t4oq9|Hva feires i Frankrike 14. juli?|Nasjonaldagen|Våpenhvilen i 1918|Arbeidernes dag|Helligtrekongersdag
-573vcs1cuhbqo|Hva kalles de lange, raske skipene til vikingene?|Langskip|Ubåter|Passasjerskip|Tråbåter
+573vcs1cuhbqo|Hva kalles de raske krigsfartøyene til vikingene?|Langskip|Ubåter|Passasjerskip|Tråbåter
 5kajlkmrr5vg|Hvilket våpen brukte en ridder til hest i turnering?|Lansen|Kanonen|Geværet|Bumerangen
 1l60doz1xfgkg3|Hvor la man faraoene etter at de var blitt mumier?|I en sarkofag|I et vikingskip|I en amfora|I en safe
 34bnk8lesooe|Hvilken bru som kunne heves, beskyttet inngangen til en borg?|Vindebrua|Hengebrua|Viadukten|Gangbrua
@@ -536,7 +536,7 @@ m2iztipbz8hw|Hva skrev man ofte med før kulepennen?|En gåsefjær|En limpensel|
 7xu0j7k5ghud|Under hvilket monument i Paris ligger Den ukjente soldats grav?|Triumfbuen|Eiffeltårnet|Notre-Dame|Louvre
 1fjz3ux1cw9xjb|På hvilken skole lærer Harry Potter trolldom?|Galtvort|Durmstrang|Beauxbatons|Narnia
 mbl380l00dmu|Hvem skrev «Den lille prinsen»?|Antoine de Saint-Exupéry|Jules Verne|Roald Dahl|Hergé
-1or3e5516gxyaf|Hvilken gutt vil ikke bli voksen og bor i Aldriland?|Peter Pan|Pinocchio|Mowgli|Aladdin
+1or3e5516gxyaf|Hvilken gutt vil ikke bli voksen, kan fly og er fiende med Kaptein Krok?|Peter Pan|Pinocchio|Mowgli|Aladdin
 ux0qy318iioml|Hvor bor ånden i «Aladdin»?|I en lampe|I en kiste|I et speil|I et teppe
 vrufhd168xd15|Hvor mange dverger bor sammen med Snøhvit?|7|6|8|5
 hm31ar1vvh6n1|Hva heter bjørnen i «Jungelboken»?|Baloo|Bagheera|Kaa|Akela
@@ -551,7 +551,7 @@ m56cy61wuuois|Hvem lager statuer?|Billedhuggeren|Fiolinmakeren|Danseren|Sangeren
 v6qlecy8kho0|Hvor mange strenger har en fiolin?|4|6|5|8
 t42zmb32rzdv|Hvor mange strenger har en klassisk gitar?|6|4|5|8
 3x3ez61chso44|Hvem leder musikerne med en taktstokk?|Dirigenten|Pianisten|Sangeren|Komponisten
-13hnb7o1rsdejo|Hvilket instrument består av trommer og cymbaler?|Trommesettet|Fiolinen|Trekkspillet|Harpa
+13hnb7o1rsdejo|Hvilket instrument spiller man med både stikker og fotpedaler?|Trommesettet|Fiolinen|Trekkspillet|Harpa
 1bzqy7gkdvdme|Hva heter en gruppe mennesker som synger sammen?|Et kor|Et korps|En sirkustrupp|En ballett
 5wex5j783orn|Hva heter faren til Simba i «Løvenes konge»?|Mufasa|Scar|Timon|Rafiki
 nztuig16t0jem|Hva heter snømannen i «Frost»?|Olaf|Svein|Kristoffer|Hans
@@ -597,11 +597,11 @@ vq2jqb1cb11jl|Hvilken melk lages roquefort-ost av?|Sauemelk|Kumelk|Geitemelk|Man
 cfhvio2ho88a|Hvor mange hjerter har en blekksprut?|3|1|2|8||To forsyner gjellene, og det tredje resten av kroppen.
 177cxqi10260lg|Hvilket pattedyr kan fly ved å slå med vingene?|Flaggermusa|Flygeekornet|Lemuren|Sukkerpungekornet||Flygeekornet bare glir gjennom lufta.
 sohsrq9mitea|Hvilket pattedyr legger egg?|Nebbdyret|Beltedyret|Beveren|Koalaen||Maurpiggsvinene er de eneste andre pattedyrene som gjør det.
-1671hf31637o1l|Hva kalles et dyr som spiser alt?|Alteter|Planteeter|Kjøtteter|Insekteter
+1671hf31637o1l|Hva kalles et dyr som spiser både planter og kjøtt?|Alteter|Planteeter|Kjøtteter|Insekteter
 6rsko81a7qjj4|Hvor mange kamre er magen til kua delt i?|4|2|3|6||Vom, nettmage, bladmage og løpe. Mange sier feilaktig at den har fire mager.
 1rh7eok1vig5jk|Hvilken farge har huden til isbjørnen under pelsen?|Svart|Hvit|Rosa|Brun
 qogb4p1rxui9b|Hvilket er verdens største kattedyr?|Tigeren|Løven|Jaguaren|Pumaen
-nx1x811jk0el1|Hva kalles en gruppe ulver?|En flokk|En sverm|En stim|Et kull
+nx1x811jk0el1|Hva kalles en gruppe ulver?|En flokk|En sverm|En stim|En koloni
 1eno4i08iyer8|Hvilket dyr har fingeravtrykk som ligner veldig på våre?|Koalaen|Katten|Kenguruen|Vaskebjørnen
 1i6fs6t9yizw9|Hvilken dyreklasse hører flaggermusa til?|Pattedyrene|Fuglene|Krypdyrene|Insektene
 r9sdxfbc13g9|Hvilken fugl kan fly baklengs?|Kolibrien|Ørnen|Spurven|Ugla
@@ -629,7 +629,7 @@ cbfwt29vvd74|Hva kalles forvandlingen fra rumpetroll til frosk?|Metamorfose|Vint
 cxohls1rpprfi|Hva måler Richters skala?|Styrken på et jordskjelv|Styrken på vinden|Temperaturen|Støyen
 1n46tr2zipgck|Hvilken er den tredje planeten fra sola?|Jorda|Mars|Venus|Merkur
 11utk7s11v4dy4|Hvilken er den lengste knokkelen i menneskekroppen?|Lårbeinet|Skinnebeinet|Overarmsbeinet|Spolebeinet
-1jy2z94edz0fk|Hvilket molekyl bærer arvestoffet vårt?|DNA|Hemoglobin|Glukose|Insulin
+1jy2z94edz0fk|Hvilket molekyl bærer arveinformasjonen vår?|DNA|Hemoglobin|Glukose|Insulin
 twzkk7ppphkf|Hvor mange kromosomer har en vanlig menneskecelle?|46|23|48|44
 2kihjouxdwnw|Hvilken del av øyet slipper inn lyset?|Pupillen|Øyelokket|Synsnerven|Øyenbrynet
 1azr4jo1g6108o|Hva er kvadratrota av 144?|12|14|11|16
@@ -728,7 +728,7 @@ ba6t6z1o04njl|Hvor ofte arrangeres sommer-OL?|Hvert 4. år|Hvert 2. år|Hvert 3.
 rsb3g8qt0ugq|Hvor mange spillere har et volleyballag på banen?|6|5|7|8
 pwo3b115oiczh|Hvor langt er et offisielt maratonløp?|42,195 km|40 km|45,5 km|38,195 km
 5l5xcwasfd4m|I hvilken idrett har franske Teddy Riner gjort det stort?|Judo|Boksing|Fekting|Svømming
-uzdaff54ikvx|Hvor mange poeng gir et skudd bak den lengste linja i basketball?|3|2|1|4
+uzdaff54ikvx|Hvor mange poeng får man når man skårer utenfor den store buen i basketball?|3|2|1|4
 uulwxg1xqhv1s|Hvilket land vant fotball-VM for menn i 2018?|Frankrike|Kroatia|Brasil|Tyskland
 12arrj1x4irxl|Hvilket underlag har banene på Roland Garros?|Grus|Gress|Betong|Teppe
 14sf75fzqes2r|Hvor mange spillere har et lag i rugby union på banen?|15|13|11|7
@@ -746,13 +746,11 @@ i61vxn65ri0t|Hvilken hval har en lang, vridd støttann?|Narhvalen|Hvithvalen|Spe
 1yd77da177n4o|Hvilket dyr er dødeligst for mennesker?|Myggen|Slangen|Haien|Flodhesten||På grunn av sykdommene den sprer, for eksempel malaria.
 1ko3ntswtrng2|Hvor lever jordsvinet?|I Afrika sør for Sahara|I Amazonas|I Sibir|På Tasmania
 u4namdw5x1oh|Hvilket insekt sprer sovesyke?|Tsetseflua|Tigermyggen|Loppa|Kleggen
-hady241te348w|Hva kalles et dyr som er aktivt om natta?|Nattaktivt|Dagaktivt|Flokkdyr|Stasjonært
-1hbokhy10jxekg|Hvilken lyd lager ravnen?|Den kraer|Den kvekker|Den mjauer|Den klukker
-17dq20p1gnimb5|Hva heter ungen til svanen?|Svaneunge|Gåsunge|Andunge|Kaninunge
-mkopcruzbmhx|Hvilken er verdens største gnager?|Kapivaren (flodsvinet)|Beveren|Piggsvinet|Beverrotta
+hady241te348w|Hva kalles et dyr som sover når det er lyst og er våkent når det er mørkt?|Nattaktivt|Dagaktivt|Flokkdyr|Stasjonært
+1hbokhy10jxekg|Hvilken lyd lager kråka?|Den kraer|Den kvekker|Den mjauer|Den klukker
+mkopcruzbmhx|Hvilken er verdens største gnager?|Flodsvinet|Beveren|Piggsvinet|Beverrotta
 11dmlowdrja2i|Hvor bygger murerbier reir?|I hulrom|I halmkuber|Under vann|I toppen av store trær
 lslgm6s3bfq|Hvilken fugl har svømmehud?|Anda|Falken|Dua|Høna
-1l6p8nmktcfrs|Hva heter ungen til ørna?|Ørnunge|Gåsunge|Glente|Harepus
 1nauxbsyz0ggc|Hva er atomnummeret til karbon?|6|8|12|14
 1l7uouzzilrrh|Hvem oppdaget penicillinet i 1928?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
 15e0a88bbq0ve|Hvilken enhet måles elektrisk motstand i?|Ohm|Watt|Farad|Coulomb
@@ -845,7 +843,7 @@ qaesqvmb34hx|Hvilken fransk duo med hjelmer laget hiten «One More Time»?|Daft 
 1hjp1rs27q7s0|Hvilken hemmelig agent har nummer 007?|James Bond|Jason Bourne|Ethan Hunt|Jack Bauer
 1452raqs5ltas|I hvilken film reiser Marty McFly i en DeLorean?|Tilbake til fremtiden|Terminator|Blade Runner|Total Recall
 1pkohbj1s9zatf|Hvilket dyr er på våpenskjoldet til familien Stark i «Game of Thrones»?|Ulven|Løven|Hjorten|Dragen
-1klqijwetj60o|I hvilken fransk film fra 2011 spiller Omar Sy og François Cluzet?|De urørlige (Intouchables)|The Artist|Polisse|Hatet
+1klqijwetj60o|I hvilken fransk film fra 2011 spiller Omar Sy og François Cluzet?|De urørlige|The Artist|Polisse|Hatet
 w8kvfd1uibchb|Hvem skapte Tintin?|Hergé|André Franquin|Albert Uderzo|Morris
 49onac1wkp1rk|Hvem tegnet de første Asterix-eventyrene?|Albert Uderzo|Hergé|Peyo|Morris
 12vxbpr1xkrf77|Hvem skapte smurfene?|Peyo|Hergé|Marcel Gotlib|Jean Roba
@@ -873,10 +871,10 @@ n4xawi1pme7v4|Hva heter babyen til sauen?|🐑 Lam|🐮 Kalv|🐥 Kylling
 1wj5dbi1qw8ai0|Hvilket dyr bygger demninger i elva?|🦫 Beveren|🦆 Anda|🐸 Frosken
 1ct88tjci7kd9|Hvor mange bein har en maur?|6|4|8
 1p3jtpi3osfjq|Hva heter babyen til kua?|🐮 Kalv|🐴 Føll|🐑 Lam
-t1mvs4eejqlq|Hvilket dyr spinner et nett?|🕷️ Edderkoppen|🐜 Mauren|🐝 Bia
+t1mvs4eejqlq|Hvilket dyr spinner et nett?|🕷️ Edderkoppen|🐜 Mauren|🐝 Bien
 11jgmit1bx8cgv|Hvilket dyr lever veldig lenge og går veldig sakte?|🐢 Skilpadden|🐇 Haren|🐎 Hesten
 7slsx81qin62k|Hvor mange bein har en fugl?|2|4|6
-ogjg5tbgn70d|Hva heter det lille huset til hunden?|🏠 Hundehus|🐝 Bikube|🪺 Reir
+ogjg5tbgn70d|Hvor kan Passopp, som sier «voff», sove når han er ute i hagen?|🏠 I hundehuset|🐝 I bikuben|🪺 I reiret
 wzbv0eq3q2j2|Hvilken fugl kan herme ord?|🦜 Papegøyen|🦆 Anda|🐔 Høna
 1y8wonl1k9zgcv|Hvilket dyr er størst?|🐋 Hvalen|🐘 Elefanten|🦒 Sjiraffen
 183f8m167mxbq|Hva blir en isbit til i sola?|💧 Vann|🪨 En stein|❄️ Snø
@@ -916,7 +914,7 @@ mft7wg12qoqs|Hvilket dyr har støvler i et berømt eventyr?|🐱 Katten|🐶 Hun
 1mb2pi1yn4tsh|Hvilket dyr vinner løpet mot haren i fabelen?|🐢 Skilpadden|🐌 Sneglen|🐸 Frosken
 1gi3m0m1lzl0gw|Hva heter tredukka som blir levende?|Pinocchio|Aladdin|Peter Pan
 6w98zl1tgoc6l|Hvilket vesen er halvt kvinne, halvt fisk?|🧜 Havfrua|🧚 Feen|🧙 Heksa
-1qgzf0d1n0p927|Hva tryller feen med?|🪄 En tryllestav|🥄 En skje|🔨 En hammer
+1qgzf0d1n0p927|Hva holder feen i hånda når hun gjør magi?|🪄 En tryllestav|🥄 En skje|🔨 En hammer
 12usutl1pvd7kt|Hvilken farge får man av rødt og hvitt?|🌸 Rosa|🟢 Grønt|🟣 Lilla
 dvsjfzv2jmex|Hvilken farge lager man av rødt og gult?|🟠 Oransje|🟢 Grønt|🟣 Lilla
 1vfyg2ss94ij0|Hvilken farge lager man av blått og rødt?|🟣 Lilla|🟢 Grønt|🟠 Oransje
@@ -926,12 +924,12 @@ dvsjfzv2jmex|Hvilken farge lager man av rødt og gult?|🟠 Oransje|🟢 Grønt|
 1qlyr6e1s2kiiw|Hvilken tegnefilm handler om en liten elefant som flyr?|🐘 Dumbo|🦌 Bambi|🦁 Simba
 h1f4u1paqeez|Hva slags dyr er Bambi?|🦌 En hjortekalv|🐰 En kanin|🐻 En bjørnunge
 1nx4ff7z0y4bx|Hvor drar heltinnen i «Vaiana»?|🌊 Ut på havet|🏔️ Til snøen|🚀 Ut i verdensrommet
-1gnznfo5cds4m|Hva er figurene i «Biler»?|🚗 Biler|✈️ Fly|🐶 Hunder
+1gnznfo5cds4m|Hva er Lynet McQueen og vennene hans?|🚗 Biler|✈️ Fly|🐶 Hunder
 1nffmmyp5oia4|Hva heter broren til Peppa Gris?|Georg|Pedro|Sacha
 skm9xf1kvjbxl|Hva heter gutten som leder «Paw Patrol»?|Ryder|Marshall|Chase
 e7p7qj13ipjrh|Hva er dalmatineren Marshall i «Paw Patrol»?|🚒 Brannhund|🍞 Baker|📬 Postbud
 qhoiual79tjm|Hva heter hunden til Mikke?|🐶 Pluto|🦆 Donald|🐿️ Snipp
-zsilg2tgnikg|Hva heter tigervennen til Ole Brumm?|🐯 Tigergutt|🐷 Nasse Nøff|🐴 Tussi
+zsilg2tgnikg|Hva heter vennen til Ole Brumm som hopper på halen sin?|🐯 Tigergutt|🐷 Nasse Nøff|🐴 Tussi
 abrs0n1rtio7z|Hva spiser Ole Brumm?|🍯 Honning|🧀 Ost|🍕 Pizza
 16imjfextdq7k|Hva heter elefanten i grønn dress fra barnebøkene?|🐘 Babar|🦒 Sophie|🐭 Mimi
 1p1vz641fhbly4|Hvem er den slemme trollmannen som jager smurfene?|🧙 Gargamel|🐱 Asrael|🧔 Gammelsmurf
@@ -944,26 +942,24 @@ vfoy4y1k8xq32|Hvilken idrett spilles med ball og kurv?|🏀 Basketball|🎾 Tenn
 1vecbs41bwbvhm|Hva får den som vinner?|🥇 En gullmedalje|🥔 En potet|🧦 En sokk
 1df3w91shyg01|Hvor mange kjegler er det i bowling?|10|3|20
 xd5nqq17uglcy|Hva lager man smør av?|🥛 Fløte|🥚 Egg|🌾 Mel
-rckafd11m7rux|Hvilken frukt blir svart og rynkete når den tørkes, og har stein?|Plomma|Appelsinen|Melonen
+rckafd11m7rux|Hvilken frukt blir til svisker når den tørkes?|Plomma|Appelsinen|Melonen
 1at5s2m118vo94|Hva lager man appelsinjuice av?|🍊 Appelsiner|🍎 Epler|🥕 Gulrøtter
 3clzxkhcriag|Hvilken frukt vokser i klaser på vinranken?|🍇 Drua|🍌 Plomma|🍓 Jordbæret
 xq2fo7mrhtjn|Hva lager man pannekaker av?|🥚 Mel, egg og melk|🥬 Salat|🐟 Fisk
-yllx2p1a1y325|Hva heter ungen til haren?|Harunge|Kaninunge|Villsvinunge|Hjortekalv||Harunger fødes med pels og åpne øyne, kaninunger er nakne og blinde.
 1rmpucaxrtopw|Hvilken fugl er høyest og tyngst i verden?|Strutsen|Kongeørnen|Svanen|Albatrossen||Vandrealbatrossen har det største vingespennet.
 n4bli91df9lpb|Hva kalles et dyr som bare spiser planter?|Planteeter|Kjøtteter|Alteter|Insekteter
 1syp321os1q9b|Hva puster fiskene med under vann?|Gjeller|Lunger|Finner|Skjell
 1dgp9py1xdjmek|Hvilken er den største fisken i verden?|Hvalhaien|Hvithaien|Sverdfisken|Tunfisken||Blåhvalen er større, men den er et pattedyr.
 17jo7jh1blxdjt|Hva kalles lyden elefanten lager?|Trompeting|Brøling|Vrinsking|Breking
-o9w2mntdqn7p|Hva heter ungen til hjorten?|Hjortekalv|Kje|Villsvinunge|Harunge
+o9w2mntdqn7p|Hva heter ungen til hjorten?|Kalv|Kje|Føll|Valp
 g0g4t3x9d95x|Hva heter en hannsau?|Vær|Geitebukk|Okse|Gasse
 azgp0bsd7emb|Hva kalles et dyr som mest spiser kjøtt?|Kjøtteter|Planteeter|Gnager|Drøvtygger
 19oy7l31vteulz|Hvilken er den minste fuglen i verden?|En kolibri|En spurv|En meis|En rødstrupe
 1h8abqn1gd4gl3|Omtrent hvor lenge lever en arbeiderbie om sommeren?|Noen uker|Én dag|5 år|20 år
 58u44lsj2uzn|Hvilket dyr er et krepsdyr?|Krabben|Blåskjellet|Sardinen|Maneten
-4jsnty1lb4plw|Hva heter ungen til anda?|Andunge|Kylling|Gåsunge|Gjøkunge
 9hzw491ghibil|Hva gjør hubroen?|Den uler|Den kurrer|Den kakler|Den kvekker
 1smmt7m7mxh3u|Ved hvilken temperatur koker vann ved havnivå?|100 °C|50 °C|80 °C|200 °C
-nx1n9410v97fq|Hva kalles det når flytende vann blir til damp?|Fordamping|Kondensering|Smelting|Størkning
+nx1n9410v97fq|Hva kalles det når flytende vann går over til gass?|Fordamping|Kondensering|Smelting|Størkning
 szp8ec18xcu4g|Hvilket instrument bruker man for å se på stjernene?|Teleskop|Mikroskop|Periskop|Stetoskop
 sfhz1eqlizh6|Hva får en vindmølle til å snurre?|Vinden|Oljen|Kullet|Tidevannet
 vyupwm11523kq|Hva bruker man for å veie noe?|En vekt|Et termometer|Et kompass|En stoppeklokke
@@ -1019,7 +1015,7 @@ pby654o78cwu|Hvilket gammelt folk i Amerika bygde Machu Picchu?|Inkaene|Vikingen
 4oaa9dgqiuuj|Hvem ga ut «Tornerose» og «Katten med støvlene» i 1697?|Charles Perrault|Jean de La Fontaine|Victor Hugo|Jules Verne
 1lg2inveysoez|Hvilket dyr forfølger Kaptein Krok i «Peter Pan»?|Krokodillen|Haien|Papegøyen|Løven
 kw43ui8dlajq|Hvem hadde ikke samlet mat til vinteren i fabelen?|Gresshoppa|Mauren|Reven|Skilpadden
-s5insrvxxe03|Hva heter husnissen i «Harry Potter» som blir fri takket være en sokk?|Noldus|Krøkel|Vinky|Hedvig
+s5insrvxxe03|Hva heter husnissen i «Harry Potter» som blir fri takket være en sokk?|Noldus|Krynkel|Vinky|Hedvig
 16s2skcwq34f8|Hva heter ugla til Harry Potter?|Hedvig|Erol|Gnisten|Skorpus
 wqx2ofay118x|På hvilket museum henger «Mona Lisa»?|Louvre|Musée d'Orsay|Prado|British Museum
 1g64u9rrnnpz1|Hvilken farge får man av blått og rødt?|Lilla|Grønt|Oransje|Gult
@@ -1037,34 +1033,34 @@ gbj8pr1wiu8jh|Hvem er den store skurken med svart hjelm i «Star Wars»?|Darth V
 1ap9dbo1pfsgks|I hvilken region ligger landsbyen til Asterix?|Armorica|Provence|Alsace|Korsika
 1iv8zjpynrdij|Hva heter SvampeBobs ekornvenn?|Sandy|Perla|Karen|Fru Puff
 mnwomz1m8btb5|Hvilken klossete hund følger Lucky Luke på eventyr?|Ratata|Terry|Idefix|Sniff
-kw9pxidy9gau|Hva heter hunden til Charlie Brown (Baltus)?|Snoopy (Sniff)|Scooby-Doo|Pluto|Terry
+kw9pxidy9gau|Hva heter hunden til Charlie Brown?|Snoopy|Scooby-Doo|Pluto|Terry
 a9us311lrwodv|Hva er fornavnet til Parker, gutten som blir Spider-Man?|Peter|Bruce|Clark|Tony
 16lc0gx1apm5il|Hvilken brikke må man alltid beskytte i sjakk?|Kongen|Dronningen|Tårnet|Løperen
 9t9a7qzl8x0k|Hvor mange kort er det i en vanlig kortstokk uten jokere?|52|32|48|60
 t3r5g51m6wrkf|Hvor mange bønder har hver spiller i starten av et sjakkparti?|8|10|12|16
-pvtdpdbvrqpp|Hvilken Pokémon blir Pikachu med en Thunder Stone?|Raichu|Pichu|Jolteon|Charizard
+pvtdpdbvrqpp|Hva utvikler Pikachu seg til med en Thunder Stone?|Raichu|Pichu|Jolteon|Charizard
 1v6905x71hjzn|Hva heter den lille grønne dinosauren som er vennen til Mario?|Yoshi|Bowser|Toad|Wario
 1ki34lnia046d|Hvor mange spillere har et basketballag på banen?|5|6|7|11
 1ax13bs1ib2898|Hvilken farge har beltet til nybegynnere i judo?|Hvitt|Gult|Svart|Grønt
-f9h3m7dc4mfj|Hvor lenge varer en kamp i rugby union, uten stopp?|80 minutter|90 minutter|60 minutter|100 minutter
+f9h3m7dc4mfj|Hvor lenge varer en kamp i rugby union, uten tilleggstid?|80 minutter|90 minutter|60 minutter|100 minutter
 t2uqp81jnahg2|I hvilken idrett bruker man florett?|Fekting|Bueskyting|Golf|Ridning
 1lvwd7s1b2w2uq|Hvilken trøye har den beste klatreren i Tour de France?|Den prikkete|Den grønne|Den gule|Den hvite
 16kijixlvhgch|Hvor mange fingerhull har en vanlig bowlingkule?|3|1|2|5
 1sgklga2bc238|Hvilken idrett drives på tatamimatte?|Judo|Tennis|Roing|Ski
 16040m61es7qtg|Hvilket korn lages couscous vanligvis av?|Durumhvete|Rug|Havre|Bokhvete
-1x9s54gtuyg3k|Hvilken grønnsak er grunnlaget i surkål?|Kål|Nepe|Purre|Endivie
+1x9s54gtuyg3k|Hvilken grønnsak er det mest av i coleslaw?|Kål|Nepe|Purre|Endivie
 9bbc25widymb|Hvilken italiensk ost er det på en pizza margherita?|Mozzarella|Roquefort|Camembert|Comté
 1etnrqfnmurkx|Hva lages tofu av?|Soya|Hvete|Ris|Kumelk
 lw3nwg16i7b38|Hvilken plante kommer vanilje fra?|En orkidé|En kaktus|En gran|En rose
 5ql8dnqe3hn|Hvilken er den største primaten i verden?|Gorillaen|Orangutangen|Sjimpansen|Bavianen
 n1tj9c17m9raw|Hvilket virveldyr kan bli eldst?|Håkjerringa|Kjempeskilpadden|Grønlandshvalen|Den asiatiske elefanten||Den kan trolig bli over 250 år gammel.
-1ndiavw6wdtsk|Hvilken gruppe hører edderkoppen til?|Edderkoppdyrene|Insektene|Krepsdyrene|Bløtdyrene
+1ndiavw6wdtsk|Hvilken gruppe hører skorpionen til?|Edderkoppdyrene|Insektene|Krepsdyrene|Bløtdyrene
 wnb9fh1ofo8it|Hva kalles det når en slange bytter hud?|Hamskifte|Metamorfose|Vintersøvn|Trekk
 sydpnl10r5r6t|Hvilket kattedyr lever vanligvis i flokk?|Løven|Tigeren|Leoparden|Gaupa
 145abzov75nlw|Hvilken farge har blodet til en blekksprut?|Blått|Rødt|Grønt|Gult||Det frakter oksygen med kobber i stedet for jern.
 17alvqp1na0f4t|Hva studerer entomologien?|Insekter|Fugler|Fisker|Sopp
 1wx27u01tkalj2|Hvor mange par vinger har ei flue?|1|2|3|4
-1wcduafhjthy3|Hvilket er det tyngste nålevende krypdyret?|Saltvannskrokodillen|Komodovaranen|Den grønne anakondaen|Havlærskilpadden||Den nettmønstrede pytonen kan bli lengre.
+1wcduafhjthy3|Hvilket er det tyngste nålevende krypdyret?|Saltvannskrokodillen|Komodovaranen|Den grønne anakondaen|Havlærskilpadden||Nettpytonen kan bli lengre.
 ww16mivaiivu|Hva heter hannbia?|Drone|Humle|Geitehams|Klegg
 ijoudwxj95p|Hvilket av disse pattedyrene er drektig kortest?|Opossumen|Musa|Kaninen|Katten||Hos virginiaopossumen varer det omtrent 12–13 dager.
 1vr6lumjvw8o|Hvilken gruppe hører korallene til?|Dyrene|Plantene|Algene|Soppene
@@ -1117,7 +1113,7 @@ bmoakcexwac2|I hvilken by ble erkehertug Franz Ferdinand myrdet i 1914?|Sarajevo
 18ywvhlcxfq3|I hvilket slag i 1916 kjempet franskmenn og tyskere i nesten ti måneder?|Verdun|Marne|Austerlitz|Dunkerque
 1vlv1wsjw65gs|I hvilket år ble kong Ludvig 16. av Frankrike henrettet?|1793|1789|1799|1804
 epww151lcu40f|Hvilket nettverk hjalp slaver i USA med å flykte nordover?|Den underjordiske jernbanen|Silkeveien|Ponniekspressen|Demarkasjonslinjen
-135w9ob1rjkrrz|Hvilken handelsvei bandt sammen Kina og Middelhavet?|Silkeveien|Romruta|Via Appia|Ravveien
+135w9ob1rjkrrz|Hvilken handelsvei bandt sammen Kina og Middelhavet?|Silkeveien|Saltveien|Via Appia|Ravveien
 271bbo1ge3m34|Hvilken mongolsk leder grunnla et enormt rike på 1200-tallet?|Djengis Khan|Attila|Kublai Khan|Timur Lenk
 krroe74fvrkn|Hvilken by var delt av en mur fra 1961 til 1989?|Berlin|Wien|Praha|Warszawa
 4jwvfyn4tydw|Hvem ble dømt av kirken i 1633 for å hevde at jorda går rundt sola?|Galileo|Kopernikus|Newton|Kepler
@@ -1146,7 +1142,7 @@ xv8crf1h5nrad|Hvilket studio laget «Chihiro og heksene»?|Ghibli|Pixar|Disney|D
 78adh4qqvtgw|Hva heter hovedpersonen i «Attack on Titan»?|Eren|Levi|Armin|Reiner
 bf480xvp06b3|I hvilken oppdiktet by bor Batman?|Gotham City|Metropolis|Smallville|Central City
 r59gogbm8by6|Hva elsker dødsguden Ryuk å spise i «Death Note»?|Epler|Sjokolade|Blod|Ris
-p8sei41fkqrdc|Hvor mange poeng regnes dronningen vanligvis for i sjakk?|9|5|3|12
+p8sei41fkqrdc|Hvor mange poeng er dronningen vanligvis verdt i sjakk?|9|5|3|12
 1xigyvs381jd2|Hvor mange ruter har en klassisk sudoku?|81|64|100|49
 12roa6g149j1a|I hvilken oppdiktet region foregår den første Pokémon-versjonen?|Kanto|Johto|Hoenn|Sinnoh
 keh2sn14mn9xd|Hvilket studio laget «Fortnite»?|Epic Games|Ubisoft|Nintendo|Mojang
@@ -1175,7 +1171,7 @@ ob7i641ewvfng|Hva lever et xylofagt dyr av?|Tre|Fisk|Frukt|Blod
 sbfm9lcaq4cl|Hva studerer herpetologien?|Krypdyr og amfibier|Virus|Sopp|Fugler
 a5acv3tpipsp|Hvilket dyr er en sel?|Steinkobben|Delfinen|Oteren|Manaten
 kdg5dmibh7wg|Hvilken fugl legger ofte eggene i andre fuglers reir?|Gjøken|Svarttrosten|Skjæra|Nøtteskrika
-5ufies1b1n6s6|Hvilket er det eneste pattedyret med ekte hornskjell?|Skjelldyret|Beltedyret|Maurpiggsvinet|Pinnsvinet||Panseret til beltedyret er laget av beinplater.
+5ufies1b1n6s6|Hvilket er det eneste pattedyret som er dekket av harde hornplater, lagt som takstein?|Skjelldyret|Beltedyret|Maurpiggsvinet|Pinnsvinet||Panseret til beltedyret er laget av beinplater.
 1tyhdum140anka|Hvilket metall har det kjemiske symbolet W?|Wolfram|Vanadium|Zirkonium|Platina||På engelsk heter det «tungsten», som er svensk og betyr «tung stein».
 jqi8joo230bi|Hvilket grunnstoff finnes det mest av i universet?|Hydrogen|Helium|Oksygen|Karbon
 l31psp1s0ne7x|Hvilken partikkel ble observert for første gang ved CERN i 2012?|Higgs-bosonet|Nøytrinoet|Toppkvarken|Positronet
@@ -1195,7 +1191,7 @@ atem3d1buu75d|Hvilken munk fant arvelovene ved hjelp av erter?|Gregor Mendel|Nik
 1liu6d31eh6p4r|Hvilken er den største månen til Saturn?|Titan|Enceladus|Rhea|Mimas
 b5rt9u1t6unmk|Hvilken bergart blir kalkstein til under varme og trykk?|Marmor|Granitt|Skifer|Basalt
 benc3mdksask|Hvilken kjertel foran på halsen styrer stoffskiftet?|Skjoldbruskkjertelen|Bukspyttkjertelen|Hypofysen|Binyren
-vzqs0n17khke9|Hva heter knokkelen i hælen?|Hælbeinet|Ankelbeinet|Ankelknoken|Kneskjellet
+vzqs0n17khke9|Hva er det latinske navnet på knokkelen i hælen?|Calcaneus|Talus|Malleolus|Patella
 1xsndhl1cuxgdl|Hvilket vitamin mangler man når man får skjørbuk?|Vitamin C|Vitamin A|Vitamin D|Vitamin K
 th6ybxdyfzgj|Hvor mange par hjernenerver har mennesket?|12|10|8|24
 lk2a05o8elxt|Hvilken matematiker beviste Fermats siste teorem?|Andrew Wiles|Grigorij Perelman|Terence Tao|Cédric Villani
@@ -1240,10 +1236,10 @@ cixk6d1yl2i0b|Hvem skrev «Hundre års ensomhet»?|Gabriel García Márquez|Jorg
 1ylmu7i1095qee|Hvilken forfatter takket nei til Nobelprisen i litteratur i 1964?|Jean-Paul Sartre|Albert Camus|André Malraux|Samuel Beckett
 uog4lhgz9hpb|Hvem skrev «Farlige forbindelser»?|Choderlos de Laclos|Marivaux|Beaumarchais|Denis Diderot
 1a5wmgg1rzgtn8|Hvem skrev «Menneskets lodd»?|André Malraux|Albert Camus|André Gide|Jean-Paul Sartre
-1r8pebs110p1sa|Hvem skrev «Keiser Hadrians erindringer»?|Marguerite Yourcenar|Marguerite Duras|Simone de Beauvoir|Colette
+1r8pebs110p1sa|Hvem skrev «Hadrians memoarer» («Mémoires d'Hadrien»)?|Marguerite Yourcenar|Marguerite Duras|Simone de Beauvoir|Colette
 1wfrwrl123cntr|Hvem skrev «Prosessen»?|Franz Kafka|Thomas Mann|Stefan Zweig|Hermann Hesse
 1wxr5r210ma3v2|Hvem malte «Medusas flåte»?|Théodore Géricault|Eugène Delacroix|Jacques-Louis David|Gustave Courbet
-g9z93f1r85b59|Hvem malte «Piken med perleøredobben»?|Johannes Vermeer|Rembrandt|Frans Hals|Jan van Eyck
+g9z93f1r85b59|Hvem malte «Pike med perleøredobb»?|Johannes Vermeer|Rembrandt|Frans Hals|Jan van Eyck
 1g87i6o1rhuc4c|Hvem malte «Las Meninas» i 1656?|Diego Velázquez|Francisco de Goya|El Greco|Peter Paul Rubens
 1qaq752a29zjo|I hvilken by ligger Uffizi-galleriet?|Firenze|Roma|Venezia|Milano
 tern3r1sb9crx|Hvilken arkitekt arbeidet i over førti år med Sagrada Família i Barcelona?|Antoni Gaudí|Le Corbusier|Santiago Calatrava|Oscar Niemeyer
@@ -1262,7 +1258,7 @@ eaq3i71msfj7d|Hvem regisserte «De syv samuraier»?|Akira Kurosawa|Yasujiro Ozu|
 kl80m31injnqp|Hvem regisserte «La dolce vita»?|Federico Fellini|Luchino Visconti|Roberto Rossellini|Vittorio De Sica
 1g1sn5g16lfn2o|Hvem regisserte «Pulp Fiction»?|Quentin Tarantino|Martin Scorsese|Oliver Stone|Brian De Palma
 1nugwj45uexke|Hvem komponerte musikken til «Star Wars»?|John Williams|Hans Zimmer|Ennio Morricone|Danny Elfman
-14513g4rg3l32|Hvilket fag underviser Walter White i i «Breaking Bad»?|Kjemi|Fysikk|Matematikk|Biologi
+14513g4rg3l32|Hva slags lærer er Walter White i «Breaking Bad»?|Kjemilærer|Fysikklærer|Matematikklærer|Biologilærer
 1hjc5ou12fp20a|Hvem spiller Ellen Ripley i «Alien»?|Sigourney Weaver|Linda Hamilton|Jamie Lee Curtis|Carrie Fisher
 12zkn47hcztv9|Hvem regisserte «Den fabelaktige Amélie fra Montmartre»?|Jean-Pierre Jeunet|Luc Besson|Michel Gondry|Mathieu Kassovitz
 1m66aztm4at4p|Hvilken farge har pillen Neo velger i «The Matrix»?|Rød|Blå|Grønn|Hvit
@@ -1280,25 +1276,27 @@ enjz1cl1399y|Hvilken syklist vant Tour de France fem ganger på rad, fra 1991 ti
 hdv9a71758aov|Hvilket land arrangerte det første fotball-VM i 1930?|Uruguay|Brasil|Italia|Argentina
 1b2kdh4h63dis|Hvilken belgisk syklist har kallenavnet «Kannibalen»?|Eddy Merckx|Tom Boonen|Roger De Vlaeminck|Philippe Gilbert
 110p5vm1usr22y|Hvilken spiller skåret to mål i VM-finalen i 1998?|Zinédine Zidane|Thierry Henry|Youri Djorkaeff|Lilian Thuram
-13qw2v51kyr9ht|Hvilken franskkvinne vant Roland Garros i 2000?|Mary Pierce|Amélie Mauresmo|Marion Bartoli|Nathalie Tauziat
+13qw2v51kyr9ht|Hvilken fransk tennisspiller vant Roland Garros for kvinner i 2000?|Mary Pierce|Amélie Mauresmo|Marion Bartoli|Nathalie Tauziat
 173ws7p1ylcp97|Hvor mye veier en petanquekule i konkurranse?|650 til 800 g|300 til 400 g|1 til 1,2 kg|900 til 950 g
 1c63zvf14r8qkp|Hvilken drue lages chablis av?|Chardonnay|Sauvignon blanc|Riesling|Chenin blanc
 cg53hpo20cn|Hva er garam masala?|En krydderblanding|Et flatbrød|En grønn te|En aromatisk ris
 8nw92z12lxiut|Hvilken saus er en béchamel med ost?|Mornay|Soubise|Nantua|Gribiche
 rba1vs1egrcyk|Hvilken region kommer vinen Pouilly-Fuissé fra?|Burgund|Alsace|Champagne|Provence
 54gv091dbv70n|Hva er hovedingrediensen i tahini?|Sesam|Kikerter|Peanøtter|Mandler
-1pedazu13zlfhs|Hva kalles det å steke kjøtt sakte i sitt eget fett?|Konfitere|Forvelle|Posjere|Brune
+1pedazu13zlfhs|Hva kalles det å tilberede kjøtt sakte i sitt eget fett?|Konfitere|Forvelle|Posjere|Brune
 jz35i0z2hgwu|Hvilket land kommer gulasj opprinnelig fra?|Ungarn|Polen|Østerrike|Romania
 `,propres:`
 N|petits|m|«Bæ, bæ, lille lam, har du noe …»?|🧶 Ull|🍕 Pizza|🚗 Bil
 N|petits|c|Hvem gikk over brua til trollet i eventyret?|🐐 Bukkene Bruse|🐟 Fiskene|🤖 Robotene
 N|petits|v|Hva spenner vi på beina om vinteren for å gå på tur i snøen?|🎿 Ski|🛼 Rulleskøyter|🩴 Flippflopper
 N|petits|u|Hva spiser mange barn mye av på 17. mai?|🍦 Is|🥦 Brokkoli|🧅 Løk
+N|enfants|a|Hva vokser den stygge andungen opp til å bli i eventyret av H.C. Andersen?|En svane|En and|En gås|En ørn
+N|enfants|a|Hva slags fugl er ørnen?|En rovfugl|En andefugl|En hønsefugl|En vadefugl
 N|enfants|h|Hva feirer vi 17. mai?|Grunnloven|Jula|Påska|Vikingtida
 N|enfants|g|Hvilke farger har det norske flagget?|Rødt, hvitt og blått|Rødt og hvitt|Blått og gult|Grønt og hvitt
 N|enfants|c|Hva heter den yngste broren til Per og Pål i eventyrene?|Espen Askeladd|Ole Brumm|Veslefrikk|Tommeliten
 N|enfants|c|Hvem skrev «Folk og røvere i Kardemomme by»?|Thorbjørn Egner|Anne-Cath. Vestly|Roald Dahl|Alf Prøysen
-N|enfants|u|Hva heter den brune osten mange har på brødskiva?|Brunost|Fetaost|Parmesan|Brie
+N|enfants|u|Hvilken ost lages av myse og smaker litt som karamell?|Brunost|Fetaost|Parmesan|Brie
 N|ados|g|Hvilket er Norges høyeste fjell?|Galdhøpiggen|Glittertind|Snøhetta|Gaustatoppen
 N|ados|g|Hvilken er Norges lengste elv?|Glomma|Tana|Drammenselva|Otra
 N|ados|h|I hvilket år fikk Norge sin grunnlov på Eidsvoll?|1814|1905|1789|1945
@@ -1309,6 +1307,8 @@ N|adultes|m|Hvem komponerte «I Dovregubbens hall»?|Edvard Grieg|Johan Svendsen
 N|adultes|c|Hvem skrev «Kristin Lavransdatter»?|Sigrid Undset|Cora Sandel|Camilla Collett|Amalie Skram
 N|adultes|h|I hvilket år ble unionen mellom Norge og Sverige oppløst?|1905|1814|1918|1884
 N|adultes|m|Hvilken gruppe sang «Take On Me»?|a-ha|Bobbysocks|Röyksopp|Madcon
+D|enfants|a|Hvordan er harungene når de blir født?|De har pels og åpne øyne|De er nakne og blinde|De ligger i et egg|De har lange pigger||Det er kaninungene som er nakne og blinde når de blir født.
+D|enfants|a|Hva heter hannen til anda?|Andrik|Gasse|Hane|Vær
 D|enfants|h|Hva het flåten Thor Heyerdahl seilte over Stillehavet?|Kon-Tiki|Fram|Gjøa|Maud
 D|ados|h|Hvilken konge falt i slaget på Stiklestad i 1030?|Olav Haraldsson|Harald Hårfagre|Håkon Håkonsson|Sverre Sigurdsson
 D|ados|g|Hvilken er Norges største innsjø?|Mjøsa|Femunden|Røssvatnet|Randsfjorden

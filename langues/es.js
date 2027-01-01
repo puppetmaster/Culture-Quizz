@@ -7,7 +7,7 @@ Par le sentier, une bonne réponse vaut 2 étapes. Par la paroi, elle en vaut 3,
 Le sac à dos => La mochila
 Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Cinco ayudas, cada una se usa una vez por partida. Mitad y mitad quita respuestas falsas. Dúo pide ayuda a un rival y reparte las etapas. Cambiar sustituye la pregunta que no te gusta. La cuerda evita una caída en la pared. La bola de nieve obliga a alguien a tu altura o por delante a responder a ciegas.
 Les surprises => Las sorpresas
-Entre deux manches, la montagne s'en mêle : vent, verglas, brouillard, marmotte bavarde, ou défi à jouer devant tout le monde. Sans surprises, on joue le quiz tout simple. En voiture, tout se joue à la voix, sans défi ni écran pour la personne qui conduit. => Entre ronda y ronda, la montaña se mete en el juego: viento, hielo, niebla, una marmota parlanchina o un reto delante de todos. Sin sorpresas, se juega el concurso sencillo. El modo coche se juega con la voz, solo en francés.
+Entre deux manches, la montagne s'en mêle : vent, verglas, brouillard, marmotte bavarde, ou défi à jouer devant tout le monde. Sans surprises, on joue le quiz tout simple. En voiture, tout se joue à la voix, sans défi ni écran pour la personne qui conduit. => Entre ronda y ronda, la montaña se mete en el juego: viento, hielo, niebla, una marmota parlanchina o un reto delante de todos. Sin sorpresas, solo hay preguntas y respuestas. El modo coche se juega con la voz, solo en francés.
 Pour les tout-petits => Para los más pequeños
 Trois réponses en images, jamais de chrono, et la question lue à voix haute si l'appareil le permet. => Tres respuestas con dibujos y nunca hay cronómetro. Un adulto lee la pregunta en voz alta.
 Qui joue ? => ¿Quién juega?
@@ -156,7 +156,7 @@ M'encorder => Usar la cuerda
 Boule de neige => Bola de nieve
 Paf ! {} a de la neige plein les lunettes. => ¡Plaf! {} tiene las gafas llenas de nieve.
 Paf ! {} ressemble à un bonhomme de neige. => ¡Plaf! {} parece un muñeco de nieve.
-Paf ! {} a un glaçon dans le cou. => ¡Plaf! {} tiene un carámbano en el cuello.
+Paf ! {} a un glaçon dans le cou. => ¡Plaf! A {} le ha entrado hielo por el cuello.
 Paf ! {} cherche encore d'où c'est venu. => ¡Plaf! {} aún se pregunta de dónde ha venido.
  et  =>  y 
 Vent dans le dos => Viento a favor
@@ -177,7 +177,7 @@ Défi du refuge => Reto del refugio
 {}, en scène ! => ¡{}, a escena!
 Les autres votent : pouce levé ou pouce baissé ? => Los demás votan: ¿pulgar arriba o pulgar abajo?
 Réussi : +2 => Conseguido: +2
-Raté, mais bravo => Fallado, pero bravo
+Raté, mais bravo => No ha salido, pero bravo
 Autre défi => Otro reto
 On continue => Seguimos
 , par la paroi => , por la pared
@@ -191,7 +191,7 @@ Au camp de base, rien à perdre ! => En el campamento base no hay nada que perde
 Temps écoulé. => Se acabó el tiempo.
 Temps écoulé ! => ¡Se acabó el tiempo!
 On reste sur place. => Te quedas donde estás.
-Bravo à vous deux ! => ¡Bravo a los dos!
+Bravo à vous deux ! => ¡Bravo, equipo!
 Bravo ! => ¡Bravo!
 On passe ! => ¡Pasamos!
 Raté, ce sera pour la prochaine ! => ¡Fallo! ¡Otra vez será!
@@ -219,7 +219,7 @@ Star du refuge => Estrella del refugio
 Casse-cou de la paroi => Sin miedo a la pared
 As de la boule de neige => As de la bola de nieve
 Bonhomme de neige officiel => Muñeco de nieve oficial
-Grosse tête, petit sac => Gran cabeza, pequeña mochila
+Grosse tête, petit sac => Mucha cabeza, poca mochila
 Prudence récompensée => Prudencia recompensada
 Meilleur pique-nique => Mejor pícnic
 Plus belles chaussettes => Calcetines más bonitos
@@ -228,13 +228,13 @@ Ami préféré des marmottes => Mejor amistad con las marmotas
 Plus beau bonnet => Gorro de lana más bonito
 Spécialiste du paysage => Especialidad en paisajes
 Quel jarret ! => ¡Vaya piernas!
-Un vrai chamois ! => ¡Pura cabra montés!
+Un vrai chamois ! => ¡Ni una cabra montés lo hace mejor!
 La marmotte applaudit ! => ¡La marmota aplaude!
 Les vaches en restent bouche bée. => Las vacas se quedan sin palabras.
 Le grand-duc prend des notes. => El búho real toma notas.
 Respect, dit le bouquetin. => Respeto, dice el íbice.
 Même pas mal aux mollets ! => ¡Y sin agujetas!
-Le cerveau a pris le téléphérique ! => ¡El cerebro ha cogido el teleférico!
+Le cerveau a pris le téléphérique ! => ¡El cerebro ha subido en teleférico!
 Du haut niveau, altitude comprise. => Alto nivel, altitud incluida.
 L'ours en lâche son pot de miel. => Al oso se le cae el tarro de miel.
 Tartiflette pour tout le monde ! => ¡Queso fundido para todos!
@@ -242,7 +242,7 @@ Le yéti demande un autographe. => El yeti pide un autógrafo.
 L'écho répond : non, non, non… => El eco responde: no, no, no…
 La marmotte se cache les yeux. => La marmota se tapa los ojos.
 C'est la faute de l'altitude. => La culpa es de la altitud.
-Pause chocolat, on en reparle. => Pausa de chocolate y lo hablamos.
+Pause chocolat, on en reparle. => Un chocolate y lo hablamos.
 Le GPS du cerveau recalcule… => El GPS del cerebro está recalculando…
 Bien tenté, dit la vache. => Buen intento, dice la vaca.
 Le yéti aussi s'est trompé. => El yeti también se ha equivocado.
@@ -275,14 +275,14 @@ Mime une bouchée de fondue beaucoup trop chaude. => Haz la mímica de comer que
 Invente l'excuse du yéti qui arrive en retard à l'école. => Inventa la excusa del yeti por llegar tarde al colegio.
 Fais le bruit d'un télésiège qui grince. => Haz el ruido de un telesilla que chirría.
 Raconte ta journée comme si tu étais une vache. => Cuéntanos tu día como si fueras una vaca.
-Prends la pose du vainqueur au sommet et ne bouge plus pendant 10 secondes. => Pon la pose de quien gana en la cima y no te muevas durante 10 segundos.
+Prends la pose du vainqueur au sommet et ne bouge plus pendant 10 secondes. => Posa como quien gana en la cima y no te muevas durante 10 segundos.
 Dis ton prénom à l'envers, puis présente-toi avec ce nouveau nom. => Di tu nombre al revés y preséntate con ese nuevo nombre.
 Parle comme un robot jusqu'à ton prochain tour. => Habla como un robot hasta tu próximo turno.
 Raconte une blague, même très mauvaise. => Cuenta un chiste, aunque sea malísimo.
 Trouve cinq mots qui riment avec « montagne ». => Encuentra cinco palabras que rimen con «montaña».
 Imite un GPS de très mauvaise humeur. => Imita a un GPS de muy mal humor.
 Commente ton petit déjeuner à voix basse, comme un documentaire sur les animaux. => Describe tu desayuno susurrando, como en un documental de animales.
-Parle de tes pieds comme si c'étaient deux grandes vedettes. => Habla de tus pies como si fueran dos grandes famosos.
+Parle de tes pieds comme si c'étaient deux grandes vedettes. => Habla de tus pies como si fueran dos grandes estrellas.
 Invente le nom et le slogan d'un dentifrice goût raclette. => Inventa el nombre y el eslogan de una pasta de dientes con sabor a queso.
 Explique ce qu'est une fourchette à un extraterrestre qui n'en a jamais vu. => Explica qué es un tenedor a un extraterrestre que nunca ha visto uno.
 Donne trois excuses très sérieuses pour ne pas ranger ta chambre. => Da tres excusas muy serias para no ordenar tu cuarto.
@@ -300,7 +300,7 @@ Laisse un message sur le répondeur du yéti, qui t'a encore emprunté tes chaus
 Explique très sérieusement pourquoi les vaches ne jouent pas au tennis. => Explica muy en serio por qué las vacas no juegan al tenis.
 Chante « Au clair de la lune » en remplaçant tous les mots par « fromage ». => Canta «Cumpleaños feliz» cambiando todas las palabras por «queso».
 Marche comme un pingouin très pressé d'aller aux toilettes. => Camina como un pingüino con mucha prisa por ir al baño.
-Prends la pose de la statue la plus ridicule du musée pendant 10 secondes. => Pon la pose de la estatua más tonta del museo durante 10 segundos.
+Prends la pose de la statue la plus ridicule du musée pendant 10 secondes. => Posa como la estatua más ridícula del museo durante 10 segundos.
 Défile comme un mannequin avec un coussin sur la tête. => Desfila como en una pasarela con un cojín en la cabeza.
 Mime quelqu'un qui marche pieds nus sur des petites briques de jeu. => Haz la mímica de alguien que camina descalzo sobre piezas de construcción.
 Fais ta plus belle danse de la victoire, au ralenti. => Haz tu mejor baile de la victoria, a cámara lenta.
@@ -360,7 +360,7 @@ opurtamvfw2k|¿Con qué saboreamos la comida?|👅 Con la lengua|👂 Con las or
 1xqnb7cn09c4a|¿Cuántos ojos tienes?|2|1|4
 1753exb1sblwar|¿Cuánto es 2 + 1?|3|2|5
 1753ft81sbm01s|¿Cuánto es 2 + 2?|4|3|5
-1iburbe135jph2|¿Qué forma tiene un balón de fútbol?|⚪ Redonda|🔺 De triángulo|🟥 Cuadrada
+1iburbe135jph2|¿Qué forma tiene un balón de fútbol?|⚪ Redonda|🔺 Triangular|🟥 Cuadrada
 uugqagq92jc8|¿Cuántos lados tiene un triángulo?|3|4|2
 1lw9xxer15uxk|¿Qué número va justo después del 5?|6|4|8
 n2quku127jkg2|¿Cuánto es 3 + 1?|4|2|6
@@ -369,7 +369,7 @@ n2quku127jkg2|¿Cuánto es 3 + 1?|4|2|6
 1nqhoxdwq4tkt|¿Qué flota en el mar?|⛵ El barco|🚌 El autobús|🚂 El tren
 15x98or1qtcb3h|¿Dónde hay mucha arena?|🏖️ En la playa|🏫 En clase|🛁 En la bañera
 13yhk2l1wu1wcd|¿Quién apaga los incendios?|🚒 Los bomberos|👩‍🍳 Los cocineros|👩‍🏫 Las maestras
-eojmjscx0ww0|¿Con qué semáforo tienen que parar los coches?|🔴 En rojo|🟢 En verde|🔵 En azul
+eojmjscx0ww0|¿De qué color está el semáforo cuando los coches tienen que parar?|🔴 Rojo|🟢 Verde|🔵 Azul
 1iumoseicbml0|¿Dónde vive el pingüino emperador?|🧊 En el hielo|🌳 En el bosque|🌵 En un desierto de arena
 at53u51rclf13|¿Adónde vamos cuando estamos enfermos?|👩‍⚕️ Al médico|💇 A la peluquería|🎪 Al circo
 15za5mm1seo83k|¿Quién vende el pan?|🥖 El panadero|🚒 El bombero|👮 El policía
@@ -382,7 +382,7 @@ assss21ks0mr8|¿Cuántas ruedas tiene un coche?|4|2|3
 4b695orpkqcw|¿Quién cura a los animales?|🩺 El veterinario|🥖 El panadero|🚒 El bombero
 8d24t71uj01ad|¿Quién trae las cartas?|📬 El cartero|👨‍🍳 El cocinero|🧑‍🌾 El granjero
 1xocwae1wgdgje|¿Adónde vamos a pedir libros prestados?|📚 A la biblioteca|🏊 A la piscina|⛽ A la gasolinera
-10yy1l71bc9ftr|¿Dónde se coge el tren?|🚉 En la estación|🏥 En el hospital|🏰 En el castillo
+10yy1l71bc9ftr|¿Dónde nos subimos al tren?|🚉 En la estación|🏥 En el hospital|🏰 En el castillo
 2tcwv5poeg4n|¿Qué vehículo lleva a los enfermos al hospital?|🚑 La ambulancia|🚜 El tractor|🚂 El tren
 5ph4np1t31cv3|¿Dónde se esquía?|🏔️ En la montaña|🏖️ En la playa|🌵 En el desierto
 pogjyuibwnj6|¿Qué nos ponemos en las manos cuando hace frío?|🧤 Guantes|👟 Zapatillas|🕶️ Gafas
@@ -525,7 +525,7 @@ c5zcfb1odsy87|¿Qué animal prehistórico parecía un elefante muy peludo?|El ma
 wb3zz912pjkc9|¿Qué escritura usaban los antiguos egipcios?|Los jeroglíficos|El alfabeto latino|Las runas|El braille
 zzjtm51lgnz5d|¿Qué heroína ayudó a liberar la ciudad francesa de Orleans en 1429?|Juana de Arco|Marie Curie|Leonor de Aquitania|María Antonieta
 zmbbrh10t4oq9|¿Qué se celebra en Francia el 14 de julio?|La fiesta nacional|El armisticio de 1918|El Día del Trabajo|La Epifanía
-573vcs1cuhbqo|¿Cómo se suelen llamar los barcos vikingos?|Drakkars|Submarinos|Transatlánticos|Hidropedales
+573vcs1cuhbqo|¿Cómo se suelen llamar los barcos vikingos?|Drakkars|Submarinos|Transatlánticos|Hidropedales||Los vikingos, en cambio, decían más bien «langskip», el barco largo.
 5kajlkmrr5vg|¿Qué arma usaba un caballero a caballo en un torneo?|La lanza|El cañón|El fusil|El bumerán
 1l60doz1xfgkg3|¿Dónde metían a los faraones después de momificarlos?|En un sarcófago|En un drakkar|En un ánfora|En una caja fuerte
 34bnk8lesooe|¿Qué puente móvil protegía la entrada de un castillo?|El puente levadizo|El puente colgante|El viaducto|La pasarela
@@ -560,7 +560,7 @@ dkz8t31sd5xad|En «Toy Story», ¿cómo se llama el vaquero?|Woody|Buzz|Rex|Slin
 1l2ma0dvfvftz|¿Cómo se llama el coche rojo protagonista de «Cars»?|Rayo McQueen|Mate|Sally|Doc Hudson
 xlm9phgppffn|En «Frozen», ¿qué animal es Sven?|Un reno|Un caballo|Un lobo|Un perro
 1vw9sn0kuh6cu|¿De qué color es el ogro Shrek?|Verde|Azul|Rojo|Violeta
-6l01v7aa0pwd|En «Del revés» («Intensa-Mente»), ¿de qué color es la Ira?|Roja|Azul|Amarilla|Verde
+6l01v7aa0pwd|En «Del revés» («Intensa-Mente»), ¿de qué color es Ira?|Rojo|Azul|Amarillo|Verde
 7u53lcn495zq|¿Quién es el mejor amigo de Astérix?|Obélix|Panorámix|Asurancetúrix|Abraracúrcix
 x8b17citi3dg|¿Cómo se llama el perro de Tintín?|Milú|Ideafix|Rantanplán|Toby
 1l2bck0f0lojs|¿Qué galo lleva menhires?|Obélix|Astérix|Panorámix|Asurancetúrix
@@ -582,7 +582,7 @@ tg0ipq1fehldk|¿Cuántos jugadores tiene un equipo de fútbol en el campo?|11|10
 1634ua2e56nli|¿En qué deporte se meten canastas?|En baloncesto|En balonmano|En voleibol|En tenis
 1bogozc1hpgnsq|¿Cuántos anillos hay en la bandera olímpica?|5|4|6|7
 17shg4u12bzalg|¿Cuánto dura una parte en un partido de fútbol de adultos?|45 minutos|30 minutos|60 minutos|20 minutos
-98zwgr1gqnys1|¿En qué deporte se golpea una pluma con una raqueta?|En bádminton|En tenis|En ping-pong|En balonmano
+98zwgr1gqnys1|¿En qué deporte se golpea con una raqueta un volante con plumas?|En bádminton|En tenis|En ping-pong|En balonmano
 10tnr0enrgksq|¿En qué deporte se remata y se saca por encima de una red, sin raqueta?|En voleibol|En rugby|En hockey|En judo
 1wdz58b1v8nfej|¿Cuántos jugadores tiene un equipo de balonmano en la pista?|7|5|9|11
 nvozpz1veg9l3|¿Qué color de tarjeta expulsa a un jugador en el fútbol?|Roja|Amarilla|Verde|Azul
@@ -732,7 +732,7 @@ uzdaff54ikvx|En baloncesto, ¿cuántos puntos vale un tiro desde detrás de la l
 uulwxg1xqhv1s|¿Qué país ganó el Mundial masculino de fútbol de 2018?|Francia|Croacia|Brasil|Alemania
 12arrj1x4irxl|¿Cuál es la superficie de las pistas de Roland Garros?|Tierra batida|Hierba|Cemento|Moqueta
 14sf75fzqes2r|¿Cuántos jugadores tiene un equipo de rugby a 15 en el campo?|15|13|11|7
-1j5spo4ag1fhs|¿En qué deporte se puede hacer un «strike» derribando todos los bolos?|En los bolos|En golf|En tenis|En judo
+1j5spo4ag1fhs|¿En qué deporte hay que lanzar una bola rodando para lograr un «strike»?|Los bolos|El golf|El tenis|El judo
 1duwh9zvm0wa1|¿Cuál es el ingrediente principal del guacamole?|El aguacate|El pepino|El guisante|El pimiento verde
 d4xqw31ie8a4n|¿En qué país nació el sushi moderno, en el siglo XIX?|En Japón|En China|En Corea|En la India||Su antepasado, pescado conservado en arroz fermentado, vendría del sudeste asiático.
 qgdxos13l3wdw|¿De qué país viene la paella?|De España|De Italia|De Portugal|De México
@@ -748,7 +748,7 @@ i61vxn65ri0t|¿Qué cetáceo tiene un largo colmillo en espiral?|El narval|La be
 u4namdw5x1oh|¿Qué insecto transmite la enfermedad del sueño?|La mosca tse-tse|El mosquito tigre|La pulga|El tábano
 hady241te348w|¿Cómo se llama un animal activo por la noche?|Nocturno|Diurno|Gregario|Sedentario
 1hbokhy10jxekg|¿Qué sonido hace el cuervo?|Grazna|Croa|Maúlla|Cacarea
-17dq20p1gnimb5|¿Cómo se llama la cría del cisne?|Pollo de cisne|Ansarino|Patito|Gazapo
+17dq20p1gnimb5|¿Cómo se llama la cría del cisne?|Pollo|Ansarino|Gazapo|Lebrato
 mkopcruzbmhx|¿Cuál es el roedor más grande del mundo?|El capibara|El castor|El puercoespín|El coipo
 11dmlowdrja2i|¿Dónde anidan las abejas albañiles?|En cavidades|En colmenas de paja|Bajo el agua|En lo alto de grandes árboles
 lslgm6s3bfq|¿Qué animal es una palmípeda?|El pato|El halcón|La paloma|La gallina
@@ -756,7 +756,7 @@ lslgm6s3bfq|¿Qué animal es una palmípeda?|El pato|El halcón|La paloma|La gal
 1nauxbsyz0ggc|¿Cuál es el número atómico del carbono?|6|8|12|14
 1l7uouzzilrrh|¿Quién descubrió la penicilina en 1928?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
 15e0a88bbq0ve|¿Cuál es la unidad de la resistencia eléctrica?|El ohmio|El vatio|El faradio|El culombio
-1q50uyg1vx8sto|¿Qué sabio formuló la ley de la gravitación universal?|Isaac Newton|Galileo|Johannes Kepler|Albert Einstein
+1q50uyg1vx8sto|¿Qué científico formuló la ley de la gravitación universal?|Isaac Newton|Galileo|Johannes Kepler|Albert Einstein
 qp2crqxi6i10|¿Qué metal es líquido a temperatura ambiente?|El mercurio|El plomo|El estaño|El zinc
 1oej8lo1ahfq0g|¿Cuál es el símbolo químico del potasio?|K|P|Po|Pt
 1cay49r11g75in|¿Qué físico dio nombre a la unidad de frecuencia?|Hertz|Watt|Volta|Pascal
@@ -849,7 +849,7 @@ qaesqvmb34hx|¿Qué dúo francés con cascos creó el éxito «One More Time»?|
 w8kvfd1uibchb|¿Quién creó a Tintín?|Hergé|André Franquin|Albert Uderzo|Morris
 49onac1wkp1rk|¿Quién dibujó las primeras aventuras de Astérix?|Albert Uderzo|Hergé|Peyo|Morris
 12vxbpr1xkrf77|¿Quién creó a los Pitufos?|Peyo|Hergé|Marcel Gotlib|Jean Roba
-56a4rjporok9|¿Cuántas letras coge cada jugador al empezar una partida de Scrabble?|7|6|8|9
+56a4rjporok9|¿Cuántas letras roba cada jugador al empezar una partida de Scrabble?|7|6|8|9
 1qcy2w51y03fyf|¿Qué videojuego nacido en la Unión Soviética consiste en encajar piezas que caen?|Tetris|Pac-Man|Pong|Space Invaders
 1ck2p1c7a9czi|En las damas de 100 casillas, ¿cuántas fichas tiene cada jugador al empezar?|20|12|16|24
 uo00k3r705fl|¿En qué juego de mesa se busca al culpable, el arma y la habitación del crimen?|Cluedo|Risk|Monopoly|Scrabble
@@ -867,7 +867,7 @@ xw1rlt3b60gf|¿Cuánto dura una parte en el rugby a 15?|40 minutos|45 minutos|35
 ooa63eidbo|¿Qué alcohol lleva el mojito?|Ron|Vodka|Ginebra|Tequila
 1bkcs88o3mi6u|¿Con qué carne se prepara el ossobuco?|Con ternera|Con pollo|Con cordero|Con cerdo
 qioofueyid5s|¿Qué verdura da su color al borsch?|La remolacha|El tomate|La lombarda|El pimiento
-knyvkagwhw44|¿Qué animal duerme boca abajo?|🦇 El murciélago|🐿️ La ardilla|🦉 El búho
+knyvkagwhw44|¿Qué animal duerme cabeza abajo?|🦇 El murciélago|🐿️ La ardilla|🦉 El búho
 n4xawi1pme7v4|¿Quién es el bebé de la oveja?|🐑 El cordero|🐮 El ternero|🐥 El pollito
 117rff6164vw3a|¿Qué animal lleva a su cría en una bolsa?|🦘 El canguro|🦒 La jirafa|🐘 El elefante
 1wj5dbi1qw8ai0|¿Qué animal construye presas en el río?|🦫 El castor|🦆 El pato|🐸 La rana
@@ -899,7 +899,7 @@ wjiehfumlown|¿Cuántos días tiene una semana?|7|5|10
 xw797i19ry5z6|¿Qué día va justo después del domingo?|El lunes|El sábado|El jueves
 bv33jy1h5xvq2|¿En qué ciudad está la torre Eiffel?|🗼 En París|🏖️ En Niza|⛰️ En Grenoble
 1wfrlum1vgcuws|¿Cómo se llama el planeta donde vivimos?|🌍 La Tierra|🪐 Saturno|🔴 Marte
-524sou18ilpp0|¿Cómo se llama una casa hecha con bloques de nieve?|🧊 Un iglú|⛺ Una tienda|🏰 Un castillo
+524sou18ilpp0|¿Cómo se llama una casa hecha con bloques de nieve?|🧊 Un iglú|⛺ Una tienda de campaña|🏰 Un castillo
 gz36fc1jguwh4|¿Qué echa un volcán?|🌋 Lava|🏖️ Arena|❄️ Nieve
 iujnhpidxwt|¿De qué colores es la bandera francesa?|Azul, blanca y roja|Verde, amarilla y azul|Negra, roja y amarilla
 1kmn9r7luwe0z|¿Dónde está París?|En Francia|En Japón|En Brasil
@@ -908,7 +908,7 @@ dl6a4f1qnken9|¿Dónde se comen muchos espaguetis?|🍝 En Italia|🐧 En el Pol
 19brx48f3kgj4|¿Cómo es el agua del mar?|🧂 Salada|🍬 Dulce|🌶️ Picante
 16vq7zm1u5uqs8|¿Quién lleva los mandos de un avión?|🧑‍✈️ El piloto|🧑‍🌾 El granjero|🧑‍🍳 El cocinero
 j9opvv1d2kt5x|¿Dónde viven los osos polares?|❄️ En el Ártico|🌵 En el desierto|🌴 En la jungla
-1kpy2re2fgq34|¿Cómo se llama la casa de un caballero de cuento?|🏰 El castillo|⛺ La tienda|🏢 El bloque de pisos
+1kpy2re2fgq34|¿Cómo se llama la casa de un caballero de cuento?|🏰 El castillo|⛺ La tienda de campaña|🏢 El bloque de pisos
 1qbmrm01s7upa4|¿En casa de qué animales entra Ricitos de Oro?|🐻 De los osos|🐺 De los lobos|🦊 De los zorros
 mft7wg12qoqs|¿Qué animal lleva botas en un cuento famoso?|🐱 El gato|🐶 El perro|🐴 El caballo
 17yajk11p1lym7|¿Quién duerme cien años en un cuento?|La Bella Durmiente|Cenicienta|Caperucita Roja
@@ -942,9 +942,9 @@ abrs0n1rtio7z|¿Qué come Winnie the Pooh?|🍯 Miel|🧀 Queso|🍕 Pizza
 1x90bxc0df29|¿En qué deporte se usa una raqueta?|🎾 En tenis|🏊 En natación|🏉 En rugby
 vfoy4y1k8xq32|¿Qué deporte se juega con un balón y una canasta?|🏀 El baloncesto|🎾 El tenis|🏊 La natación
 1vecbs41bwbvhm|¿Qué se le da al campeón?|🥇 Una medalla de oro|🥔 Una patata|🧦 Un calcetín
-1df3w91shyg01|¿Cuántos bolos hay en la bolera?|10|3|20
+1df3w91shyg01|¿Cuántos bolos hay que derribar en una pista de la bolera?|10|3|20
 xd5nqq17uglcy|¿Con qué se hace la mantequilla?|🥛 Con nata|🥚 Con huevos|🌾 Con harina
-rckafd11m7rux|¿Qué fruta se seca y se llama «pasa», negra y con hueso?|La ciruela|La naranja|El melón
+rckafd11m7rux|¿Qué fruta morada tiene hueso y, cuando se seca, se pone negra y arrugada?|La ciruela|La naranja|El melón
 1at5s2m118vo94|¿Con qué se hace el zumo de naranja?|🍊 Con naranjas|🍎 Con manzanas|🥕 Con zanahorias
 3clzxkhcriag|¿Qué fruta crece en racimos en la viña?|🍇 La uva|🍌 La ciruela|🍓 La fresa
 xq2fo7mrhtjn|¿Con qué se hacen las crepes?|🥚 Con harina, huevos y leche|🥬 Con lechuga|🐟 Con pescado
@@ -1000,7 +1000,7 @@ r8ra41rtltei|¿En qué país está la ciudad de Venecia?|En Italia|En Grecia|En 
 v9cfwc847ed2|¿Qué río pasa por Lyon y Aviñón?|El Ródano|El Sena|El Garona|El Loira
 rlijdth84cb3|¿En qué isla nació Napoleón Bonaparte?|En Córcega|En Sicilia|En Elba|En Santa Elena||Fue desterrado a Elba y luego a Santa Elena.
 w4fsb31pew0on|¿Qué rey de Francia fue guillotinado durante la Revolución?|Luis XVI|Luis XIV|Enrique IV|Francisco I
-2tkwze1vpozuc|¿Qué sabio desarrolló una vacuna contra la rabia en 1885?|Louis Pasteur|Pierre Curie|Gustave Eiffel|Thomas Edison
+2tkwze1vpozuc|¿Qué científico desarrolló una vacuna contra la rabia en 1885?|Louis Pasteur|Pierre Curie|Gustave Eiffel|Thomas Edison
 1w2hy221miarym|En tiempos de Julio César, ¿cómo llamaban los romanos a la actual Francia?|Galia|Germania|Hispania|Helvecia
 138qgn819udpiq|¿Con qué piedra se hacían herramientas en la prehistoria?|Con sílex|Con tiza|Con pizarra|Con carbón
 1tc31v011qk9wy|¿En qué palacio instaló su corte Luis XIV?|En Versalles|En Chambord|En Chenonceau|En Amboise
@@ -1030,7 +1030,7 @@ wqx2ofay118x|¿En qué museo está «La Gioconda»?|En el Louvre|En el Museo de 
 f0vb0416cu2gw|¿Qué músico compuso la «Pequeña serenata nocturna»?|Mozart|Beethoven|Vivaldi|Bach
 1vi6ohg132by0o|¿A qué familia de instrumentos pertenece el violín?|A la cuerda|Al viento metal|Al viento madera|A la percusión
 yoohxe1kr9kae|En «Cómo entrenar a tu dragón», ¿cómo se llama el dragón negro de Hipo?|Desdentao (Chimuelo)|Tormenta|Gruñón|Smaug
-e7fkop1gukr7l|En «Zootrópolis» («Zootopia»), ¿qué animal es Judy Hopps?|Una coneja|Una zorra|Una nutria|Una ratona
+e7fkop1gukr7l|En «Zootrópolis» («Zootopia»), ¿qué animal es Judy Hopps?|Una coneja|Una gata|Una nutria|Una ratona
 gbj8pr1wiu8jh|¿Quién es el gran villano de «Star Wars» con casco negro?|Darth Vader|Yoda|Han Solo|Luke Skywalker
 1j82myfrzpb5l|En «Encanto», ¿cuál es el apellido de Mirabel?|Madrigal|Rivera|Montoya|Ramírez
 1htbv6p104i76b|¿Durante qué fiesta mexicana ocurre la película «Coco»?|El Día de Muertos|La Navidad|El carnaval|La Pascua
@@ -1120,7 +1120,7 @@ epww151lcu40f|¿Qué red ayudaba a los esclavos estadounidenses a huir hacia el 
 135w9ob1rjkrrz|¿Qué ruta comercial unía China con el Mediterráneo?|La Ruta de la Seda|La Ruta del Ron|La Vía Apia|La Ruta del Ámbar
 271bbo1ge3m34|¿Qué jefe mongol fundó un inmenso imperio en el siglo XIII?|Gengis Kan|Atila|Kublai Kan|Tamerlán
 krroe74fvrkn|¿Qué ciudad estuvo dividida por un muro de 1961 a 1989?|Berlín|Viena|Praga|Varsovia
-4jwvfyn4tydw|¿Qué sabio fue condenado por la Iglesia en 1633 por sostener que la Tierra gira alrededor del Sol?|Galileo|Copérnico|Newton|Kepler
+4jwvfyn4tydw|¿Qué científico fue condenado por la Iglesia en 1633 por sostener que la Tierra gira alrededor del Sol?|Galileo|Copérnico|Newton|Kepler
 1yo46j117dklhr|¿Quién escribió «Germinal»?|Émile Zola|Victor Hugo|Gustave Flaubert|Guy de Maupassant
 1o6r7arrayizn|¿De qué isla es rey Ulises?|De Ítaca|De Creta|De Rodas|De Chipre
 66xq80v42dwa|¿Qué héroe griego mató al Minotauro?|Teseo|Perseo|Aquiles|Hércules
@@ -1271,7 +1271,7 @@ kl80m31injnqp|¿Quién dirigió «La dolce vita»?|Federico Fellini|Luchino Visc
 16k9387d2sb79|¿Qué dibujante creó «El árabe del futuro»?|Riad Sattouf|Joann Sfar|Lewis Trondheim|Christophe Blain
 126c9ga1mtn00q|¿Quién dirigió la película de animación «Mi vecino Totoro»?|Hayao Miyazaki|Isao Takahata|Satoshi Kon|Mamoru Hosoda
 rivgeavmo39o|En el bridge, ¿cuántas cartas recibe cada jugador?|13|12|10|8
-1j41008ai6eu6|En el póquer, ¿qué jugada gana al full?|El póker|El color|La escalera|El trío
+1j41008ai6eu6|En el póker, ¿qué jugada gana al full?|Cuatro cartas iguales|El color|La escalera|El trío
 qyeab11sca8mn|¿Cuántas cartas tiene una baraja de tarot francés?|78|52|54|72
 1fme4m11lvrs0v|¿Qué videojuego de 1980 tiene un círculo amarillo perseguido por fantasmas?|Pac-Man|Donkey Kong|Space Invaders|Frogger
 1sjyvxx11xb27v|¿Qué juego se juega con piedras blancas y negras en un tablero de 19 por 19 líneas?|El go|El backgammon|El awalé|El mahjong
@@ -1291,7 +1291,7 @@ rba1vs1egrcyk|¿De qué región es el vino Pouilly-Fuissé?|De Borgoña|De Alsac
 jz35i0z2hgwu|¿De qué país es originario el gulash?|De Hungría|De Polonia|De Austria|De Rumanía
 `,propres:`
 N|petits|m|En la canción, ¿qué hacen los pollitos cuando tienen hambre?|🐤 Dicen pío, pío|🐶 Dicen guau|🚗 Conducen
-N|petits|c|¿Quién se deja un diente bajo la almohada para el Ratoncito Pérez?|🧒 Los niños|🐟 Los peces|🤖 Los robots
+N|petits|c|¿Quiénes dejan un diente bajo la almohada para el Ratoncito Pérez?|🧒 Los niños|🐟 Los peces|🤖 Los robots
 N|petits|c|¿Quiénes traen regalos el 6 de enero montados en camellos?|🤴 Los Reyes Magos|🏴‍☠️ Los piratas|👨‍🚀 Los astronautas
 N|petits|u|¿Qué se come en España a medianoche en Nochevieja?|🍇 Doce uvas|🍕 Doce pizzas|🥕 Doce zanahorias
 N|enfants|c|¿Qué letra del alfabeto español no existe en francés ni en inglés?|La ñ|La w|La k|La y
@@ -1300,13 +1300,13 @@ N|enfants|c|¿Contra qué lucha don Quijote creyendo que son gigantes?|Contra mo
 N|enfants|u|¿Qué sopa fría de tomate es típica de Andalucía?|El gazpacho|El caldo gallego|La fabada|El cocido
 N|ados|c|¿Quién escribió «Don Quijote de la Mancha»?|Miguel de Cervantes|Lope de Vega|Federico García Lorca|Quevedo
 N|ados|g|¿Cuál es el pico más alto de España?|El Teide|El Mulhacén|El Aneto|El Naranjo de Bulnes
-N|ados|g|¿Qué país de América del Sur tiene dos sedes: Sucre y La Paz?|Bolivia|Ecuador|Paraguay|Perú
+N|ados|g|¿Qué país de América del Sur reparte sus poderes entre dos ciudades, Sucre y La Paz?|Bolivia|Ecuador|Paraguay|Perú
 N|ados|v|¿En qué año ganó España su primer Mundial masculino de fútbol?|2010|2006|2014|1998
 N|adultes|c|¿Quién escribió «La casa de Bernarda Alba»?|Federico García Lorca|Miguel Hernández|Antonio Machado|Pío Baroja
 N|adultes|h|¿En qué año empezó la guerra civil española?|1936|1931|1939|1945
 N|adultes|r|¿Quién pintó «El tres de mayo en Madrid»?|Francisco de Goya|Diego Velázquez|Joaquín Sorolla|Murillo
 N|adultes|p|¿Quién dirigió «Todo sobre mi madre»?|Pedro Almodóvar|Alejandro Amenábar|Luis Buñuel|Carlos Saura
-D|petits|c|¿Qué animal busca casa y novio en un cuento, y se llama ratita?|🐭 La ratita presumida|🐻 El oso|🐄 La vaca
+D|petits|c|En el cuento, ¿qué se compra la ratita presumida con la moneda que encuentra?|🎀 Un lacito|🚗 Un coche|🍕 Una pizza
 D|enfants|h|¿Cómo se llamaban los tres barcos de Colón? La Pinta, la Santa María y…|La Niña|La Reina|La Perla|La Victoria
 D|ados|g|¿Cuál es la capital de Extremadura?|Mérida|Badajoz|Cáceres|Trujillo
 D|ados|c|¿Qué escritora chilena ganó el Premio Nobel en 1945?|Gabriela Mistral|Isabel Allende|Alfonsina Storni|Violeta Parra

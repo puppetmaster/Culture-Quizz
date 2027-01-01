@@ -2,10 +2,10 @@
 // propres : questions posées seulement dans cette langue, N normale ou D difficile|âge|thème|question|réponses…
 (window.LANGUES??={}).pt={nom:'Português',textes:`
 À chacun des questions de son âge, à tous la même montagne. Qui atteindra le sommet ? => Perguntas para cada idade e a mesma montanha para todos. Quem chegará ao cume?
-Sentier ou paroi ? => Trilho ou falésia?
-Par le sentier, une bonne réponse vaut 2 étapes. Par la paroi, elle en vaut 3, mais une erreur fait redescendre d'une étape. La question finale compte double. => Pelo trilho, uma resposta certa vale 2 etapas. Pela falésia vale 3, mas um erro faz descer uma etapa. A pergunta final conta a dobrar.
+Sentier ou paroi ? => Trilho ou escarpa?
+Par le sentier, une bonne réponse vaut 2 étapes. Par la paroi, elle en vaut 3, mais une erreur fait redescendre d'une étape. La question finale compte double. => Pelo trilho, uma resposta certa vale 2 etapas. Pela escarpa vale 3, mas um erro faz descer uma etapa. A pergunta final conta a dobrar.
 Le sac à dos => A mochila
-Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Cinco ajudas, cada uma só se usa uma vez por jogo. Metade tira respostas erradas. Duo pede ajuda a um adversário e divide as etapas. Trocar substitui a pergunta de que não gostas. A corda evita uma queda na falésia. A bola de neve obriga alguém à tua altura ou à tua frente a responder às cegas.
+Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Cinco ajudas, cada uma só se usa uma vez por jogo. 50/50 tira respostas erradas. Duo pede ajuda a um adversário e divide as etapas. Trocar substitui a pergunta de que não gostas. A corda evita uma queda na escarpa. A bola de neve obriga alguém à tua altura ou à tua frente a responder às cegas.
 Les surprises => As surpresas
 Entre deux manches, la montagne s'en mêle : vent, verglas, brouillard, marmotte bavarde, ou défi à jouer devant tout le monde. Sans surprises, on joue le quiz tout simple. En voiture, tout se joue à la voix, sans défi ni écran pour la personne qui conduit. => Entre duas rondas, a montanha mete-se no jogo: vento, gelo, nevoeiro, uma marmota tagarela ou um desafio à frente de todos. Sem surpresas, joga-se o quiz simples. O modo carro joga-se com a voz, só em francês.
 Pour les tout-petits => Para os mais pequenos
@@ -15,10 +15,10 @@ Touchez un emblème pour en changer. => Toca num emblema para o mudar.
 Changer d'emblème : {} => Mudar de emblema: {}
 Prénom => Nome
 Âge => Idade
-Retirer {} => Retirar {}
+Retirer {} => Remover {}
 Langue de {} => Língua de {}
 Langue => Língua
-Ajouter un joueur => Juntar um jogador
+Ajouter un joueur => Adicionar um jogador
 Chacun sa langue => Cada um na sua língua
 Manches => Rondas
 Chrono (sauf 4 à 6 ans) => Cronómetro (exceto dos 4 aos 6 anos)
@@ -43,7 +43,7 @@ Bibliothèque de questions => Biblioteca de perguntas
 4-6 ans => 4-6 anos
 7-10 ans => 7-10 anos
 11-15 ans => 11-15 anos
-16 ans + => 16 anos +
+16 ans + => 16+ anos
 Tous les âges => Todas as idades
 Animaux => Animais
 Sciences => Ciências
@@ -81,7 +81,7 @@ Pour qui => Para quem
 Thème => Tema
 Enregistrer => Guardar
 Annuler => Cancelar
-Ajouter une question => Juntar uma pergunta
+Ajouter une question => Adicionar uma pergunta
 Chercher => Procurar
 Afficher => Mostrar
 Tous => Todos
@@ -94,7 +94,7 @@ Vos ajouts sont enregistrés sur cet appareil seulement. => As tuas perguntas fi
 {} questions => {} perguntas
 Masquer les réponses => Esconder as respostas
 Voir les réponses => Ver as respostas
-Vous n'avez pas encore ajouté de question ici. => Ainda não juntaste nenhuma pergunta aqui.
+Vous n'avez pas encore ajouté de question ici. => Ainda não adicionaste nenhuma pergunta aqui.
 Aucune question écartée. => Nenhuma pergunta posta de lado.
 Aucune question ne correspond à cette recherche. => Nenhuma pergunta corresponde à pesquisa.
 , difficile => , difícil
@@ -114,7 +114,7 @@ Question écartée : elle ne sortira plus. => Pergunta posta de lado: não volta
 Question remise dans le jeu. => Pergunta reposta no jogo.
 Mettre en pause => Pausa
 Reprendre => Retomar
-Couper le son => Tirar o som
+Couper le son => Desligar o som
 Activer le son => Ligar o som
 Vraiment quitter ? => Sair mesmo?
 Quitter la partie => Sair do jogo
@@ -135,7 +135,7 @@ Le hasard a choisi le thème. => A sorte escolheu o tema.
 Choisis ta voie, puis un thème. => Escolhe o caminho e depois um tema.
 Choisis ton thème. => Escolhe o teu tema.
 Une étape de plus par bonne réponse. => Mais uma etapa por cada resposta certa.
-La paroi paie plus, mais glisse plus. => A falésia dá mais, mas escorrega mais.
+La paroi paie plus, mais glisse plus. => A escarpa dá mais, mas escorrega mais.
 Thèmes cachés. => Temas escondidos.
 Vrai ou faux ? => Verdadeiro ou falso?
 Vrai => Verdadeiro
@@ -144,7 +144,7 @@ Tu as reçu une boule de neige ! => Levaste com uma bola de neve!
 Tu répondras à l'aveugle. => Vais ter de responder às cegas.
 Voie => Caminho
 Sentier => Trilho
-Paroi => Falésia
+Paroi => Escarpa
 , sans risque => , sem risco
 , plus dur => , mais difícil
 Corde : zéro chute => Corda: sem queda
@@ -161,12 +161,12 @@ Paf ! {} cherche encore d'où c'est venu. => Pumba! {} ainda está a tentar perc
  et  =>  e 
 Vent dans le dos => Vento pelas costas
 Ça pousse ! Pendant cette manche, chaque bonne réponse rapporte une étape de plus. => Que empurrão! Nesta ronda, cada resposta certa dá mais uma etapa.
-Verglas sur la paroi => Gelo na falésia
-Ça brille, c'est beau, ça glisse. Pendant cette manche, la paroi rapporte 4 étapes, mais une chute en coûte 2. => Brilha, é bonito e escorrega. Nesta ronda, a falésia vale 4 etapas, mas uma queda custa 2.
+Verglas sur la paroi => Gelo na escarpa
+Ça brille, c'est beau, ça glisse. Pendant cette manche, la paroi rapporte 4 étapes, mais une chute en coûte 2. => Brilha, é bonito e escorrega. Nesta ronda, a escarpa vale 4 etapas, mas uma queda custa 2.
 Brouillard => Nevoeiro
 On ne voit plus ses propres chaussures. Pendant cette manche, les thèmes sont cachés : choisissez à l'aveugle. => Nem se veem as botas. Nesta ronda, os temas estão escondidos: é preciso escolher às cegas.
 La marmotte sait tout => A marmota sabe tudo
-Enfin, c'est elle qui le dit. Pendant cette manche, elle souffle une réponse à chaque question : vrai ou faux ? Une bonne réponse vaut 1 étape, 2 par la paroi. => Enfim, é ela que o diz. Nesta ronda, sopra uma resposta em cada pergunta: verdadeiro ou falso? Acertar vale 1 etapa, ou 2 pela falésia.
+Enfin, c'est elle qui le dit. Pendant cette manche, elle souffle une réponse à chaque question : vrai ou faux ? Une bonne réponse vaut 1 étape, 2 par la paroi. => Pelo menos, é o que ela diz. Nesta ronda, sopra uma resposta em cada pergunta: verdadeiro ou falso? Acertar vale 1 etapa, ou 2 pela escarpa.
 Le télésiège est réparé ! => O teleférico está arranjado!
 Il grince, mais il monte. => Range, mas sobe.
 {} monte de 2 étapes sans transpirer. => {} sobe 2 etapas sem suar.
@@ -180,7 +180,7 @@ Réussi : +2 => Conseguido: +2
 Raté, mais bravo => Falhou, mas bravo
 Autre défi => Outro desafio
 On continue => Continuamos
-, par la paroi => , pela falésia
+, par la paroi => , pela escarpa
 La marmotte affirme : « {} » => A marmota afirma: «{}»
 Les réponses sont sous la neige ! => As respostas estão debaixo da neve!
 Choisis à l'aveugle. => Escolhe às cegas.
@@ -198,7 +198,7 @@ Raté, ce sera pour la prochaine ! => Falhaste! Fica para a próxima!
 La bonne réponse : {} => A resposta certa: {}
 Continuer => Continuar
 Qui vient t'aider ? => Quem te ajuda?
-Moitié-moitié => Metade
+Moitié-moitié => 50/50
 Moitié<span>-moitié</span> => 50/50
 Changer de question => Trocar de pergunta
 Changer<span> de question</span> => Trocar<span> de pergunta</span>
@@ -216,10 +216,10 @@ Revanche ! => Desforra!
 Changer les joueurs => Mudar os jogadores
 Plus belle glissade => Escorregadela mais bonita
 Star du refuge => Estrela do refúgio
-Casse-cou de la paroi => Sem medo da falésia
+Casse-cou de la paroi => Sem medo da escarpa
 As de la boule de neige => Ás da bola de neve
 Bonhomme de neige officiel => Boneco de neve oficial
-Grosse tête, petit sac => Grande cabeça, pequena mochila
+Grosse tête, petit sac => Cabeça grande, mochila pequena
 Prudence récompensée => Prudência recompensada
 Meilleur pique-nique => Melhor piquenique
 Plus belles chaussettes => Meias mais bonitas
@@ -286,7 +286,7 @@ Parle de tes pieds comme si c'étaient deux grandes vedettes. => Fala dos teus p
 Invente le nom et le slogan d'un dentifrice goût raclette. => Inventa o nome e o slogan de uma pasta de dentes com sabor a queijo.
 Explique ce qu'est une fourchette à un extraterrestre qui n'en a jamais vu. => Explica o que é um garfo a um extraterrestre que nunca viu nenhum.
 Donne trois excuses très sérieuses pour ne pas ranger ta chambre. => Dá três desculpas muito sérias para não arrumares o quarto.
-Dis « J'ai perdu mon fromage » de trois façons : triste, amoureuse, puis très snob. => Diz «Perdi o meu queijo» de três maneiras: com tristeza, com paixão e com muita elegância.
+Dis « J'ai perdu mon fromage » de trois façons : triste, amoureuse, puis très snob. => Diz «Perdi o meu queijo» de três maneiras: com tristeza, com paixão e com um ar muito snobe.
 Fais la publicité d'un caillou : il faut nous donner envie de l'acheter. => Faz publicidade a uma pedrinha: temos de ter vontade de a comprar.
 Récite la recette des crêpes comme un robot enrhumé. => Recita a receita dos crepes como um robô constipado.
 Donne à chaque joueur un nom de fromage et explique pourquoi. => Dá a cada jogador um nome de queijo e explica porquê.
@@ -294,7 +294,7 @@ Raconte « Les Trois Petits Cochons » en trois phrases, du point de vue du loup
 Invente une loi ridicule et défends-la comme un ministre. => Inventa uma lei ridícula e defende-a como num debate político.
 Raconte tes vacances pendant 20 secondes sans jamais dire « euh ». => Fala das tuas férias durante 20 segundos sem nunca dizeres «hum».
 Lis-nous le bulletin scolaire d'une marmotte qui dort en classe. => Lê-nos as notas de uma marmota que adormece nas aulas.
-Fais parler ton nez : de quoi se plaint-il ? => Deixa falar o teu nariz: de que se queixa ele?
+Fais parler ton nez : de quoi se plaint-il ? => Dá voz ao teu nariz: de que se queixa ele?
 Remercie le jury : tu viens de gagner le prix de la plus belle sieste. => Agradece ao júri: acabaste de ganhar o prémio da sesta mais bonita.
 Laisse un message sur le répondeur du yéti, qui t'a encore emprunté tes chaussettes. => Deixa uma mensagem ao iéti, que voltou a levar as tuas meias emprestadas.
 Explique très sérieusement pourquoi les vaches ne jouent pas au tennis. => Explica muito a sério porque é que as vacas não jogam ténis.
@@ -338,7 +338,7 @@ ioopl1aojrpp|Que animal é o rei da savana nas histórias?|🦁 O leão|🐭 O r
 1pkphbc1rao200|Que animal anda sem patas, a ondular?|🐍 A cobra|🐴 O cavalo|🐶 O cão
 vsifj31x0hvx3|Que animal tem uma linda cauda farfalhuda e gosta de avelãs?|🐿️ O esquilo|🐊 O crocodilo|🐧 O pinguim
 1lpxeal1wvkcen|Que animal tem picos nas costas?|🦔 O ouriço|🐱 O gato|🐸 A rã
-u7vkrf1ycgxr7|O que está muito frio?|🧊 Um cubo de gelo|🔥 O fogo|☀️ O sol
+u7vkrf1ycgxr7|O que é muito frio?|🧊 Um cubo de gelo|🔥 O fogo|☀️ O sol
 5z066b1egwvut|O que é mais pesado?|🐘 Um elefante|🐜 Uma formiga|🪶 Uma pena
 gmfqa81xztnfq|O que atrai os clipes de metal?|🧲 Um íman|🧽 Uma esponja|🪵 Um pedaço de madeira
 1l1txmc9zr0f2|Em que se transforma a água quando faz muito frio?|🧊 Em gelo|🔥 Em fogo|☁️ Em fumo
@@ -354,7 +354,7 @@ tv826d1cekn0t|O que se vê no céu quando há chuva e sol ao mesmo tempo?|🌈 U
 5t3r7waa7n0c|Quando se veem melhor as estrelas?|🌙 À noite|☀️ Ao meio-dia|🥐 Ao pequeno-almoço
 16em3wm1gsw12e|Com que cheiramos as coisas?|👃 Com o nariz|👂 Com as orelhas|✋ Com as mãos
 dnt19k1lcdy6a|Quantos dedos tens numa mão?|5|3|10
-cxfh5tix751f|Com que ouvimos os sons?|👂 Com as orelhas|👃 Com o nariz|👀 Com os olhos
+cxfh5tix751f|Com que ouvimos os sons?|👂 Com os ouvidos|👃 Com o nariz|👀 Com os olhos
 7rm6b1e29ssr|Com que lavamos os dentes?|🪥 Com uma escova de dentes|🧹 Com uma vassoura|🖌️ Com um pincel
 opurtamvfw2k|Com que saboreamos a comida?|👅 Com a língua|👂 Com as orelhas|🦶 Com os pés
 1xqnb7cn09c4a|Quantos olhos tens?|2|1|4
@@ -369,7 +369,7 @@ n2quku127jkg2|Quanto é 3 + 1?|4|2|6
 1nqhoxdwq4tkt|O que flutua no mar?|⛵ O barco|🚌 O autocarro|🚂 O comboio
 15x98or1qtcb3h|Onde há muita areia?|🏖️ Na praia|🏫 Na sala de aula|🛁 Na banheira
 13yhk2l1wu1wcd|Quem apaga os incêndios?|🚒 Os bombeiros|👩‍🍳 Os cozinheiros|👩‍🏫 As professoras
-eojmjscx0ww0|Com que semáforo têm os carros de parar?|🔴 Vermelho|🟢 Verde|🔵 Azul
+eojmjscx0ww0|De que cor está o semáforo quando os carros têm de parar?|🔴 Vermelho|🟢 Verde|🔵 Azul
 1iumoseicbml0|Onde vive o pinguim-imperador?|🧊 No gelo|🌳 Na floresta|🌵 Num deserto de areia
 at53u51rclf13|Aonde vamos quando estamos doentes?|👩‍⚕️ Ao médico|💇 Ao cabeleireiro|🎪 Ao circo
 15za5mm1seo83k|Quem vende o pão?|🥖 O padeiro|🚒 O bombeiro|👮 O polícia
@@ -446,13 +446,13 @@ puhxkn16pf1mb|De que cor é um limão maduro?|🟡 Amarelo|🔵 Azul|🟣 Roxo
 hdqpan1sorar3|Que fruto é comprido e amarelo, e é preciso descascar?|🍌 A banana|🍒 A cereja|🍇 A uva
 1l85zo91yxobpb|Quantas patas tem uma aranha?|8|6|10|4||É por isso que a aranha não é um inseto: os insetos têm 6.
 lylj5tllnoc3|Qual é o animal terrestre mais rápido?|A chita|O leão|O cavalo|A avestruz||Pode passar dos 100 km/h, mas só em distâncias curtas.
-1hfhdfx1vkfxtd|Como se chama a cria da égua?|O potro|O vitelo|O corço|O cabrito
+1hfhdfx1vkfxtd|Como se chama a cria da égua?|O potro|O vitelo|O enho|O cabrito
 1vi42eg9ktqh6|Como se chama a cria da rã?|O girino|O alevim|A lagarta|O patinho
 1kfhm4t5din1v|Qual destes animais é um mamífero?|O golfinho|O tubarão|O atum|A sardinha||O golfinho respira ar e amamenta as crias.
 ms3pgn185x1mv|Qual é o maior animal do mundo?|A baleia-azul|O elefante|A girafa|O tubarão-branco
 1q0ukilpg7hq5|O que come sobretudo o panda-gigante?|Bambu|Peixe|Mel|Insetos
 gxfu9e1342cu4|Que ave não consegue voar?|A avestruz|O pombo|O cisne|A gaivota
-17880p1g2e7nr|Como se chama a fêmea do veado?|A corça (cerva)|A cabra|A javalina|A ovelha
+17880p1g2e7nr|Como se chama a fêmea do veado?|A cerva|A cabra|A javalina|A ovelha
 1mm02pm1uqpdxk|Onde vive a toupeira?|Debaixo da terra|Nas árvores|Na água|Nas colmeias
 14cyiezf30uux|O que faz a marmota no inverno?|Hiberna|Migra|Escava lagos|Põe ovos
 1hwcj381jfr4ac|Como se chama a casa das abelhas de um apicultor?|A colmeia|A toca|A coelheira|O covil
@@ -525,7 +525,7 @@ c5zcfb1odsy87|Que animal pré-histórico parecia um elefante muito peludo?|O mam
 wb3zz912pjkc9|Que escrita usavam os antigos egípcios?|Os hieróglifos|O alfabeto latino|As runas|O braille
 zzjtm51lgnz5d|Que heroína ajudou a libertar a cidade francesa de Orleães em 1429?|Joana d'Arc|Marie Curie|Leonor da Aquitânia|Maria Antonieta
 zmbbrh10t4oq9|O que se celebra em França a 14 de julho?|O dia nacional|O armistício de 1918|O Dia do Trabalhador|O Dia de Reis
-573vcs1cuhbqo|Como se costuma chamar aos barcos viquingues?|Drakkars|Submarinos|Paquetes|Gaivotas a pedais
+573vcs1cuhbqo|Como se costuma chamar aos barcos viquingues?|Drakkars|Submarinos|Paquetes|Gaivotas a pedais||Os Viquingues diziam antes «langskip», o barco comprido.
 5kajlkmrr5vg|Que arma usava um cavaleiro a cavalo num torneio?|A lança|O canhão|A espingarda|O bumerangue
 1l60doz1xfgkg3|Onde colocavam os faraós depois de mumificados?|Num sarcófago|Num drakkar|Numa ânfora|Num cofre-forte
 34bnk8lesooe|Que ponte móvel protegia a entrada de um castelo?|A ponte levadiça|A ponte suspensa|O viaduto|A ponte pedonal
@@ -546,7 +546,7 @@ hm31ar1vvh6n1|Em «O Livro da Selva», como se chama o urso?|Balu|Baguera|Kaa|Ak
 1rgx70t1hvu03f|Quais são as três cores primárias da pintura na escola?|Azul, vermelho e amarelo|Verde, laranja e roxo|Preto, branco e cinzento|Rosa, verde e castanho
 vuzg26195kcyq|Como se chama um quadro que mostra o rosto de uma pessoa?|Um retrato|Uma paisagem|Uma natureza-morta|Um fresco
 1lhpm921p4xhm0|Como se chama a arte japonesa de dobrar papel?|Origâmi|Quimono|Karaoke|Judo
-rabm65g338ub|Onde mistura as cores quem pinta?|Na paleta|No cavalete|Na moldura|No cinzel
+rabm65g338ub|Onde é que os pintores misturam as tintas?|Na paleta|No cavalete|Na moldura|No cinzel
 m56cy61wuuois|Quem faz estátuas?|O escultor|O luthier|O bailarino|O cantor
 v6qlecy8kho0|Quantas cordas tem um violino?|4|6|5|8
 t42zmb32rzdv|Quantas cordas tem uma guitarra clássica?|6|4|5|8
@@ -614,7 +614,7 @@ ezlku0yksc6q|Quantos pares de patas tem uma aranha?|4|3|5|6
 cbfwt29vvd74|Como se chama a passagem de girino a rã?|A metamorfose|A hibernação|A migração|A muda
 1srb8d91f2v515|Que animal marinho consegue regenerar um braço perdido?|A estrela-do-mar|O golfinho|O atum|A sardinha
 18vbe2eljp4y0|Qual é o símbolo químico do ouro?|Au|Or|Ag|Go||Vem do latim «aurum». Ag é o símbolo da prata.
-1jrromlx19j8f|Qual é a velocidade aproximada da luz no vazio?|300 000 km/s|30 000 km/s|3 000 km/s|340 m/s||340 m/s é a velocidade do som no ar.
+1jrromlx19j8f|Qual é a velocidade aproximada da luz no vácuo?|300 000 km/s|30 000 km/s|3 000 km/s|340 m/s||340 m/s é a velocidade do som no ar.
 14hqx931va6f8j|Que gás é o mais abundante no ar?|O azoto|O oxigénio|O dióxido de carbono|O árgon||Representa cerca de 78 % do ar.
 112djhjwff5az|Em informática, quantos bits tem um byte?|8|2|10|16
 14k33mm1boc43g|Qual é a fórmula química da água?|H₂O|CO₂|O₂|NaCl
@@ -711,7 +711,7 @@ nxu89x3o6gsf|Que heroína dos «Jogos da Fome» usa o arco?|Katniss|Primrose|Rue
 ap8dmebgehkq|No filme «Avatar», como se chama o mundo dos Na'vi?|Pandora|Tatooine|Arrakis|Krypton
 18xzvmu26d0x2|Que pequena personagem verde é um mestre Jedi que fala de forma estranha?|Yoda|Chewbacca|R2-D2|Jabba
 1lsbre010bthi|Que super-herói é o Bruce Wayne?|Batman|Super-Homem|Homem de Ferro|Homem-Aranha
-q4cc60181gl3a|Que manga segue o Luffy e a sua tripulação de piratas?|One Piece|Naruto|Bleach|Dragon Ball
+q4cc60181gl3a|Que manga conta as aventuras do Luffy e da sua tripulação de piratas?|One Piece|Naruto|Bleach|Dragon Ball
 u5szqfp65xo3|Em «Naruto», qual é o sonho do herói?|Ser Hokage|Ser pirata|Ser cozinheiro|Encontrar sete bolas de cristal
 opb2m1deecdw|Que super-herói vem do planeta Krypton?|Super-Homem|Batman|Flash|Aquaman
 uvri4yx5cehc|Como se chama o pai do Bart Simpson?|Homer|Ned|Moe|Milhouse
@@ -739,7 +739,7 @@ qgdxos13l3wdw|De que país vem a paelha?|De Espanha|De Itália|De Portugal|Do M�
 v1fxzh1tozzev|Que ingrediente faz crescer a massa do pão?|O fermento|O sal|O açúcar em pó|O óleo
 wrtun51ngl8ex|De que país vêm os tacos?|Do México|Da Argentina|De Itália|De Portugal
 1vmscq212pjmym|Que erva é a base do pesto genovês?|O manjericão|A salsa|A hortelã|O espinafre
-jbagya1y2utcs|O que faz a coruja?|Pia|Uiva|Grasna|Brame||O lobo uiva, o ganso grasna e o veado brame.
+jbagya1y2utcs|Que som faz a coruja?|Pia|Uiva|Grasna|Brame||O lobo uiva, o ganso grasna e o veado brame.
 7xwzo41agtavq|A que família pertence o lince?|Aos felídeos|Aos canídeos|Aos mustelídeos|Aos ursídeos
 1mg1zw5nreqfp|Como se chama a ciência que estuda as aves?|A ornitologia|A entomologia|A ictiologia|A herpetologia
 i61vxn65ri0t|Que cetáceo tem um longo dente em espiral?|O narval|A beluga|O cachalote|O boto||O seu «corno» é na verdade um dente.
@@ -756,7 +756,7 @@ lslgm6s3bfq|Que animal é um palmípede?|O pato|O falcão|O pombo|A galinha
 1nauxbsyz0ggc|Qual é o número atómico do carbono?|6|8|12|14
 1l7uouzzilrrh|Quem descobriu a penicilina em 1928?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
 15e0a88bbq0ve|Qual é a unidade da resistência elétrica?|O ohm|O watt|O farad|O coulomb
-1q50uyg1vx8sto|Que sábio formulou a lei da gravitação universal?|Isaac Newton|Galileu|Johannes Kepler|Albert Einstein
+1q50uyg1vx8sto|Que cientista formulou a lei da gravitação universal?|Isaac Newton|Galileu|Johannes Kepler|Albert Einstein
 qp2crqxi6i10|Que metal é líquido à temperatura ambiente?|O mercúrio|O chumbo|O estanho|O zinco
 1oej8lo1ahfq0g|Qual é o símbolo químico do potássio?|K|P|Po|Pt
 1cay49r11g75in|Que físico deu o nome à unidade de frequência?|Hertz|Watt|Volta|Pascal
@@ -878,7 +878,7 @@ t1mvs4eejqlq|Que animal tece uma teia?|🕷️ A aranha|🐜 A formiga|🐝 A ab
 7slsx81qin62k|Quantas patas tem um pássaro?|2|4|6
 ogjg5tbgn70d|Como se chama a casinha do cão?|🏠 A casota|🐝 A colmeia|🪺 O ninho
 wzbv0eq3q2j2|Que ave consegue repetir palavras?|🦜 O papagaio|🦆 O pato|🐔 A galinha
-1y8wonl1k9zgcv|Qual é o animal maior?|🐋 A baleia|🐘 O elefante|🦒 A girafa
+1y8wonl1k9zgcv|Qual destes animais é o maior?|🐋 A baleia|🐘 O elefante|🦒 A girafa
 183f8m167mxbq|Em que se transforma um cubo de gelo ao sol?|💧 Em água|🪨 Numa pedra|❄️ Em neve
 yo2be7ahl21t|O que é preciso para ver no escuro?|🔦 Uma lanterna|🥄 Uma colher|🧦 Umas meias
 1bpykmm103hbz6|Qual destes objetos flutua na água?|🪵 Um pedaço de madeira|🪨 Uma pedra|🔑 Uma chave
@@ -909,7 +909,7 @@ dl6a4f1qnken9|Onde se come muito esparguete?|🍝 Em Itália|🐧 No Polo Sul|�
 16vq7zm1u5uqs8|Quem está aos comandos de um avião?|🧑‍✈️ O piloto|🧑‍🌾 O agricultor|🧑‍🍳 O cozinheiro
 j9opvv1d2kt5x|Onde vivem os ursos-polares?|❄️ No Ártico|🌵 No deserto|🌴 Na selva
 1kpy2re2fgq34|Como se chama a casa de um cavaleiro das histórias?|🏰 O castelo|⛺ A tenda|🏢 O prédio
-1qbmrm01s7upa4|Em casa de que animais entra a Caracolinhos Dourados?|🐻 Dos ursos|🐺 Dos lobos|🦊 Das raposas
+1qbmrm01s7upa4|Em casa de que animais entra a Caracóis Dourados?|🐻 Dos ursos|🐺 Dos lobos|🦊 Das raposas
 mft7wg12qoqs|Que animal usa botas numa história famosa?|🐱 O gato|🐶 O cão|🐴 O cavalo
 17yajk11p1lym7|Quem dorme cem anos numa história?|A Bela Adormecida|A Cinderela|O Capuchinho Vermelho
 7qc831tug2o5|Quem vive numa lâmpada mágica?|🧞 O génio|🧜 A sereia|🐺 O lobo
@@ -930,8 +930,8 @@ h1f4u1paqeez|Que animal é o Bambi?|🦌 Um veadinho|🐰 Um coelho|🐻 Um ursi
 1nffmmyp5oia4|Como se chama o irmão da Porquinha Peppa?|George|Pedro|Sacha
 skm9xf1kvjbxl|Como se chama o rapaz que dirige a «Patrulha Pata»?|Ryder|Marshall|Chase
 e7p7qj13ipjrh|Na «Patrulha Pata», o que é o Marshall, o dálmata?|🚒 Bombeiro|🍞 Padeiro|📬 Carteiro
-qhoiual79tjm|Como se chama o cão do Mickey?|🐶 Pluto|🦆 Donald|🐿️ Chip
-zsilg2tgnikg|Como se chama o amigo tigre do Winnie the Pooh?|🐯 Tigre|🐷 Piglet|🐴 Igor
+qhoiual79tjm|Como se chama o cão do Mickey?|🐶 Pluto|🦆 Donald|🐿️ Tico
+zsilg2tgnikg|Como se chama o amigo às riscas do Winnie the Pooh, que anda sempre aos saltos?|🐯 Tigre|🐷 Piglet|🐴 Igor
 abrs0n1rtio7z|O que come o Winnie the Pooh?|🍯 Mel|🧀 Queijo|🍕 Piza
 16imjfextdq7k|Como se chama o elefante dos livros que usa um fato verde?|🐘 Babar|🦒 Sofia|🐭 Mimi
 1p1vz641fhbly4|Quem é o feiticeiro mau que persegue os Estrumpfes (Smurfs)?|🧙 Gargamel|🐱 Azrael|🧔 Grande Estrumpfe
@@ -948,7 +948,7 @@ rckafd11m7rux|Que fruto, depois de seco, fica preto e enrugado e tem caroço?|A 
 1at5s2m118vo94|Com que se faz o sumo de laranja?|🍊 Com laranjas|🍎 Com maçãs|🥕 Com cenouras
 3clzxkhcriag|Que fruto cresce em cachos na vinha?|🍇 A uva|🍌 A ameixa|🍓 O morango
 xq2fo7mrhtjn|Com que se fazem os crepes?|🥚 Com farinha, ovos e leite|🥬 Com alface|🐟 Com peixe
-yllx2p1a1y325|Como se chama a cria da lebre?|O lebracho|O láparo|O leitão|O corço||O láparo é a cria do coelho.
+yllx2p1a1y325|Como se chama a cria da lebre?|O lebracho|O láparo|O leitão|O enho||O láparo é a cria do coelho.
 1rmpucaxrtopw|Qual é a ave mais alta e mais pesada do mundo?|A avestruz|A águia-real|O cisne|O albatroz||O albatroz-errante é o que tem maior envergadura.
 n4bli91df9lpb|Como se chama um animal que só come plantas?|Herbívoro|Carnívoro|Omnívoro|Insetívoro
 1syp321os1q9b|Como respiram os peixes debaixo de água?|Pelas guelras|Pelos pulmões|Pelas barbatanas|Pelas escamas
@@ -1000,7 +1000,7 @@ r8ra41rtltei|Em que país fica a cidade de Veneza?|Em Itália|Na Grécia|Em Espa
 v9cfwc847ed2|Que rio passa em Lyon e em Avinhão?|O Ródano|O Sena|O Garona|O Loire
 rlijdth84cb3|Em que ilha nasceu Napoleão Bonaparte?|Na Córsega|Na Sicília|Em Elba|Em Santa Helena||Foi exilado em Elba e depois em Santa Helena.
 w4fsb31pew0on|Que rei de França foi guilhotinado durante a Revolução?|Luís XVI|Luís XIV|Henrique IV|Francisco I
-2tkwze1vpozuc|Que sábio criou uma vacina contra a raiva em 1885?|Louis Pasteur|Pierre Curie|Gustave Eiffel|Thomas Edison
+2tkwze1vpozuc|Que cientista criou uma vacina contra a raiva em 1885?|Louis Pasteur|Pierre Curie|Gustave Eiffel|Thomas Edison
 1w2hy221miarym|No tempo de Júlio César, que nome davam os Romanos à atual França?|Gália|Germânia|Hispânia|Helvécia
 138qgn819udpiq|Com que pedra se faziam ferramentas na Pré-História?|Com sílex|Com giz|Com ardósia|Com carvão
 1tc31v011qk9wy|Em que palácio instalou Luís XIV a sua corte?|Em Versalhes|Em Chambord|Em Chenonceau|Em Amboise
@@ -1035,7 +1035,7 @@ gbj8pr1wiu8jh|Quem é o grande vilão de capacete preto em «Star Wars»?|Darth 
 1j82myfrzpb5l|Em «Encanto», qual é o apelido da Mirabel?|Madrigal|Rivera|Montoya|Ramirez
 1htbv6p104i76b|Durante que festa mexicana se passa o filme «Coco»?|O Dia dos Mortos|O Natal|O Carnaval|A Páscoa
 1ap9dbo1pfsgks|Em que região fica a aldeia de Astérix?|Na Armórica|Na Provença|Na Alsácia|Na Córsega
-1iv8zjpynrdij|Como se chama a esquila amiga do SpongeBob?|Sandy|Pearl|Karen|Senhora Puff
+1iv8zjpynrdij|Como se chama a amiga do SpongeBob que é um esquilo?|Sandy|Pearl|Karen|Senhora Puff
 mnwomz1m8btb5|Que cão trapalhão segue o Lucky Luke nas aventuras?|Rantanplan|Milu|Ideiafix|Snoopy
 kw9pxidy9gau|Como se chama o cão do Charlie Brown?|Snoopy|Scooby-Doo|Pluto|Milu
 a9us311lrwodv|Qual é o primeiro nome de Parker, o rapaz que se torna o Homem-Aranha?|Peter|Bruce|Clark|Tony
@@ -1111,7 +1111,7 @@ v8s4jg1qbum4o|Que país da América do Sul tem mais habitantes?|O Brasil|A Argen
 h0cawu1w4zo6o|Em que ano foi abolida definitivamente a escravatura nas colónias francesas?|1848|1789|1794|1905||Abolida uma primeira vez em 1794, foi restabelecida por Napoleão Bonaparte em 1802.
 10mywc01ckdlga|Que presidente americano dirigiu a União durante a Guerra da Secessão?|Abraham Lincoln|George Washington|Thomas Jefferson|Theodore Roosevelt
 eol8tp1bszmd1|Como se chamava o regime de segregação racial da África do Sul?|O apartheid|A servidão|O protetorado|A lei seca
-d1a6tews8a7k|Que cidade grega era famosa pela educação militar das crianças?|Esparta|Atenas|Corinto|Delfos
+d1a6tews8a7k|Que cidade grega era famosa pela educação militar dos rapazes?|Esparta|Atenas|Corinto|Delfos
 bmoakcexwac2|Em que cidade foi assassinado o arquiduque Francisco Fernando em 1914?|Em Sarajevo|Em Viena|Em Belgrado|Em Budapeste
 1p4zra0sap1su|Que cidade japonesa foi destruída por uma bomba atómica a 6 de agosto de 1945?|Hiroxima|Nagasáqui|Tóquio|Quioto||Nagasáqui foi atingida três dias depois.
 18ywvhlcxfq3|Em que batalha de 1916 lutaram franceses e alemães durante quase dez meses?|Em Verdun|No Marne|Em Austerlitz|Em Dunquerque
@@ -1120,7 +1120,7 @@ epww151lcu40f|Que rede ajudava os escravos americanos a fugir para o norte?|O Ca
 135w9ob1rjkrrz|Que rota comercial ligava a China ao Mediterrâneo?|A Rota da Seda|A Rota do Rum|A Via Ápia|A Rota do Âmbar
 271bbo1ge3m34|Que chefe mongol fundou um império imenso no século XIII?|Gengis Khan|Átila|Kublai Khan|Tamerlão
 krroe74fvrkn|Que cidade esteve dividida por um muro de 1961 a 1989?|Berlim|Viena|Praga|Varsóvia
-4jwvfyn4tydw|Que sábio foi condenado pela Igreja em 1633 por defender que a Terra gira à volta do Sol?|Galileu|Copérnico|Newton|Kepler
+4jwvfyn4tydw|Que cientista foi condenado pela Igreja em 1633 por defender que a Terra gira à volta do Sol?|Galileu|Copérnico|Newton|Kepler
 1yo46j117dklhr|Quem escreveu «Germinal»?|Émile Zola|Victor Hugo|Gustave Flaubert|Guy de Maupassant
 1o6r7arrayizn|De que ilha é rei Ulisses?|De Ítaca|De Creta|De Rodes|De Chipre
 66xq80v42dwa|Que herói grego matou o Minotauro?|Teseu|Perseu|Aquiles|Hércules
@@ -1176,7 +1176,7 @@ sbfm9lcaq4cl|O que estuda a herpetologia?|Os répteis e os anfíbios|Os vírus|O
 a5acv3tpipsp|Que animal é um pinípede?|A foca|O golfinho|A lontra|O manatim
 kdg5dmibh7wg|Que ave costuma pôr os ovos em ninhos alheios?|O cuco|O melro|A pega|O gaio
 5ufies1b1n6s6|Qual é o único mamífero coberto de verdadeiras escamas de queratina?|O pangolim|O tatu|A equidna|O ouriço||A carapaça do tatu é feita de placas ósseas.
-1tyhdum140anka|Que metal tem o símbolo químico W?|O tungsténio (volfrâmio)|O vanádio|O zircónio|A platina||Portugal foi um grande produtor de volfrâmio na Segunda Guerra Mundial.
+1tyhdum140anka|Que metal tem o símbolo químico W?|O tungsténio|O vanádio|O zircónio|A platina||Também se chama volfrâmio, daí o W. Portugal foi um grande produtor deste metal na Segunda Guerra Mundial.
 jqi8joo230bi|Qual é o elemento químico mais abundante do Universo?|O hidrogénio|O hélio|O oxigénio|O carbono
 l31psp1s0ne7x|Que partícula foi observada pela primeira vez no CERN em 2012?|O bosão de Higgs|O neutrino|O quark top|O positrão
 3mzdxj1rnvojp|Qual é o pH da água pura a 25 °C?|7|1|5|14

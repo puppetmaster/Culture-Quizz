@@ -5,7 +5,7 @@
 Sentier ou paroi ? => Pfad oder Steilwand?
 Par le sentier, une bonne réponse vaut 2 étapes. Par la paroi, elle en vaut 3, mais une erreur fait redescendre d'une étape. La question finale compte double. => Auf dem Pfad ist eine richtige Antwort 2 Etappen wert. An der Steilwand sind es 3, aber ein Fehler kostet eine Etappe. Die letzte Frage zählt doppelt.
 Le sac à dos => Der Rucksack
-Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Fünf Hilfen, jede einmal pro Spiel. Halbe-halbe streicht falsche Antworten. Duo holt die Hilfe eines Gegners und teilt die Etappen. Tauschen ersetzt eine Frage, die dir nicht gefällt. Das Seil verhindert einen Sturz an der Steilwand. Mit dem Schneeball muss jemand auf deiner Höhe oder vor dir blind antworten.
+Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle. => Fünf Hilfen, jede einmal pro Spiel. Halbe-halbe streicht falsche Antworten. Duo holt die Hilfe eines Gegners und teilt die Etappen. Tauschen ersetzt eine Frage, die dir nicht gefällt. Das Seil verhindert einen Sturz an der Steilwand. Der Schneeball zwingt jemanden auf deiner Höhe oder vor dir, blind zu antworten.
 Les surprises => Die Überraschungen
 Entre deux manches, la montagne s'en mêle : vent, verglas, brouillard, marmotte bavarde, ou défi à jouer devant tout le monde. Sans surprises, on joue le quiz tout simple. En voiture, tout se joue à la voix, sans défi ni écran pour la personne qui conduit. => Zwischen zwei Runden mischt der Berg mit: Wind, Eis, Nebel, ein plapperndes Murmeltier oder eine Aufgabe vor allen anderen. Ohne Überraschungen spielt man einfach das Quiz. Der Automodus wird mit der Stimme gespielt, nur auf Französisch.
 Pour les tout-petits => Für die Kleinsten
@@ -160,7 +160,7 @@ Paf ! {} a un glaçon dans le cou. => Platsch! {} hat einen Eiszapfen im Nacken.
 Paf ! {} cherche encore d'où c'est venu. => Platsch! {} überlegt noch, wo das herkam.
  et  =>  und 
 Vent dans le dos => Rückenwind
-Ça pousse ! Pendant cette manche, chaque bonne réponse rapporte une étape de plus. => Das schiebt! In dieser Runde bringt jede richtige Antwort eine Etappe mehr.
+Ça pousse ! Pendant cette manche, chaque bonne réponse rapporte une étape de plus. => Das gibt Schub! In dieser Runde bringt jede richtige Antwort eine Etappe mehr.
 Verglas sur la paroi => Eis an der Steilwand
 Ça brille, c'est beau, ça glisse. Pendant cette manche, la paroi rapporte 4 étapes, mais une chute en coûte 2. => Es glitzert, es ist schön, es ist glatt. In dieser Runde bringt die Steilwand 4 Etappen, aber ein Sturz kostet 2.
 Brouillard => Nebel
@@ -211,7 +211,7 @@ Lire dans les autres langues => In den anderen Sprachen lesen
 4e => 4.
 5e => 5.
 6e => 6.
-Les prix du refuge => Die Preise der Berghütte
+Les prix du refuge => Die Auszeichnungen der Berghütte
 Revanche ! => Revanche!
 Changer les joueurs => Mitspieler ändern
 Plus belle glissade => Schönste Rutschpartie
@@ -296,7 +296,7 @@ Raconte tes vacances pendant 20 secondes sans jamais dire « euh ». => Erzähl 
 Lis-nous le bulletin scolaire d'une marmotte qui dort en classe. => Lies uns das Zeugnis eines Murmeltiers vor, das im Unterricht schläft.
 Fais parler ton nez : de quoi se plaint-il ? => Lass deine Nase sprechen: Worüber beschwert sie sich?
 Remercie le jury : tu viens de gagner le prix de la plus belle sieste. => Bedanke dich bei der Jury: Du hast den Preis für das schönste Nickerchen gewonnen.
-Laisse un message sur le répondeur du yéti, qui t'a encore emprunté tes chaussettes. => Hinterlass dem Yeti eine Nachricht, weil er schon wieder deine Socken geliehen hat.
+Laisse un message sur le répondeur du yéti, qui t'a encore emprunté tes chaussettes. => Sprich dem Yeti auf den Anrufbeantworter: Er hat sich schon wieder deine Socken ausgeliehen.
 Explique très sérieusement pourquoi les vaches ne jouent pas au tennis. => Erkläre ganz ernst, warum Kühe nicht Tennis spielen.
 Chante « Au clair de la lune » en remplaçant tous les mots par « fromage ». => Sing „Zum Geburtstag viel Glück“ und ersetze jedes Wort durch „Käse“.
 Marche comme un pingouin très pressé d'aller aux toilettes. => Geh wie ein Pinguin, der es sehr eilig zur Toilette hat.
@@ -380,10 +380,10 @@ at53u51rclf13|Wohin gehen wir, wenn wir krank sind?|👩‍⚕️ Zum Arzt|💇 
 assss21ks0mr8|Wie viele Räder hat ein Auto?|4|2|3
 4dpdei1gg70sm|Wo fährt ein Auto?|🛣️ Auf der Straße|🌊 Auf dem Meer|☁️ Auf den Wolken
 4b695orpkqcw|Wer behandelt kranke Tiere?|🩺 Der Tierarzt|🥖 Der Bäcker|🚒 Der Feuerwehrmann
-8d24t71uj01ad|Wer bringt die Briefe?|📬 Der Briefträger|👨‍🍳 Der Koch|🧑‍🌾 Der Bauer
+8d24t71uj01ad|Wer bringt die Post nach Hause?|📬 Der Briefträger|👨‍🍳 Der Koch|🧑‍🌾 Der Bauer
 1xocwae1wgdgje|Wo leihen wir Bücher aus?|📚 In der Bücherei|🏊 Im Schwimmbad|⛽ An der Tankstelle
 10yy1l71bc9ftr|Wo steigt man in den Zug?|🚉 Am Bahnhof|🏥 Im Krankenhaus|🏰 In der Burg
-2tcwv5poeg4n|Welches Fahrzeug bringt Kranke ins Krankenhaus?|🚑 Der Krankenwagen|🚜 Der Traktor|🚂 Der Zug
+2tcwv5poeg4n|Welches Fahrzeug fährt mit Blaulicht und bringt Verletzte zum Arzt?|🚑 Der Krankenwagen|🚜 Der Traktor|🚂 Der Zug
 5ph4np1t31cv3|Wo fährt man Ski?|🏔️ In den Bergen|🏖️ Am Strand|🌵 In der Wüste
 pogjyuibwnj6|Was ziehen wir an die Hände, wenn es kalt ist?|🧤 Handschuhe|👟 Hausschuhe|🕶️ Eine Brille
 1cvebfe171d7zk|Was verliert Aschenputtel, als es vom Ball wegläuft?|👠 Den Schuh|🎩 Den Hut|☂️ Den Regenschirm
@@ -447,15 +447,15 @@ hdqpan1sorar3|Welche Frucht ist lang und gelb und muss geschält werden?|🍌 Di
 1l85zo91yxobpb|Wie viele Beine hat eine Spinne?|8|6|10|4||Deshalb ist die Spinne kein Insekt: Insekten haben 6.
 lylj5tllnoc3|Welches ist das schnellste Landtier?|Der Gepard|Der Löwe|Das Pferd|Der Strauß||Er schafft über 100 km/h, aber nur auf kurzen Strecken.
 1hfhdfx1vkfxtd|Wie heißt das Junge der Stute?|Fohlen|Kalb|Kitz|Zicklein
-1vi42eg9ktqh6|Wie heißt das Junge des Froschs?|Kaulquappe|Fischbrut|Raupe|Entenküken
+1vi42eg9ktqh6|Wie heißt das Junge des Froschs?|Kaulquappe|Jungfisch|Raupe|Entenküken
 1kfhm4t5din1v|Welches dieser Tiere ist ein Säugetier?|Der Delfin|Der Hai|Der Thunfisch|Die Sardine||Der Delfin atmet Luft und säugt seine Jungen.
 ms3pgn185x1mv|Welches ist das größte Tier der Welt?|Der Blauwal|Der Elefant|Die Giraffe|Der Weiße Hai
 1q0ukilpg7hq5|Was frisst der Große Panda vor allem?|Bambus|Fisch|Honig|Insekten
 gxfu9e1342cu4|Welcher Vogel kann nicht fliegen?|Der Strauß|Die Taube|Der Schwan|Die Möwe
-17880p1g2e7nr|Wie heißt das Weibchen des Hirschs?|Hirschkuh|Ziege|Bache|Schaf
+17880p1g2e7nr|Welches weibliche Tier hat kein Geweih, sein Männchen aber ein sehr großes?|Die Hirschkuh|Die Ziege|Die Bache|Das Schaf
 1mm02pm1uqpdxk|Wo lebt der Maulwurf?|Unter der Erde|In den Bäumen|Im Wasser|In Bienenstöcken
 14cyiezf30uux|Was macht das Murmeltier im Winter?|Es hält Winterschlaf|Es zieht nach Süden|Es gräbt Seen|Es legt Eier
-1hwcj381jfr4ac|Wie heißt das Zuhause der Bienen beim Imker?|Bienenstock|Fuchsbau|Kaninchenstall|Höhle
+1hwcj381jfr4ac|Worin hält ein Imker seine fleißigen Tiere?|Im Bienenstock|Im Fuchsbau|Im Kaninchenstall|In einer Höhle
 1qql2yp16g44kb|Wie viele Beine hat ein Insekt?|6|8|4|10
 1v4g5wiqt4zma|Welches dieser Tiere ist ein Reptil?|Die Eidechse|Der Frosch|Der Salamander|Der Aal||Frösche und Salamander sind Amphibien.
 1btgpyk1yqki32|Wovon ernährt sich der Koala vor allem?|Von Eukalyptusblättern|Von Bananen|Von Fischen|Von Ameisen
@@ -465,15 +465,15 @@ gxfu9e1342cu4|Welcher Vogel kann nicht fliegen?|Der Strauß|Die Taube|Der Schwan
 1rylh7iypmqzc|Wie heißt das weibliche Pferd?|Stute|Kuh|Schaf|Eselin
 1lio8grpa8k8p|Welches Tier wechselt die Farbe und fängt Insekten mit der Zunge?|Das Chamäleon|Das Krokodil|Die Schildkröte|Die Smaragdeidechse
 1sli4rwacg6qc|Wie viele Höcker hat ein Trampeltier?|2|1|3|0||Das Dromedar hat nur einen.
-1ck3phv1kp1zrx|Welches Tier spinnt ein Netz, um seine Beute zu fangen?|Die Spinne|Die Ameise|Der Mistkäfer|Der Marienkäfer
+1ck3phv1kp1zrx|Welches Tier baut ein klebriges Netz, um seine Beute zu fangen?|Die Spinne|Die Ameise|Der Mistkäfer|Der Marienkäfer
 h3zos3hy9nsj|Bei welcher Temperatur gefriert Wasser?|0 °C|10 °C|100 °C|50 °C
 1tpoerm1u5k5da|Welches Gas brauchen wir zum Atmen und Leben?|Sauerstoff|Helium|Neon|Wasserstoff
 1eyiyg1yl9i1a|Wie nennt man Wasser in festem Zustand?|Eis|Dampf|Nebel|Tau
 1a4npjg1y6o1sc|Mit welchen Organen atmen wir?|Mit der Lunge|Mit den Nieren|Mit dem Magen|Mit der Leber
 1kr18o71k29hq3|Wie viele Gramm hat ein Kilogramm?|1.000|100|10|10.000
-10ucl6bxv2ffh|Was misst ein Thermometer?|Die Temperatur|Das Gewicht|Die Entfernung|Die vergehende Zeit
+10ucl6bxv2ffh|Was misst ein Thermometer?|Die Temperatur|Das Gewicht|Die Entfernung|Die Zeit
 gsd5tv7747ld|Welcher Gegenstand zieht Eisen an?|Ein Magnet|Ein Schwamm|Ein Spiegel|Eine Kerze
-1f24d8n1vjau8j|Welcher Planet heißt der Rote Planet?|Mars|Jupiter|Venus|Saturn||Die Farbe kommt vom Rost in seinem Boden.
+1f24d8n1vjau8j|Welcher Planet wird auch „Roter Planet“ genannt?|Mars|Jupiter|Venus|Saturn||Die Farbe kommt vom Rost in seinem Boden.
 sodeuyc10boo|Worum kreist die Erde?|Um die Sonne|Um den Mond|Um den Mars|Um den Polarstern
 10klalsulbwo|Welcher Planet ist für seine großen Ringe berühmt?|Saturn|Mars|Venus|Merkur
 1lvpvgt1u3mv5p|Wie viele Planeten hat das Sonnensystem?|8|7|9|10||Pluto gilt seit 2006 als Zwergplanet.
@@ -499,7 +499,7 @@ m9yj6k1fudtjm|In welchem Land stehen die Pyramiden von Gizeh?|In Ägypten|In Mex
 10x0gf712gdv3|Welches Land hat die Form eines Stiefels?|Italien|Spanien|Portugal|Schweden
 xewgju8mfe1s|Welches ist der höchste Berg der Welt?|Der Mount Everest|Der Mont Blanc|Der Kilimandscharo|Der Vesuv||Er ist etwa 8849 Meter hoch.
 jul3fv139qqe5|Welche Sprache spricht man in Brasilien?|Portugiesisch|Spanisch|Brasilianisch|Englisch
-1spkk7rh0ckwj|Auf welchem Kontinent leben wilde Kängurus?|In Ozeanien|In Afrika|In Europa|In Amerika
+1spkk7rh0ckwj|Auf welchem Kontinent leben wilde Kängurus?|In Australien|In Afrika|In Europa|In Amerika
 nc3gnm1qp2vcc|Wie heißt die Hauptstadt von Spanien?|Madrid|Barcelona|Sevilla|Lissabon
 v5fqcd7pe8x7|Wie heißt die Hauptstadt von Deutschland?|Berlin|München|Hamburg|Wien
 1l48guq1lli2lu|Welcher Fluss fließt durch Paris?|Die Seine|Die Loire|Die Rhone|Die Garonne
@@ -515,7 +515,7 @@ nlxej1x4ayjh|Wie heißt die Hauptstadt von Belgien?|Brüssel|Brügge|Lüttich|An
 13s86x7fkmt6l|An welchem Meer liegen Marseille und Nizza?|Am Mittelmeer|Am Ärmelkanal|An der Nordsee|Am Schwarzen Meer
 1i425u612garsg|Welches Land hat ein Ahornblatt auf der Flagge?|Kanada|Japan|Die Schweiz|Brasilien
 1h726u31j242qp|Welche Farben hat die Flagge Japans?|Weiß und Rot|Blau und Gelb|Grün und Weiß|Schwarz und Rot
-6d9ea31nxyydl|Wo wohnten die Burgherren im Mittelalter?|In Burgen|In Iglus|In Pyramiden|In Wolkenkratzern
+6d9ea31nxyydl|Wo wohnten die Ritter und Grafen im Mittelalter?|In Burgen|In Iglus|In Pyramiden|In Wolkenkratzern
 38ofu51uju1y9|Welcher König von Frankreich wurde Sonnenkönig genannt?|Ludwig XIV.|Heinrich IV.|Franz I.|Ludwig XVI.
 1rrlgmocjiza|Wer malte in der Höhle von Lascaux in Frankreich?|Menschen der Urgeschichte|Ritter|Römer|Piraten
 1wjwdc4h785n4|Welches Volk veranstaltete Gladiatorenkämpfe in der Arena?|Die Römer|Die Wikinger|Die Inka|Die Maya
@@ -601,13 +601,13 @@ sohsrq9mitea|Welches Säugetier legt Eier?|Das Schnabeltier|Das Gürteltier|Der 
 6rsko81a7qjj4|In wie viele Kammern ist der Magen der Kuh geteilt?|4|2|3|6||Pansen, Netzmagen, Blättermagen und Labmagen. Oft heißt es fälschlich, sie habe vier Mägen.
 1rh7eok1vig5jk|Welche Farbe hat die Haut des Eisbären unter dem Fell?|Schwarz|Weiß|Rosa|Braun
 qogb4p1rxui9b|Welches ist die größte Raubkatze der Welt?|Der Tiger|Der Löwe|Der Jaguar|Der Puma
-nx1x811jk0el1|Wie nennt man eine Gruppe von Wölfen?|Rudel|Bienenschwarm|Fischschwarm|Vogelschar
+nx1x811jk0el1|Wie nennt man eine Gruppe von Wölfen?|Rudel|Schwarm|Herde|Schar
 1eno4i08iyer8|Welches Tier hat Fingerabdrücke, die unseren sehr ähneln?|Der Koala|Die Katze|Das Känguru|Der Waschbär
 1i6fs6t9yizw9|Zu welcher Tierklasse gehört die Fledermaus?|Zu den Säugetieren|Zu den Vögeln|Zu den Reptilien|Zu den Insekten
 r9sdxfbc13g9|Welcher Vogel kann rückwärts fliegen?|Der Kolibri|Der Adler|Der Spatz|Die Eule
 1homsjjiip5gp|Wie lange ist eine Elefantenkuh ungefähr trächtig?|22 Monate|9 Monate|12 Monate|36 Monate
 10xhk85z7a721|Welches Tier ist neben dem Bonobo der nächste lebende Verwandte des Menschen?|Der Schimpanse|Der Gorilla|Der Orang-Utan|Der Pavian
-bqou7s1uyngti|Wie heißt ein Tier ohne Wirbelsäule?|Wirbelloses Tier|Säugetier|Amphibie|Nagetier
+bqou7s1uyngti|Wie nennt man Tiere ohne Rückgrat?|Wirbellose|Säugetiere|Amphibien|Nagetiere
 y27hs7ghwnbx|Welches Tier ist neben dem Emu auf dem Wappen Australiens?|Das Känguru|Der Koala|Der Wombat|Der Dingo
 ezlku0yksc6q|Wie viele Beinpaare hat eine Spinne?|4|3|5|6
 1maitbaup3cm2|Welcher Vogel ist im Sturzflug am schnellsten?|Der Wanderfalke|Der Steinadler|Der Mauersegler|Der Albatros
@@ -694,7 +694,7 @@ umqh7ymlr24k|Wer schrieb „Die drei Musketiere“?|Alexandre Dumas|Victor Hugo|
 30do95ce7325|Wie heißt in „Les Misérables“ das Mädchen, das Jean Valjean aufnimmt?|Cosette|Éponine|Fantine|Azelma
 ac9089a1dl2f|Welcher Zauberer ist der beste Freund von Harry Potter?|Ron Weasley|Draco Malfoy|Neville Longbottom|Cedric Diggory
 1kmrrm7vjogq|Wer malte die „Mona Lisa“?|Leonardo da Vinci|Michelangelo|Raffael|Picasso
-1f2k5vcdejdj6|Welcher Maler schuf 1889 „Sternennacht“?|Vincent van Gogh|Claude Monet|Paul Cézanne|Salvador Dalí
+1f2k5vcdejdj6|Welcher Maler schuf 1889 die „Sternennacht“?|Vincent van Gogh|Claude Monet|Paul Cézanne|Salvador Dalí
 gvwm89157yyjv|Welcher Maler schuf die „Seerosen“-Bilder?|Claude Monet|Auguste Renoir|Edgar Degas|Édouard Manet
 15q5k68148hwvu|Welcher spanische Künstler ist ein Meister des Kubismus?|Pablo Picasso|Salvador Dalí|Claude Monet|Andy Warhol
 yqx5fhk4wb27|Welche Band sang „Bohemian Rhapsody“?|Queen|Die Beatles|ABBA|U2
@@ -728,7 +728,7 @@ ba6t6z1o04njl|Wie oft finden die Olympischen Sommerspiele statt?|Alle 4 Jahre|Al
 rsb3g8qt0ugq|Wie viele Spieler hat eine Volleyballmannschaft auf dem Feld?|6|5|7|8
 pwo3b115oiczh|Wie lang ist ein offizieller Marathon?|42,195 km|40 km|45,5 km|38,195 km
 5l5xcwasfd4m|In welcher Sportart war der Franzose Teddy Riner erfolgreich?|Im Judo|Im Boxen|Im Fechten|Im Schwimmen
-uzdaff54ikvx|Wie viele Punkte gibt im Basketball ein Korb von hinter der weiten Linie?|3|2|1|4
+uzdaff54ikvx|Wie viele Punkte zählt im Basketball ein Distanzwurf hinter der äußeren Linie?|3|2|1|4
 uulwxg1xqhv1s|Welches Land gewann 2018 die Fußballweltmeisterschaft der Männer?|Frankreich|Kroatien|Brasilien|Deutschland
 12arrj1x4irxl|Welchen Belag haben die Plätze in Roland Garros?|Sand|Rasen|Beton|Teppich
 14sf75fzqes2r|Wie viele Spieler hat eine Mannschaft im 15er-Rugby auf dem Feld?|15|13|11|7
@@ -739,24 +739,24 @@ qgdxos13l3wdw|Aus welchem Land kommt die Paella?|Aus Spanien|Aus Italien|Aus Por
 v1fxzh1tozzev|Welche Zutat lässt Brotteig aufgehen?|Hefe|Salz|Puderzucker|Öl
 wrtun51ngl8ex|Aus welchem Land kommen Tacos?|Aus Mexiko|Aus Argentinien|Aus Italien|Aus Portugal
 1vmscq212pjmym|Welches Kraut ist die Grundlage von Pesto alla genovese?|Basilikum|Petersilie|Minze|Spinat
-jbagya1y2utcs|Was macht der Uhu?|Er ruft „uhu“|Er heult|Er schnattert|Er röhrt||Der Wolf heult, die Gans schnattert und der Hirsch röhrt.
+jbagya1y2utcs|Welchen Laut gibt die größte Eule Europas von sich?|Sie ruft „uhu“|Sie grunzt|Sie schnattert|Sie röhrt||Es ist der Uhu: Sein Name klingt wie sein Ruf. Das Wildschwein grunzt, die Gans schnattert und der Hirsch röhrt.
 7xwzo41agtavq|Zu welcher Familie gehört der Luchs?|Zu den Katzen|Zu den Hunden|Zu den Mardern|Zu den Bären
 1mg1zw5nreqfp|Wie heißt die Wissenschaft von den Vögeln?|Ornithologie|Entomologie|Ichthyologie|Herpetologie
 i61vxn65ri0t|Welcher Wal hat einen langen, gedrehten Stoßzahn?|Der Narwal|Der Beluga|Der Pottwal|Der Schweinswal||Sein „Horn“ ist in Wirklichkeit ein Zahn.
 1yd77da177n4o|Welches Tier ist für Menschen am tödlichsten?|Die Stechmücke|Die Schlange|Der Hai|Das Nilpferd||Wegen der Krankheiten, die sie überträgt, etwa Malaria.
 1ko3ntswtrng2|Wo lebt das Erdferkel?|In Afrika südlich der Sahara|Im Amazonasgebiet|In Sibirien|In Tasmanien
 u4namdw5x1oh|Welches Insekt überträgt die Schlafkrankheit?|Die Tsetsefliege|Die Tigermücke|Der Floh|Die Bremse
-hady241te348w|Wie nennt man ein Tier, das nachts aktiv ist?|Nachtaktiv|Tagaktiv|Gesellig|Sesshaft
+hady241te348w|Wie nennt man Tiere wie den Igel, die tagsüber schlafen?|Nachtaktiv|Tagaktiv|Gesellig|Sesshaft
 1hbokhy10jxekg|Was macht der Rabe?|Er krächzt|Er quakt|Er miaut|Er gackert
-17dq20p1gnimb5|Wie heißt das Junge des Schwans?|Schwanenküken|Gänseküken|Entenküken|Kaninchenjunges
+17dq20p1gnimb5|Welches Junge wird in Andersens Märchen für ein hässliches Entlein gehalten?|Das Schwanenküken|Das Gänseküken|Das Entenküken|Das Hühnerküken
 mkopcruzbmhx|Welches ist das größte Nagetier der Welt?|Das Capybara|Der Biber|Das Stachelschwein|Die Nutria
 11dmlowdrja2i|Wo nisten Mauerbienen?|In Hohlräumen|In Strohkörben|Unter Wasser|In den Kronen großer Bäume
 lslgm6s3bfq|Welcher Vogel hat Schwimmhäute?|Die Ente|Der Falke|Die Taube|Das Huhn
-1l6p8nmktcfrs|Wie heißt das Junge des Adlers?|Adlerküken|Gänseküken|Milan|Junghase
+1l6p8nmktcfrs|Welches Junge wächst in einem Horst heran und wird einmal „König der Lüfte“ genannt?|Das Adlerküken|Das Gänseküken|Das Kuckucksküken|Das Schwanenküken
 1nauxbsyz0ggc|Welche Ordnungszahl hat Kohlenstoff?|6|8|12|14
 1l7uouzzilrrh|Wer entdeckte 1928 das Penicillin?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
 15e0a88bbq0ve|In welcher Einheit misst man den elektrischen Widerstand?|Ohm|Watt|Farad|Coulomb
-1q50uyg1vx8sto|Wer formulierte das Gesetz der allgemeinen Schwerkraft?|Isaac Newton|Galileo Galilei|Johannes Kepler|Albert Einstein
+1q50uyg1vx8sto|Wer formulierte das allgemeine Gravitationsgesetz?|Isaac Newton|Galileo Galilei|Johannes Kepler|Albert Einstein
 qp2crqxi6i10|Welches Metall ist bei Raumtemperatur flüssig?|Quecksilber|Blei|Zinn|Zink
 1oej8lo1ahfq0g|Wie lautet das chemische Symbol für Kalium?|K|P|Po|Pt
 1cay49r11g75in|Nach welchem Physiker ist die Einheit der Frequenz benannt?|Hertz|Watt|Volta|Pascal
@@ -806,7 +806,7 @@ vk9ys5vsvvxb|Wie heißt die Hauptstadt von Vietnam?|Hanoi|Ho-Chi-Minh-Stadt|Bang
 12xkcrp1235txf|In welchem Jahr erhielten die Französinnen das Wahlrecht?|1944|1936|1918|1958||1945 wählten sie zum ersten Mal.
 qjcc5eul29gg|Welche Schlacht beendete 1815 die Herrschaft Napoleons I.?|Waterloo|Austerlitz|Jena|Wagram
 ytd0c41lw16es|Wer hielt 1963 die Rede „I have a dream“?|Martin Luther King|Malcolm X|John F. Kennedy|Nelson Mandela
-1qh76jd73bh5v|Welcher Vertrag beendete 1919 offiziell den Krieg zwischen Deutschland und den Alliierten?|Der Vertrag von Versailles|Die Römischen Verträge|Der Vertrag von Maastricht|Der Vertrag von Verdun
+1qh76jd73bh5v|Welcher Vertrag beendete 1919 offiziell den Krieg zwischen Deutschland und den Alliierten?|Der Versailler Vertrag|Die Römischen Verträge|Der Vertrag von Maastricht|Der Vertrag von Verdun
 hmwx3d1loz8z9|In welchem Jahr fiel Konstantinopel an die Osmanen?|1453|1492|1204|1571
 7c5gb41rwyq1q|In welcher Stadt wurde Jeanne d'Arc verbrannt?|In Rouen|In Orléans|In Reims|In Chinon
 vb7bdkj66iwa|Welcher römische Kaiser ließ im Norden Englands einen Wall bauen?|Hadrian|Nero|Augustus|Konstantin
@@ -830,7 +830,7 @@ ga52b817a4o7k|Wer schrieb „Bonjour tristesse“?|Françoise Sagan|Marguerite Y
 7ssm9s9av3ce|Wer komponierte den 1928 uraufgeführten „Boléro“?|Maurice Ravel|Claude Debussy|Georges Bizet|Erik Satie
 1h619xv1uyb805|Wer sang 1959 „Ne me quitte pas“?|Jacques Brel|Georges Brassens|Léo Ferré|Charles Aznavour
 hfr6e21mfz3cm|Wer komponierte „Die vier Jahreszeiten“?|Antonio Vivaldi|Johann Sebastian Bach|Georg Friedrich Händel|Joseph Haydn
-na395rwz7n4d|In welcher Oper hört man die Habanera „Die Liebe ist ein wilder Vogel“?|Carmen|La Traviata|Faust|Tosca
+na395rwz7n4d|In welcher Oper hört man die Habanera „Ja, die Liebe hat bunte Flügel“?|Carmen|La Traviata|Faust|Tosca
 qcuv8iqkwp1k|Wer sang „La Vie en rose“?|Édith Piaf|Barbara|Dalida|Juliette Gréco
 1v7os4qbxkmrg|Wer komponierte die Oper „Carmen“?|Georges Bizet|Giuseppe Verdi|Jules Massenet|Charles Gounod
 1cxqbhj1r404kn|Welche schwedische Band sang „Dancing Queen“?|ABBA|Roxette|Ace of Base|Europe
@@ -861,7 +861,7 @@ xw1rlt3b60gf|Wie lange dauert eine Halbzeit im 15er-Rugby?|40 Minuten|45 Minuten
 1pb0vdw1pvo572|In welcher französischen Stadt findet ein berühmtes 24-Stunden-Rennen statt?|In Le Mans|In Magny-Cours|In Dijon|In Reims
 12mwcsn1qy1w8z|Welches Gewürz aus einer Krokusblüte ist das teuerste der Welt?|Safran|Vanille|Kardamom|Kurkuma
 1jdgdin11tk8od|Welche Soße gehört traditionell zu Eiern Benedict?|Sauce hollandaise|Béchamelsoße|Sauce béarnaise|Aioli
-1lx6g50urim90|In welcher Weinregion liegt Pomerol?|In Bordeaux|Im Burgund|Im Elsass|Im Rhonetal
+1lx6g50urim90|In welcher Weinregion liegt Pomerol?|Im Bordelais|Im Burgund|Im Elsass|Im Rhonetal
 1g4ss2i15tvw7s|Was ist die Grundzutat von Hummus?|Kichererbsen|Linsen|Ackerbohnen|Weiße Bohnen
 1mn5vsd1ivp7g9|Aus welcher Region Frankreichs kommt der Butterkuchen Kouign-amann?|Aus der Bretagne|Aus dem Elsass|Aus der Provence|Aus der Normandie
 ooa63eidbo|Welcher Alkohol ist im Mojito?|Rum|Wodka|Gin|Tequila
@@ -873,10 +873,10 @@ n4xawi1pme7v4|Wie heißt das Baby vom Schaf?|🐑 Lamm|🐮 Kalb|🐥 Küken
 1wj5dbi1qw8ai0|Welches Tier baut Dämme im Fluss?|🦫 Der Biber|🦆 Die Ente|🐸 Der Frosch
 1ct88tjci7kd9|Wie viele Beine hat eine Ameise?|6|4|8
 1p3jtpi3osfjq|Wie heißt das Baby von der Kuh?|🐮 Kalb|🐴 Fohlen|🐑 Lamm
-t1mvs4eejqlq|Welches Tier spinnt ein Netz?|🕷️ Die Spinne|🐜 Die Ameise|🐝 Die Biene
+t1mvs4eejqlq|Welches Tier baut ein klebriges Netz?|🕷️ Die Spinne|🐜 Die Ameise|🐝 Die Biene
 11jgmit1bx8cgv|Welches Tier wird sehr alt und läuft sehr langsam?|🐢 Die Schildkröte|🐇 Der Hase|🐎 Das Pferd
 7slsx81qin62k|Wie viele Beine hat ein Vogel?|2|4|6
-ogjg5tbgn70d|Wie heißt das Häuschen vom Hund?|🏠 Hundehütte|🐝 Bienenstock|🪺 Nest
+ogjg5tbgn70d|Wo schläft der Wachhund draußen im Garten?|🏠 In der Hundehütte|🐝 Im Bienenstock|🪺 Im Nest
 wzbv0eq3q2j2|Welcher Vogel kann Wörter nachsprechen?|🦜 Der Papagei|🦆 Die Ente|🐔 Das Huhn
 1y8wonl1k9zgcv|Welches Tier ist das größte?|🐋 Der Wal|🐘 Der Elefant|🦒 Die Giraffe
 183f8m167mxbq|Was wird aus einem Eiswürfel in der Sonne?|💧 Wasser|🪨 Ein Stein|❄️ Schnee
@@ -916,7 +916,7 @@ mft7wg12qoqs|Welches Tier trägt in einem berühmten Märchen Stiefel?|🐱 Der 
 1mb2pi1yn4tsh|Welches Tier gewinnt in der Fabel das Rennen gegen den Hasen?|🐢 Die Schildkröte|🐌 Die Schnecke|🐸 Der Frosch
 1gi3m0m1lzl0gw|Wie heißt die Holzpuppe, die lebendig wird?|Pinocchio|Aladdin|Peter Pan
 6w98zl1tgoc6l|Welches Wesen ist halb Frau, halb Fisch?|🧜 Die Meerjungfrau|🧚 Die Fee|🧙 Die Hexe
-1qgzf0d1n0p927|Womit zaubert die Fee?|🪄 Mit einem Zauberstab|🥄 Mit einem Löffel|🔨 Mit einem Hammer
+1qgzf0d1n0p927|Womit verwandelt die Fee einen Kürbis in eine Kutsche?|🪄 Mit einem Zauberstab|🥄 Mit einem Löffel|🔨 Mit einem Hammer
 12usutl1pvd7kt|Welche Farbe entsteht aus Rot und Weiß?|🌸 Rosa|🟢 Grün|🟣 Lila
 dvsjfzv2jmex|Welche Farbe mischt man aus Rot und Gelb?|🟠 Orange|🟢 Grün|🟣 Lila
 1vfyg2ss94ij0|Welche Farbe mischt man aus Blau und Rot?|🟣 Lila|🟢 Grün|🟠 Orange
@@ -948,24 +948,24 @@ rckafd11m7rux|Welche Frucht wird getrocknet schwarz und runzlig und hat einen St
 1at5s2m118vo94|Woraus macht man Orangensaft?|🍊 Aus Orangen|🍎 Aus Äpfeln|🥕 Aus Karotten
 3clzxkhcriag|Welche Frucht wächst am Weinstock?|🍇 Die Traube|🍌 Die Pflaume|🍓 Die Erdbeere
 xq2fo7mrhtjn|Woraus macht man Crêpes?|🥚 Aus Mehl, Eiern und Milch|🥬 Aus Salat|🐟 Aus Fisch
-yllx2p1a1y325|Wie heißt das Junge des Hasen?|Häschen|Kaninchenjunges|Frischling|Hirschkalb||Hasen kommen mit Fell und offenen Augen zur Welt, Kaninchen nackt und blind.
+yllx2p1a1y325|Welches Junge wird einmal ein schneller Feldbewohner mit sehr langen Ohren?|Häschen|Welpe|Frischling|Hirschkalb||Hasen kommen mit Fell und offenen Augen zur Welt, Kaninchen nackt und blind.
 1rmpucaxrtopw|Welches ist der größte und schwerste Vogel der Welt?|Der Strauß|Der Steinadler|Der Schwan|Der Albatros||Der Wanderalbatros hat die größte Flügelspannweite.
 n4bli91df9lpb|Wie heißt ein Tier, das nur Pflanzen frisst?|Pflanzenfresser|Fleischfresser|Allesfresser|Insektenfresser
 1syp321os1q9b|Womit atmen Fische unter Wasser?|Mit Kiemen|Mit Lungen|Mit Flossen|Mit Schuppen
 1dgp9py1xdjmek|Welches ist der größte Fisch der Welt?|Der Walhai|Der Weiße Hai|Der Schwertfisch|Der Thunfisch||Der Blauwal ist größer, aber er ist ein Säugetier.
 17jo7jh1blxdjt|Wie nennt man den Laut des Elefanten?|Trompeten|Brüllen|Wiehern|Blöken
-o9w2mntdqn7p|Wie heißt das Junge des Hirschs?|Hirschkalb|Zicklein|Frischling|Häschen
+o9w2mntdqn7p|Wie heißt das Junge, dessen Vater ein großes Geweih trägt?|Hirschkalb|Zicklein|Frischling|Häschen
 g0g4t3x9d95x|Wie heißt das männliche Schaf?|Widder|Ziegenbock|Stier|Ganter
 azgp0bsd7emb|Wie heißt ein Tier, das vor allem Fleisch frisst?|Fleischfresser|Pflanzenfresser|Nagetier|Wiederkäuer
 19oy7l31vteulz|Welches ist der kleinste Vogel der Welt?|Ein Kolibri|Ein Spatz|Eine Meise|Ein Rotkehlchen
 1h8abqn1gd4gl3|Wie lange lebt eine Arbeitsbiene im Sommer ungefähr?|Ein paar Wochen|Einen Tag|5 Jahre|20 Jahre
 58u44lsj2uzn|Welches Tier ist ein Krebstier?|Die Krabbe|Die Miesmuschel|Die Sardine|Die Qualle
-4jsnty1lb4plw|Wie heißt das Junge der Ente?|Entenküken|Hühnerküken|Gänseküken|Kuckucksküken
+4jsnty1lb4plw|Welches Küken hat Schwimmhäute und einen breiten, flachen Schnabel?|Entenküken|Hühnerküken|Taubenküken|Kuckucksküken
 9hzw491ghibil|Was macht die Eule?|Sie ruft „schuhu“|Sie gurrt|Sie gackert|Sie quakt
 1smmt7m7mxh3u|Bei welcher Temperatur kocht Wasser auf Meereshöhe?|100 °C|50 °C|80 °C|200 °C
-nx1n9410v97fq|Wie heißt es, wenn flüssiges Wasser zu Dampf wird?|Verdampfen|Kondensieren|Schmelzen|Erstarren
+nx1n9410v97fq|Wie heißt der Übergang von flüssig zu gasförmig?|Verdampfen|Kondensieren|Schmelzen|Erstarren
 szp8ec18xcu4g|Mit welchem Gerät beobachtet man die Sterne?|Mit dem Teleskop|Mit dem Mikroskop|Mit dem Periskop|Mit dem Stethoskop
-sfhz1eqlizh6|Was dreht ein Windrad?|Der Wind|Das Erdöl|Die Kohle|Die Flut
+sfhz1eqlizh6|Was treibt die großen Rotoren an, die auf Feldern und im Meer Strom erzeugen?|Der Wind|Das Erdöl|Die Kohle|Die Flut
 vyupwm11523kq|Mit welchem Gerät wiegt man etwas?|Mit der Waage|Mit dem Thermometer|Mit dem Kompass|Mit der Stoppuhr
 1ms2gue6mm2fg|Welcher Planet ist der Sonne am nächsten?|Merkur|Venus|Mars|Neptun
 tfxrjxg9yon3|Wie lange braucht die Erde für eine Runde um die Sonne?|Ein Jahr|Einen Monat|Einen Tag|Ein Jahrhundert
@@ -1058,8 +1058,8 @@ t2uqp81jnahg2|In welcher Sportart benutzt man ein Florett?|Beim Fechten|Beim Bog
 lw3nwg16i7b38|Von welcher Pflanze kommt Vanille?|Von einer Orchidee|Von einem Kaktus|Von einer Tanne|Von einer Rose
 5ql8dnqe3hn|Welches ist der größte Menschenaffe der Welt?|Der Gorilla|Der Orang-Utan|Der Schimpanse|Der Bonobo
 n1tj9c17m9raw|Welches Wirbeltier wird am ältesten?|Der Grönlandhai|Die Riesenschildkröte|Der Grönlandwal|Der Asiatische Elefant||Er kann wohl über 250 Jahre alt werden.
-1ndiavw6wdtsk|Zu welcher Gruppe gehört die Spinne?|Zu den Spinnentieren|Zu den Insekten|Zu den Krebstieren|Zu den Weichtieren
-wnb9fh1ofo8it|Wie heißt es, wenn eine Schlange ihre Haut wechselt?|Häutung|Metamorphose|Winterschlaf|Wanderung
+1ndiavw6wdtsk|Zu welcher Gruppe gehören Vogelspinne, Skorpion und Milbe?|Zu den Arachniden|Zu den Insekten|Zu den Krebstieren|Zu den Weichtieren
+wnb9fh1ofo8it|Wie heißt es, wenn eine Schlange aus ihrer zu eng gewordenen Hülle schlüpft?|Häutung|Metamorphose|Winterschlaf|Wanderung
 sydpnl10r5r6t|Welche Raubkatze lebt meist in Gruppen?|Der Löwe|Der Tiger|Der Leopard|Der Luchs
 145abzov75nlw|Welche Farbe hat das Blut eines Kraken?|Blau|Rot|Grün|Gelb||Es transportiert den Sauerstoff mit Kupfer statt mit Eisen.
 17alvqp1na0f4t|Womit beschäftigt sich die Entomologie?|Mit Insekten|Mit Vögeln|Mit Fischen|Mit Pilzen
@@ -1136,7 +1136,7 @@ z51q7rj5qzuj|Welcher US-Künstler malte Campbell's-Suppendosen?|Andy Warhol|Keit
 5v33ep1tmln39|Wer komponierte „Die Zauberflöte“?|Mozart|Beethoven|Verdi|Vivaldi
 1yonl0y20ao1g|Wie viele Tasten hat ein modernes Klavier normalerweise?|88|76|96|61
 of8pw3wczj4v|Welche K-Pop-Gruppe sang „Dynamite“?|BTS|Blackpink|Stray Kids|Twice
-1rdnekl81ykyl|Welches Zeichen am Anfang der Notenzeile legt die Tonhöhen fest?|Der Notenschlüssel|Das Kreuz|Die Pause|Die Fermate
+1rdnekl81ykyl|Welches Zeichen steht beim Musikstück ganz vorn und legt die Tonhöhen fest?|Der Notenschlüssel|Das Kreuz|Die Pause|Die Fermate
 4cxhobejo58d|Welcher Schauspieler war von 2008 bis 2019 Iron Man?|Robert Downey Jr.|Chris Evans|Chris Hemsworth|Mark Ruffalo
 1mad0ratig5ci|Wie heißt Darth Vader wirklich?|Anakin Skywalker|Ben Solo|Obi-Wan Kenobi|Sheev Palpatine
 1qrmygx1m8cyf9|Aus welchem Land kommt die Serie „Squid Game“?|Aus Südkorea|Aus Japan|Aus China|Aus Thailand
@@ -1175,7 +1175,7 @@ ob7i641ewvfng|Wovon ernährt sich ein xylophages Tier?|Von Holz|Von Fischen|Von 
 sbfm9lcaq4cl|Womit beschäftigt sich die Herpetologie?|Mit Reptilien und Amphibien|Mit Viren|Mit Pilzen|Mit Vögeln
 a5acv3tpipsp|Welches Tier ist eine Robbe?|Der Seehund|Der Delfin|Der Otter|Die Seekuh
 kdg5dmibh7wg|Welcher Vogel legt seine Eier oft in fremde Nester?|Der Kuckuck|Die Amsel|Die Elster|Der Eichelhäher
-5ufies1b1n6s6|Welches ist das einzige Säugetier mit echten Hornschuppen?|Das Schuppentier|Das Gürteltier|Der Ameisenigel|Der Igel||Der Panzer des Gürteltiers besteht aus Knochenplatten.
+5ufies1b1n6s6|Welches ist das einzige Säugetier mit echten Hornschuppen?|Das Pangolin|Das Gürteltier|Der Ameisenigel|Der Igel||Es heißt auch Schuppentier. Der Panzer des Gürteltiers besteht aus Knochenplatten.
 1tyhdum140anka|Welches Metall hat das chemische Symbol W?|Wolfram|Vanadium|Zirkonium|Platin||Auf Englisch und Französisch heißt es „tungsten“ und „tungstène“.
 jqi8joo230bi|Welches ist das häufigste chemische Element im Universum?|Wasserstoff|Helium|Sauerstoff|Kohlenstoff
 l31psp1s0ne7x|Welches Teilchen wurde 2012 am CERN erstmals beobachtet?|Das Higgs-Boson|Das Neutrino|Das Top-Quark|Das Positron
@@ -1195,7 +1195,7 @@ atem3d1buu75d|Welcher Mönch fand mit Erbsen die Vererbungsregeln?|Gregor Mendel
 1liu6d31eh6p4r|Welches ist der größte Mond des Saturn?|Titan|Enceladus|Rhea|Mimas
 b5rt9u1t6unmk|In welches Gestein verwandelt sich Kalkstein unter Hitze und Druck?|In Marmor|In Granit|In Schiefer|In Basalt
 benc3mdksask|Welche Drüse vorn am Hals regelt den Stoffwechsel?|Die Schilddrüse|Die Bauchspeicheldrüse|Die Hirnanhangsdrüse|Die Nebenniere
-vzqs0n17khke9|Wie heißt der Knochen in der Ferse?|Fersenbein|Sprungbein|Knöchel|Kniescheibe
+vzqs0n17khke9|Welcher Knochen ist der größte des Fußes?|Fersenbein|Sprungbein|Würfelbein|Kahnbein
 1xsndhl1cuxgdl|Welches Vitamin fehlt bei Skorbut?|Vitamin C|Vitamin A|Vitamin D|Vitamin K
 th6ybxdyfzgj|Wie viele Hirnnervenpaare hat der Mensch?|12|10|8|24
 lk2a05o8elxt|Welcher Mathematiker bewies den letzten Satz von Fermat?|Andrew Wiles|Grigori Perelman|Terence Tao|Cédric Villani
@@ -1311,7 +1311,7 @@ N|adultes|m|Wer sang „99 Luftballons“?|Nena|Ideal|Nina Hagen|Falco
 N|adultes|p|Wer drehte „Das Boot“ (1981)?|Wolfgang Petersen|Wim Wenders|Rainer Werner Fassbinder|Werner Herzog
 D|enfants|g|Welcher Fluss fließt durch Köln?|Der Rhein|Die Elbe|Die Donau|Die Isar
 D|ados|h|In welcher Stadt schlug Luther der Überlieferung nach 1517 seine Thesen an?|In Wittenberg|In Worms|In Erfurt|In Leipzig
-D|ados|g|An welcher Grenze liegt der Bodensee? Deutschland, Österreich und …|Schweiz|Frankreich|Italien|Tschechien
+D|ados|g|Welches Land liegt neben Deutschland und Österreich am Bodensee?|Die Schweiz|Frankreich|Italien|Tschechien
 D|adultes|c|Wer schrieb „Woyzeck“?|Georg Büchner|Heinrich von Kleist|Gerhart Hauptmann|Frank Wedekind
 D|adultes|h|In welcher Stadt tagte 1848 die Nationalversammlung in der Paulskirche?|In Frankfurt|In Weimar|In Berlin|In Bonn
 D|adultes|m|Wer komponierte den „Ring des Nibelungen“?|Richard Wagner|Richard Strauss|Johannes Brahms|Franz Liszt
