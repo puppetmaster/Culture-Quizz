@@ -1,0 +1,26 @@
+{
+  "name": "culturequizz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "web": "node build.js",
+    "sync": "node build.js && cap sync",
+    "android": "node build.js && cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor-community/keep-awake": "^9.0.0",
+    "@capacitor-community/speech-recognition": "^9.0.0",
+    "@capacitor-community/text-to-speech": "^9.0.1",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/geolocation": "^9.0.1",
+    "@capacitor/ios": "^9.2.1",
+    "@fontsource-variable/archivo": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "esbuild": "^0.28.2"
+  }
+}

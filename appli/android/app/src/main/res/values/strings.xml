@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CultureQuizz</string>
+    <string name="title_activity_main">CultureQuizz</string>
+    <string name="package_name">app.petitscontregrands.quiz</string>
+    <string name="custom_url_scheme">app.petitscontregrands.quiz</string>
+</resources>

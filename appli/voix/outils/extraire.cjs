@@ -1,0 +1,6 @@
+const {chromium}=require('playwright'),fs=require('fs'),J=require('path').resolve(__dirname,'../../..');(async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log(e.message));
+await p.route('**/index.html',r=>{let h=fs.readFileSync(J+'/index.html','utf8');const i=h.lastIndexOf('boot();');h=h.slice(0,i)+'window.X={BASE,TRIP,TH,DEFI,HALT,OK,KO,HOP,PAF,AN,plain,texte};'+h.slice(i);r.fulfill({body:h,contentType:'text/html'})});
+await p.goto('file://'+J+'/index.html');
+const d=await p.evaluate(()=>{const {plain}=X;return {base:X.BASE,trip:X.TRIP.map(({q,a,f,pl})=>({q,a,f,pl})),TH:X.TH,DEFI:X.DEFI,HALT:Object.fromEntries(Object.entries(X.HALT).map(([k,v])=>[k,[v[0],X.texte(v[1])]])),OK:X.OK,KO:X.KO,HOP:X.HOP,PAF:X.PAF,AN:X.AN.map(a=>a[0])}});fs.writeFileSync('jeu.json',JSON.stringify(d));
+const L=f=>{const s=new Set(f.filter(Boolean));return s.size+' / '+[...s].reduce((a,x)=>a+x.length,0)+' car.'};
+console.log({base:d.base.length,q:L(d.base.map(x=>x.q)),a:L(d.base.flatMap(x=>x.a)),f:L(d.base.map(x=>x.f)),trip:d.trip.length,tq:L(d.trip.map(x=>x.q)),ta:L(d.trip.flatMap(x=>x.a)),tf:L(d.trip.map(x=>x.f)),pl:L(d.trip.map(x=>x.pl)),dep:L(d.trip.filter(x=>/^Dans quel dép/.test(x.q)).map(x=>x.q))});await b.close()})()

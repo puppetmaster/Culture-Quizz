@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CultureQuizz</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#f0a868,#17272d);--sun:light-dark(#fbe3c0,#d9573a);--h1:light-dark(#c9694a,#214049);--h1b:light-dark(#b0553b,#1b353d);--h2:light-dark(#2b6470,#17505c);--h2b:light-dark(#1f525d,#124450);--bg:light-dark(#fff,#101a1e);--ink:light-dark(#14242a,#f1ece4);--track:light-dark(#123f4a,#0d343e);--soft:light-dark(#f6e8d8,#1d2f36);--line:light-dark(#14242a59,#f1ece459);--key:light-dark(#b93a1c,#f08a68);--onkey:light-dark(#fff,#14242a);--ok:light-dark(#d8ebe6,#17505c);--okl:light-dark(#1f6f6a,#7fd0c4);--no:light-dark(#f8d9cf,#6b2c1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Archivo,system-ui,sans-serif;font-weight:750;font-stretch:112%;letter-spacing:-.015em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,7vw,52px)}h2{font-size:clamp(25px,4.6vw,38px)}h2:focus{outline:0}p{margin:0}
+button,input,select{font:inherit;color:inherit;min-height:46px;border-radius:4px;border:1px solid var(--line);background:var(--bg);padding:8px 14px}
+button{cursor:pointer;font-weight:600}button:disabled{cursor:default}
+:focus-visible{outline:4px solid var(--key);outline-offset:2px}
+.go{background:var(--key);color:var(--onkey);border-color:var(--key);font-size:20px;padding:12px 28px}
+.wrap{max-width:1040px;margin:auto;padding-inline:max(16px,4vw)}
+#sky{background:var(--sky);color:light-dark(#14242a,#f1ece4)}
+#sky{padding-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px))}body{padding-bottom:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px))}
+#sky .wrap{position:relative;padding-block:32px 0}#sky p{max-width:34ch;margin-top:8px;font-size:18px}
+.play #sky .wrap{padding-block:12px 4px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.play h1{font-size:21px}.play #sky p{display:none}
+.tools{display:flex;gap:8px;flex-wrap:wrap}.tools button{font-size:15px;padding:4px 10px;min-height:44px;min-width:44px;border:0;border-radius:12px;background:light-dark(#fbe3c0,#23414b);color:inherit}.tools svg{display:block}
+body:not(.play) .tools{display:none}
+#track{background:var(--track);color:#fff}
+#scene{position:relative;height:clamp(180px,27vw,310px);background:var(--sky)}#scene>svg{position:absolute;inset:0;width:100%;height:100%}
+.game #scene{height:clamp(150px,21vw,230px)}.asking #scene{height:clamp(118px,15vw,170px)}
+#scene i{position:absolute;width:8px;height:8px;margin:-4px;border-radius:50%;background:light-dark(#fbeee0,#7fb0b8)}#scene .sun{width:clamp(70px,10vw,120px);height:auto;aspect-ratio:1;left:58%;top:4%;margin:0;background:var(--sun)}
+#scene .flag{position:absolute;width:30px;height:38px;margin:-38px 0 0 -2px}
+#climb svg{position:absolute;width:38px;height:38px;margin:-39px 0 0 -19px;transition:left .9s cubic-bezier(.3,.7,.3,1),top .9s cubic-bezier(.3,.7,.3,1),width .3s,height .3s,margin .3s}
+#climb .on{width:52px;height:52px;margin:-53px 0 0 -26px;z-index:1}@media(min-width:800px){#climb svg{width:54px;height:54px;margin:-55px 0 0 -27px}#climb .on{width:72px;height:72px;margin:-73px 0 0 -36px}}
+#lanes{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;padding-block:8px}
+.lane{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;gap:0 6px;padding:4px 2px;border-radius:10px}.lane svg{width:26px;height:26px}.lane b{font-size:20px;line-height:1;font-variant-numeric:tabular-nums}
+.lane span{grid-column:1/3;text-align:center;font-size:14px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lane.on{background:#f0a868;color:#14242a}
+main{padding-block:28px 56px}
+.setup{max-width:760px;margin-inline:auto;display:grid;gap:26px}.setup button{border-radius:12px}.team{display:grid;gap:8px;margin-top:14px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 106px 36px;gap:8px;align-items:center;background:var(--soft);border-radius:14px;padding:6px 4px 6px 6px}.row.duo{grid-template-columns:52px minmax(0,1fr) 106px;padding-right:8px}
+.row input,.row select{width:100%;height:48px;border-radius:10px;border-color:transparent;background:light-dark(#fff,#101a1e);padding-inline:10px}.row input{font-weight:650}.row select{padding-inline:6px 2px}.pic{padding:0;background:none;border:0;height:52px}.pic svg{height:46px;display:block;margin:auto}
+.add{width:100%;border-style:dashed;background:none;min-height:52px}
+.nb{white-space:nowrap}.x{padding:0;border:0;background:none;height:48px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px 20px}.opts .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.opts .seg button{padding-inline:2px}
+.act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.act button{min-height:56px;padding-inline:8px}.act .go{grid-column:1/-1}@media(max-width:350px){.row,.row.duo{gap:5px}.row{grid-template-columns:44px minmax(0,1fr) 102px 30px}.pic svg{height:40px}}@media(min-width:700px){.opts{grid-template-columns:repeat(6,1fr);column-gap:14px}.opts fieldset{grid-column:span 2}.opts fieldset:nth-child(-n+3) button{font-size:15px}.opts fieldset:nth-child(n+4){grid-column:span 3}.act{grid-template-columns:repeat(4,minmax(0,1fr))}}fieldset{border:0;padding:0;margin:0}legend{padding:0 0 6px;font-weight:650}
+.seg{display:flex;gap:6px;flex-wrap:wrap}[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lib #track,.lib .tools,.end #track{display:none!important}.lib #sky .wrap,.end #sky .wrap{padding-bottom:12px}
+label{display:block;font-weight:650;font-size:15px}label input,label select{display:block;width:100%;font-weight:400;font-size:17px;margin-top:4px}
+form{background:var(--soft);padding:22px;border-radius:4px;display:grid;gap:16px;margin-top:18px}h3{font-size:22px}
+.tri,.filt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;align-items:end}.filt{margin:24px 0 18px}#where{margin-bottom:18px}#msg{font-weight:650;margin-top:12px}
+.item{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}.item>div:first-child{flex:1 1 300px;overflow-wrap:anywhere}.item p{font-size:15px}.item .qq{font-size:18px;font-weight:650}.out .qq{text-decoration:line-through}
+.route{display:grid;gap:10px;max-width:560px;margin-top:22px}.route .seg:empty{display:none}.grid.themes.sort{grid-template-columns:1fr}.game .themes.sort button{min-height:132px}.game .themes.sort button:not(.fog){gap:12px;font-size:26px;padding:16px 130px 16px 18px;justify-content:space-between}.game .themes.sort .fog{padding:0}.game .themes.sort svg{width:112px;height:112px;right:10px;bottom:2px}.jouer{background:#14242a;color:#fff;border-radius:10px;padding:8px 18px;font-size:18px}.tire button{animation:tire .45s ease-out}@keyframes tire{from{transform:perspective(700px) rotateX(-88deg);opacity:.3}}@media(prefers-reduced-motion:reduce){.tire button{animation:none}}.themes small{display:block;font-size:15px;font-weight:400;margin-top:3px}
+.cmd{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 28px}.cmd b{display:block}
+#stat{font-size:clamp(20px,3.4vw,28px);font-weight:700;line-height:1.25;margin:18px 0;min-height:1.25em}.car .ways button{min-height:84px;font-size:22px}.car .grid button{min-height:88px;font-size:clamp(20px,3.4vw,28px)}.ctl button{min-height:60px;font-size:19px;padding-inline:22px}
+.rules{background:var(--soft)}.rules .wrap{padding-block:34px 44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px 36px}.rules h2{font-size:24px;margin-bottom:6px}
+.turn{display:flex;gap:16px;align-items:center;margin-bottom:22px}.turn>svg{height:clamp(76px,13vw,112px);flex:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}.grid button{min-height:74px;font-size:clamp(17px,2.8vw,21px);line-height:1.25;text-align:left;padding:12px 18px;overflow-wrap:break-word}
+.themes button{position:relative;overflow:hidden;min-height:118px;background:var(--c);color:#14242a;border:0;font-size:clamp(17px,2.6vw,22px);line-height:1.15;font-weight:720;padding:14px 14px 48px;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}.themes svg{position:absolute;right:2px;bottom:-6px;width:78px;height:78px}
+/* En jeu : pied de la montagne. Victoire : plein ciel */
+.game{--bg:var(--track);--ink:#fff;--line:#7fb0b8;--soft:light-dark(#1f525d,#16414c);--key:#f0a868;--onkey:#14242a}
+.end{--bg:var(--sky);--key:light-dark(#b93a1c,#f08a68)}.end .go{border-radius:12px}
+.game main{padding-block:16px 40px}.game button{border-radius:12px}.game .joker button{border-width:2px}.asking .joker:not(.ctl) button{flex:1 1 auto;padding-inline:8px}.game .say{position:sticky;bottom:calc(8px + var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px)));box-shadow:0 0 0 8px var(--track);padding:14px 18px}
+.q{position:relative;background:light-dark(#fbeee0,#23414b);color:light-dark(#14242a,#f1ece4);border-radius:14px 0 14px 14px;padding:18px 42px 20px 20px}.q::after{content:"";position:absolute;right:0;top:0;width:34px;height:34px;background:linear-gradient(to top right,light-dark(#d9b99a,#3a5f6a) 50%,var(--track) 51%)}
+.game .bar{background:light-dark(#e3cdb4,#14242a);height:7px;border-radius:4px}.bar i{border-radius:4px}
+.game .grid:not(.themes){gap:10px;margin:14px 0;counter-reset:n}.game .grid:not(.themes) button{--no:light-dark(#f8d9cf,#6b2c1d);background:light-dark(#fff,#1f3d47);color:light-dark(#14242a,#f1ece4);border:0;display:flex;align-items:center;gap:14px;min-height:62px;padding:8px 14px 8px 8px;font-weight:680;font-size:clamp(18px,2.8vw,22px);counter-increment:n}
+.game .grid:not(.themes) button::before{content:counter(n);flex:none;width:46px;height:46px;border-radius:9px;background:#f0a868;color:#14242a;display:grid;place-items:center;font-weight:800;font-size:20px}.game .num button::before{display:none!important}.game .num button{justify-content:center;font-size:24px!important}
+.game .grid .good{background:var(--ok)!important}.game .grid .bad{background:var(--no)!important}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}.game .ways button{background:none;border:2px solid var(--line);text-align:left;padding:8px 12px;min-height:66px;font-size:18px;font-weight:720;line-height:1.2;color:#fff}.ways small{display:block;font-size:14px;font-weight:500;margin-top:2px}.game .ways [aria-pressed=true]{background:#fbeee0;color:#14242a;border-color:#f0a868}
+.sky{background:var(--soft);border-radius:12px;padding:8px 12px;margin:0 0 12px;font-size:15px}.fun .themes button{min-height:98px;padding-bottom:36px}.fun .themes svg{width:68px;height:68px}@media(max-width:350px){.game .themes svg{width:52px;height:52px}}.themes .fog{background:#b9c7cc;font-size:30px;text-align:center;align-items:center;justify-content:center;padding:0}.game .bag [aria-pressed=true]{background:#f0a868;color:#14242a;border-color:#f0a868}.bag p{flex-basis:100%;margin:0}
+.halt{text-align:center;max-width:560px;margin:0 auto}.halt>svg{width:150px;height:150px;margin:4px auto 10px;display:block}.halt p{font-size:18px;margin-top:10px}.halt .q{margin-top:16px;text-align:left}.halt .q p{font-size:22px;font-weight:680;margin:0;line-height:1.25}.halt .joker{justify-content:center;margin-top:20px}
+@media(max-width:600px){.halt>svg{width:100px;height:100px;margin-top:0}.halt .joker{margin-top:14px}.halt .joker .go{flex:1 1 100%}.halt .joker button:not(.go){flex:1 1 auto}}@media(max-height:700px) and (max-width:600px){.halt>svg{width:84px;height:84px;margin:0 auto 4px}.halt p{font-size:16px;line-height:1.35;margin-top:6px}.halt .joker{margin-top:12px}.game:has(.halt) #scene{height:100px}}
+.prop{font-weight:680;font-size:19px;margin-top:10px}
+.game .grid button.snow{background:#eef4f7;color:#4a5d68;clip-path:polygon(0 9%,8% 0,22% 6%,40% 0,58% 5%,76% 0,92% 7%,100% 0,100% 94%,88% 100%,70% 94%,48% 100%,28% 95%,10% 100%,0 92%)}.game .grid button.snow::before{background:#c5dbe6}
+.prix{list-style:none;padding:14px 18px;margin:18px auto 0;max-width:620px;background:light-dark(#fbeee0,#23414b);color:light-dark(#14242a,#f1ece4);border-radius:14px;display:grid;gap:8px}.prix li{display:flex;align-items:center;gap:10px;line-height:1.25}.prix svg{width:34px;height:34px;flex:none}
+.game .say{background:light-dark(#fbeee0,#23414b);color:light-dark(#14242a,#f1ece4);border-radius:14px;--ink:light-dark(#14242a,#f1ece4);--key:light-dark(#b93a1c,#f0a868);--onkey:light-dark(#fff,#14242a)}.game .say button:not(.go){background:none}
+.game .petits button{font-size:clamp(22px,3.6vw,28px)!important;min-height:72px!important}
+.grid .good{background:var(--ok);border-color:var(--okl);box-shadow:inset 0 0 0 2px var(--okl)}.grid .bad{background:var(--no)}.grid .off{opacity:.35}
+.vx{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin-top:10px}.vx button{min-height:64px;text-align:left}.vx b,.vx small{display:block}.vx small{font-size:14px}
+.game .aide{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}@media(max-width:600px){.game .aide{gap:8px}.asking .aide:not(.ctl) button{padding-inline:2px;font-size:16px}.aide span{display:none}}@media(max-width:350px){.game .aide{gap:6px}.asking .aide:not(.ctl) button{font-size:15px}}.joker{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.meta{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px}
+.bar{height:5px;border-radius:0;background:var(--soft);margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:var(--key)}
+.say{background:var(--soft);border-radius:4px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}.say div{flex:1 1 260px}
+.pod{position:relative;display:flex;align-items:flex-end;justify-content:center;max-width:620px;margin:26px auto 0}.pod::before{content:"";position:absolute;left:50%;top:-8px;width:min(58%,300px);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:var(--sun)}
+.pod div{position:relative;flex:1 1 0;text-align:center;margin-inline:-5%}.pod .r1{z-index:1}.pod svg{width:56%;max-width:130px;display:block;margin:0 auto -4px}.pod .r1 svg{width:74%;max-width:170px}
+.pod p{height:var(--h);display:flex;flex-direction:column;justify-content:flex-end;padding:0 16% 14px;color:#fff;font-weight:650;line-height:1.25;overflow-wrap:anywhere;clip-path:polygon(50% 0,100% 100%,0 100%);background:linear-gradient(97deg,var(--h2) 50%,var(--h2b) 50.3%)}
+.pod .r1 p{background:linear-gradient(to bottom,#fbeee0 0 17%,#0000 17.3%),linear-gradient(97deg,#b5522f 50%,#9c4527 50.3%)}.pod .big{font-size:32px}
+.rest{background:var(--track);color:#fff;border-radius:0 0 14px 14px;max-width:620px;margin:0 auto;padding:12px 16px;text-align:center}
+@media(max-width:600px){.asking h2{font-size:23px}.asking .grid:has(~.say .go) button:not(.good,.bad){position:absolute;visibility:hidden}.asking .grid:has(~.say .go) .good{order:-1}.asking .grid.num:has(~.say .go){grid-template-columns:1fr}h1{font-size:clamp(28px,8.4vw,36px)}.game .grid:not(.themes,.num){grid-template-columns:1fr}}
+@media(max-width:600px) and (max-height:780px){.q:has(~.say .go){padding:12px 40px 12px 16px}.q:has(~.say .go) h2{font-size:18px}.q:has(~.say .go) .prop{font-size:16px;margin-top:4px}.asking .say .big{font-size:20px!important}.asking .say{padding:12px 16px}.asking .say p{line-height:1.3}.asking .grid:has(~.say .go){margin:10px 0}.asking .say .go{min-height:48px;padding-block:8px}.asking #scene{height:92px}.game main{padding-top:8px}.game .grid:not(.themes) button{min-height:56px}.game .grid:not(.themes) button::before{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header id="sky"><div class="wrap"><h1>CultureQuizz</h1><p>À chacun des questions de son âge, à tous la même montagne. Qui atteindra le sommet ?</p>
+<div class="tools"><button id="snd"></button><button id="quit">Quitter</button></div></div></header>
+<section id="track" aria-label="Ascension"><div id="scene" aria-hidden="true"><i class="sun"></i><svg viewBox="0 0 1000 100" preserveAspectRatio="none">
+<path d="M0 60L150 36L290 56L480 20L640 48L800 6L1000 40V100H0Z" fill="var(--h1)"/><path d="M150 36L290 56L250 90H190ZM480 20L640 48L590 90H500ZM800 6L1000 40V90H850Z" fill="var(--h1b)"/>
+<path d="M0 86L330 84L420 63L490 69L630 45L700 51L865 24L1000 50V101H0Z" fill="var(--h2)"/><path d="M420 63L490 69L510 101H445ZM630 45L700 51L728 101H655ZM865 24L1000 50V101H890Z" fill="var(--h2b)"/></svg>
+<div id="dots"></div><svg class="flag" style="left:86.5%;top:24%;inset:auto;width:30px;height:38px;left:86.5%;top:24%" viewBox="0 0 30 38"><path d="M2 38V2" stroke="light-dark(#14242a,#f1ece4)" stroke-width="3"/><path d="M3 2L28 10L3 18Z" fill="#c23b1e"/></svg><div id="climb"></div></div><div class="wrap" id="lanes"></div></section>
+<main class="wrap" id="app" aria-live="polite"></main>
+<section class="rules" id="rules"><div class="wrap">
+<div><h2>Sentier ou paroi ?</h2><p>Par le sentier, une bonne réponse vaut 2 étapes. Par la paroi, elle en vaut 3, mais une erreur fait redescendre d'une étape. La question finale compte double.</p></div>
+<div><h2>Le sac à dos</h2><p>Cinq coups de pouce, une fois chacun par partie. Moitié-moitié retire des mauvaises réponses. Duo demande l'aide d'un adversaire et partage les étapes. Changer remplace la question qui ne vous plaît pas. La corde évite une chute sur la paroi. La boule de neige oblige quelqu'un à votre hauteur ou devant vous à répondre à l'aveugle.</p></div>
+<div><h2>Les surprises</h2><p>Entre deux manches, la montagne s'en mêle : vent, verglas, brouillard, marmotte bavarde, ou défi à jouer devant tout le monde. Sans surprises, on joue le quiz tout simple. En voiture, tout se joue à la voix, sans défi ni écran pour la personne qui conduit.</p></div>
+<div><h2>Pour les tout-petits</h2><p>Trois réponses en images, jamais de chrono, et la question lue à voix haute si l'appareil le permet.</p></div>
+</div></section>
+<script src="questions.js"></script><script src="voyage.js"></script>
+<script>{
+const $=i=>document.getElementById(i),app=$('app'),NATIVE=window.NATIVE; // NATIVE : seulement dans l'appli (voir appli/src/native.js)
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const LV={petits:'4 à 6 ans',enfants:'7 à 10 ans',ados:'11 à 15 ans',adultes:'16 ans et plus'};
+const AGE={petits:'4-6 ans',enfants:'7-10 ans',ados:'11-15 ans',adultes:'16 ans +'}; // version courte, pour le formulaire
+const TH={a:'Animaux',s:'Sciences',e:'Nature et espace',n:'Corps humain',k:'Calcul et logique',g:'Tour du monde',h:'Histoire',c:'Livres et légendes',r:'Peinture et arts',m:'Musique',p:'Films et séries',d:'Dessins animés et BD',j:'Jeux',v:'Sport',u:'Cuisine',f:'Notre famille'};
+const LL={...LV,tous:'Tous les âges'};
+// Bibliothèque : questions fournies + questions ajoutées (base de la page, ou cet appareil à défaut)
+const hash=t=>{let a=5381,b=52711;for(const c of t){const n=c.codePointAt(0);a=(a*33^n)>>>0;b=(b*31^n)>>>0}return a.toString(36)+b.toString(36)};
+const BASE=[];for(const h of[false,true])for(const l in LV)for(const r of(h?DIFFICILES:QUESTIONS)[l].trim().split('\n')){const[m,f]=r.split('||'),[t,q,...a]=m.split('|');BASE.push({id:hash(l+q),l,t,q,a,f:f||'',h})}
+const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+const D='#1b2a30';
+// Emblèmes en origami : [nom, sommets de la moitié gauche « lettre x y profondeur », plis « couleur:facettes », détails posés à plat (couleur, points), yeux (x, y, taille)]
+// L'autre moitié est le symétrique ; chaque facette est éclairée selon son inclinaison, lumière en haut à gauche
+const AN=[
+['Renard','a 13 3 0,b 9 43 0,c 42 27 9,e 25 36 12,f 50 31 13,g 2 57 0,h 50 50 25,i 35 62 18,j 50 78 36,k 39 77 18,l 50 96 14,m 21 77 2','#ec7a3c:abe aec ecf efh ehi bei big hik hkj|#fdf0e0:gim imk mkl kjl',[['#5e2c22','17,14 25,34 36,28'],[D,'42,79 50,76 50,87']],[31,54,5.5]],
+['Ours','p 6 22 0,q 14 7 0,r 28 6 0,s 36 16 8,t 13 38 4,u 22 22 12,A 50 14 14,B 13 34 2,C 6 57 0,E 14 77 0,F 32 91 2,G 50 95 6,H 50 42 26,I 27 51 15,J 31 71 20,K 50 56 36,L 50 86 24','#8d5b3d:pqu qru rsu stu tpu AsH sBI sIH BCI CEJ CJI EFJ FGL FLJ IJK IKH|#edd0a6:JKL',[['#5c3524','15,20 24,14 29,20 20,30'],[D,'40,63 50,60 50,73'],[D,'50,72 50,77 41,80 40,78 49,75']],[31,50,5]],
+['Marmotte','p 7 33 0,q 13 20 0,r 26 20 6,t 15 43 4,A 50 10 12,s 26 19 8,B 14 38 2,C 6 60 0,E 13 80 0,F 31 92 2,G 50 94 6,H 50 38 26,I 27 50 15,J 29 69 20,K 50 57 36,L 50 78 26','#c98a3c:pqt qrt sBI BCI CEJ CJI EFJ IJK IKH|#7b4c30:AsH sIH|#fbeed8:JKL FLJ FGL',[['#6b3f28','12,33 16,25 21,27 16,37'],['#fffdf6','42,78 50,76 50,89 43,88'],[D,'41,62 50,59 50,71']],[30,50,5.2]],
+['Lièvre','a 28 1 0,b 19 20 0,c 27 45 4,d 43 16 2,e 46 40 8,f 37 42 14,g 50 38 13,C 15 65 0,J 22 83 0,K 38 95 2,L 50 96 8,H 50 56 25,I 32 60 15,M 36 77 18,N 50 73 32','#d3dbe2:abf bcf adf def geH efI ecI eIH cCI CJM CMI IMN INH|#ffffff:JKM KMN KLN',[['#e3a7a0','30,9 26,21 36,39'],['#cf8d88','30,9 39,20 36,39'],['#3c4953','28,1 23,11 31,16 36,9'],['#b9574c','43,71 50,69 50,78']],[32,62,5.5]],
+['Grand-duc','a 9 3 0,b 33 19 9,c 50 17 12,d 5 44 0,e 50 38 26,f 17 34 9,g 32 46 8,h 33 27 16,i 46 60 24,j 31 66 16,k 13 56 9,l 9 70 0,m 25 88 0,n 50 96 6,o 50 68 22','#8c7dba:afd fdk abh ahf bch ceh dkl kjl ljm|#fbf1e2:fhg heg eig ijg jkg kfg|#beb3da:jmn jin ion',[['#f2a63a','32,34 41,38 44,46 41,54 32,58 23,54 20,46 23,38'],['#f3a23a','50,45 43,56 50,60'],['#cf7022','43,56 50,60 50,72']],[32,46,7]],
+['Bouquetin','a 47 34 6,b 41 16 8,c 28 4 6,d 12 4 2,e 2 22 0,f 34 39 0,g 28 25 0,h 21 17 0,i 12 16 0,E 8 43 0,F 16 55 0,T 50 32 14,u 34 38 8,v 31 53 4,w 33 70 4,x 40 85 4,y 50 90 8,z 50 99 0,H 50 50 26,I 40 55 16,M 39 74 20,N 50 77 32','#7a5f4c:afg abg|#5d4638:bgh bch|#7a5f4c:chi cdi|#5d4638:die|#c9a784:uEv EFv TuH uIH uvI vwI wMI IMN INH|#f7e8d0:wxM xyM yNM|#6d4a35:xyz',[['#e2b9a0','14,45 32,43 31,50 19,52'],[D,'43,74 50,72 50,81']],[38,56,4.3]]];
+const lum=(c,t)=>'#'+c.slice(1).match(/../g).map((v,i)=>{v=parseInt(v,16);return Math.round(t>0?v+(255-v)*Math.min(.5,t):v+([78,44,58][i]-v)*Math.min(.5,-t)).toString(16).padStart(2,'0')}).join('');
+// Plie un dessin : v sommets, f facettes, o détails (couleur, points, 1 = d'un seul côté), tour = rotation en degrés, seul = sans symétrique
+const po=(d,c)=>`<polygon points="${d}" fill="${c}" stroke="${c}"/>`,plis=(v,f,o=[],{tour=0,seul=0}={},plus='')=>{const P={},A=tour*Math.PI/180,R=([x,y,z])=>[+(50+(x-50)*Math.cos(A)-(y-50)*Math.sin(A)).toFixed(1),+(50+(x-50)*Math.sin(A)+(y-50)*Math.cos(A)).toFixed(1),z];
+ for(const l of v.split(',')){const[k,...c]=l.split(' ');P[k]=c.map(Number)}
+ const pts=(d,m)=>d.split(' ').map(q=>{const[a,b]=q.split(',').map(Number);return R([m?100-a:a,b]).slice(0,2).join()}).join(' ');let g='',out='';
+ for(const m of seul?[0]:[0,1])for(const p of f.split('|')){const[c,l]=p.split(':');for(const t of l.split(' ')){const[a,b,d]=[...t].map(k=>R(m?[100-P[k][0],P[k][1],P[k][2]]:P[k])),U=b.map((q,i)=>q-a[i]),V=d.map((q,i)=>q-a[i]);
+  let n=[U[1]*V[2]-U[2]*V[1],U[2]*V[0]-U[0]*V[2],U[0]*V[1]-U[1]*V[0]];const L=Math.hypot(...n)*(n[2]<0?-1:1);n=n.map(q=>q/L);
+  const e=[a,b,d].map(q=>q[0]+','+q[1]).join(' ');out+=`<polygon points="${e}"/>`;g+=po(e,lum(c,(-.38*n[0]-.62*n[1]+.68*n[2]-.62)*.75))}}
+ for(const[c,d,un]of o)g+=po(pts(d),c)+(un?'':po(pts(d,1),lum(c,c==D?0:-.1)));
+ return`<g fill="#fff6ea" stroke="#fff6ea" stroke-width="5" stroke-linejoin="round">${out}</g><g stroke-width=".5" stroke-linejoin="round">${g}${plus}</g>`};
+const PETS=AN.map(([,v,f,o,[x,y,s]])=>plis(v,f,o,{},[x,100-x].map(X=>po([[0,-1.15],[.8,-.75],[1.05,.1],[.65,.95],[0,1.2],[-.65,.95],[-1.05,.1],[-.8,-.75]].map(q=>(X+q[0]*s).toFixed(1)+','+(y+q[1]*s).toFixed(1)).join(' '),D)+`<polygon points="${X+s*.05},${y-s*.75} ${X+s*.7},${y-s*.45} ${X+s*.3},${y}" fill="#fff"/>`).join('')));
+const pet=(k,o='')=>`<svg viewBox="-3 -3 106 106" ${o} aria-hidden="true">${PETS[k]}</svg>`;
+
+// Mémoire de l'appareil : joueurs, réglages, questions déjà vues
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+// Questions déjà posées, de la plus ancienne à la plus récente, tous âges confondus
+let seen=load('pcg-seen',[]),S,tick,vue=0;if(!Array.isArray(seen))seen=[...new Set(Object.values(seen??{}).flat())];
+const good=x=>x&&LL[x.l]&&TH[x.t]&&typeof x.q=='string'&&Array.isArray(x.a)&&x.a.length>1&&x.a.every(v=>typeof v=='string');
+const loc={own:load('pcg-own',[]).filter(good),off:load('pcg-off',[])};
+const own=()=>loc.own,off=()=>new Set(loc.off),every=()=>[...own().slice().reverse(),...BASE];
+// Difficulté : les questions ajoutées par la famille (sans h) sortent toujours
+const DIF={mix:'Les deux',norm:'Normales',hard:'Difficiles'};
+const pool=l=>{const o=off();return every().filter(x=>(x.l==l||x.l=='tous')&&!o.has(x.id)&&!(route()&&/^À quel feu/.test(x.q))&&(x.h==null||S.dif=='mix'||x.h==(S.dif=='hard')))};
+const putOwn=x=>{const i=loc.own.findIndex(o=>o.id==x.id);i<0?loc.own.push(x):loc.own[i]=x;save('pcg-own',loc.own)};
+const delOwn=id=>{loc.own=loc.own.filter(o=>o.id!=id);save('pcg-own',loc.own)};
+const setOff=(id,hide)=>{if(hide)loc.off.push(id);else loc.off=loc.off.filter(o=>o!=id);save('pcg-off',loc.off)};
+const fresh=()=>({view:'setup',rounds:6,time:0,dif:'mix',hz:false,fun:true,sound:true,pl:[{n:'Léo',k:2,l:'petits'},{n:'Zoé',k:3,l:'enfants'},{n:'Papa',k:5,l:'adultes'},{n:'Mamie',k:4,l:'adultes'}],...load('pcg-set',{})});
+const keep=()=>save('pcg-set',{rounds:S.rounds,time:S.time,dif:S.dif,hz:S.hz,fun:S.fun,sound:S.sound,pl:(S.absent?[...S.pl.slice(0,S.absent.i),S.absent.p,...S.pl.slice(S.absent.i)]:S.pl).map(({n,k,l})=>({n,k,l}))});
+const name=p=>esc(p.n.trim()||AN[p.k][0]);
+
+// Sons : marimba synthétique (fondamentale + harmoniques brèves), filtré, avec une légère réverbération
+// Chaque note : [fréquence, départ en s, intensité]
+const SND={
+ear:[[587.3,0,.4]],
+start:[[293.7,0,.6],[440,.11,.7]],
+good:[[392,0,.6],[493.9,.09,.65],[587.3,.18,.75]],
+bad:[[220,0,.5],[185,.17,.45]],
+fall:[[440,0,.5],[370,.09,.5],[293.7,.18,.5],[220,.27,.5],[146.8,.42,.7]],
+paf:[[146.8,0,.8],[587.3,.05,.3],[784,.12,.25]],
+halt:[[293.7,0,.5],[440,.14,.5],[370,.28,.55]],
+end:[[293.7,0,.6],[370,.13,.6],[440,.26,.7],[587.3,.42,.8],[293.7,.42,.5],[440,.42,.45]]};
+const bus=c=>{const out=c.createGain(),lp=c.createBiquadFilter(),rv=c.createConvolver(),wet=c.createGain(),n=c.sampleRate*1.1|0,b=c.createBuffer(2,n,c.sampleRate);
+ for(let k=0;k<2;k++){const d=b.getChannelData(k);let y=0;for(let i=0;i<n;i++){y+=.25*(Math.random()*2-1-y);d[i]=y*(1-i/n)**3}}
+ rv.buffer=b;lp.type='lowpass';lp.frequency.value=2600;wet.gain.value=.22;out.gain.value=.32;lp.connect(out);lp.connect(rv).connect(wet).connect(out);out.connect(c.destination);return lp};
+const ring=(c,to,notes)=>{const t0=c.currentTime+.03;for(const[f,at,v]of notes)for(const[m,a,len]of[[1,1,.9],[3.93,.16,.16],[9.2,.04,.05]]){const o=c.createOscillator(),g=c.createGain(),t=t0+at;o.frequency.value=f*m;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*a,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+len);g.gain.linearRampToValueAtTime(0,t+len+.02);o.connect(g).connect(to);o.start(t);o.stop(t+len+.03)}};
+let ac,out;const beep=k=>{if(!S.sound)return;try{if(!ac){ac=new AudioContext();out=bus(ac)}ac.resume();ring(ac,out,SND[k])}catch{}};
+const synth=window.speechSynthesis;
+try{synth?.getVoices()}catch{}
+let tour=0;const enr=()=>NATIVE?.enreg?.pret?NATIVE.enreg:null,hush=()=>{tour++;enr()?.stop();try{synth?.cancel()}catch{}};
+const plain=t=>t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu,'').trim();
+// Les voix les plus naturelles d'abord ; les voix robotiques à la fin. « default » : la voix réglée sur le téléphone
+const rank=v=>{const n=v.name+' '+(v.voiceURI||'');return v.tel?3.5:(/natural|neural|premium|siri/i.test(n)?6:/enhanced|améliorée/i.test(n)?5:/google/i.test(v.name)?2:/eloquence|espeak|\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i.test(n)?-9:0)+(v.localService===false?2:0)+(/^fr[-_]FR/i.test(v.lang)?1:0)};
+const cle=v=>v.voiceURI||v.name,voixFr=()=>(synth?.getVoices()??[]).filter(v=>/^fr/i.test(v.lang)).sort((a,b)=>rank(b)-rank(a)||(cle(a)<cle(b)?-1:1));
+let mute=false; // mute : aucune voix disponible, on joue en lisant l'écran
+const MEM=NATIVE?'pcg-voix2':'pcg-voix';let choix=load(MEM,'');const panne={};
+// Voix de l'appareil : rend false si elle ne marche pas
+const lire=(t,v)=>new Promise(done=>{let going=false,w1,w2;const end=ok=>{clearTimeout(w1);clearTimeout(w2);done(ok)};
+ if(!synth)return end(false);
+ try{const u=lire.u=new SpeechSynthesisUtterance(t);u.lang=v?.lang||'fr-FR';u.rate=.95;if(v)u.voice=v;u.onstart=()=>going=true;u.onend=()=>end(true);u.onerror=e=>end(/cancel|interrupt/.test(e.error));
+  w1=setTimeout(()=>{if(!going){u.onend=u.onerror=null;synth.cancel();end(false)}},4000);w2=setTimeout(()=>end(true),6000+t.length*130);synth.speak(u)}catch{end(false)}});
+// Lit un texte et attend la fin. Voix choisie d'abord ; si elle échoue (réseau coupé…), une autre prend le relais pendant une minute
+const talk=async(t,seule)=>{hush();t=plain(t);const moi=tour,vs=voixFr(),ks=[...new Set(seule?[seule]:[vs.some(v=>cle(v)==choix)?choix:null,enr()?'*':null,vs[0]?cle(vs[0]):null,vs.find(v=>v.localService!==false&&rank(v)>0)?cle(vs.find(v=>v.localService!==false&&rank(v)>0)):null].filter(Boolean))];
+ if(!ks.length)return lire(t);
+ const bon=ks.filter(k=>seule||!(panne[k]>Date.now()));
+ for(const k of bon.length?bon:ks){const ok=await (k=='*'?enr().dire(t,S.pl.map(said),u=>lire(u,voixFr()[0])):lire(t,vs.find(v=>cle(v)==k)));if(moi!=tour||ok)return true;panne[k]=Date.now()+6e4}
+ return false};
+// Liste à l'écran : [clé, nom, précision]
+const PAYS={FR:'France',CA:'Canada',BE:'Belgique',CH:'Suisse'};
+const listeVoix=()=>{let n=0;return[...(enr()?[['*','Voix naturelle','Enregistrée, sans réseau']]:[]),...voixFr().slice(0,16).map(v=>{const nom=v.name.replace(/^Microsoft /,'').replace(/ - .*$| ?\(.*\)| Online/g,'').trim(),muet=NATIVE&&!NATIVE.ios||/^(fran|french)/i.test(nom);return[cle(v),v.tel?'Voix du téléphone':muet?'Voix '+ ++n:nom,v.tel?'Celle de vos réglages':[PAYS[v.lang.slice(3,5).toUpperCase()],v.localService===false?'en ligne':'',rank(v)>=5&&v.localService!==false?'haute qualité':''].filter(Boolean).join(', ')]})]};
+const voixMaj=()=>{if(S?.view=='voix')draw()};window.addEventListener('voix',voixMaj);try{synth?.addEventListener?.('voiceschanged',voixMaj)}catch{}
+/*VOYAGE*/
+// Voyage : questions rattachées à un lieu, triées par distance à la position estimée
+const km=(a,b)=>{const R=Math.PI/180,x=(b.lo-a.lo)*R*Math.cos((a.la+b.la)/2*R),y=(b.la-a.la)*R;return 6371*Math.hypot(x,y)};
+const TOWNS=VILLES.trim().split('\n').map(r=>{const[n,la,lo,d,ask]=r.split('|');return{n,la:+la,lo:+lo,d,ask:ask==1}});
+const DEP=DEPS.map(([c,n,li,pr,re,la,lo,vo,co])=>({c,n,pr,re,la,lo,vo:vo.split(' '),co:co.split(' '),de:['de ',"d'",'du ','de la ','des ',"de l'"][li]+n}));
+const TRIP=(()=>{const o=[],by=(d,ok)=>DEP.filter(e=>e!=d&&ok(e)).sort((a,b)=>km(d,a)-km(d,b)),add=(x,w,l,q,a,f='')=>new Set(a).size==4&&o.push({id:'v'+o.length,l,t:'r',q,a,f,pl:x.pl||x.n,la:x.la,lo:x.lo,w});
+ let c;for(const r of LIEUX.trim().split('\n')){if(r[0]=='@'){const[n,la,lo]=r.slice(1).split('|');c={n,la:+la,lo:+lo};continue}const[m,f]=r.split('||'),[l,q,...a]=m.split('|');o.push({id:'v'+o.length,l:{p:['petits'],e:['enfants'],g:['ados','adultes']}[l],t:'r',q,a,f:f||'',pl:c.n,la:c.la,lo:c.lo,w:.5})}
+ for(const d of DEP){const n3=by(d,e=>!/2[AB]/.test(e.c)).slice(0,3),x={...d,pl:d.n};
+  if(!/2[AB]/.test(d.c)){add(x,.7,['enfants','ados'],`Quel numéro porte le département ${d.de} ?`,[d,...n3].map(e=>e.c))}
+  if(!d.n.includes(d.pr))add(x,.7,['ados','adultes'],`Quelle ville est la préfecture ${d.de} ?`,[d.pr,...n3.map(e=>e.pr)]);
+  if(d.re!='Corse')add(x,.7,['enfants','ados'],`Dans quelle région se trouve le département ${d.de} ?`,[...new Set([d.re,...by(d,e=>e.re!='Corse').map(e=>e.re)])].slice(0,4));
+  const v=by(d,e=>d.vo.includes(e.c)),no=by(d,e=>!d.vo.includes(e.c)&&!d.co.includes(e.c));if(v.length&&!/2[AB]/.test(d.c))add(x,.8,['adultes'],`Lequel de ces départements est voisin ${d.de} ?`,[v[v.length>>1],...no.slice(0,3)].map(e=>e.n))}
+ for(const t of TOWNS)if(t.ask){const d=DEP.find(d=>d.c==t.d);if(d&&!d.n.includes(t.n))add(t,1.3,['ados','adultes'],`Dans quel département se trouve ${t.n} ?`,[d,...DEP.filter(e=>e!=d).sort((a,b)=>km(t,a)-km(t,b)).slice(0,3)].map(e=>e.n))}
+ return o})();
+// Position estimée : ligne droite entre départ et arrivée, 80 km/h de moyenne, route 25 % plus longue que le vol d'oiseau
+const posAt=(T,now)=>{if(!T.to)return T.from;const h=km(T.from,T.to)*1.25/80,f=h?Math.min(1,Math.max(0,(now-T.t0)/36e5/h)):1;return{la:T.from.la+(T.to.la-T.from.la)*f,lo:T.from.lo+(T.to.lo-T.from.lo)*f}};
+const around=(l,at,used,seen)=>{const g={},U=new Set(used),dep=new Set(TRIP.filter(x=>x.w==1.3&&U.has(x.q)).map(x=>x.a[0]));for(const x of TRIP)if(x.l.includes(l)&&!U.has(x.q)&&!(x.w==1.3&&dep.has(x.a[0]))){const d=km(at,x),e=(d+8)*x.w,k=g[x.pl]??={pl:x.pl,d,s:1e9};k.d=Math.min(k.d,d);k.s=Math.min(k.s,e*(seen.has(x.q)?4:1))}return Object.values(g).sort((a,b)=>a.s-b.s)};
+/*FINV*/
+const here=()=>posAt(S.trip,Date.now()),nearTown=()=>{const h=here();return TOWNS.reduce((a,b)=>km(h,b)<km(h,a)?b:a)},topic=q=>q.pl?'Près d\'ici : '+q.pl:TH[q.t];
+const HINT=[...LIEUX.matchAll(/^@(.+)\|(.+)\|(.+)$/gm)].map(m=>({n:m[1],la:+m[2],lo:+m[3]})).filter(p=>!TOWNS.some(t=>t.n==p.n));
+const find=w=>{const k=norm(w).replace(/[^a-z0-9]+/g,' ').trim(),key=t=>norm(t.n).replace(/[^a-z0-9]+/g,' ').trim();if(k.length<2)return[];return[...HINT,...TOWNS].map(t=>{const n=key(t).replace(/^(le|la|les) /,''),a=n.startsWith(k)||key(t).startsWith(k);return{t,s:n==k||key(t)==k?0:a?1:key(t).includes(' '+k)?2:9}}).filter(x=>x.s<9).sort((a,b)=>a.s-b.s).slice(0,6).map(x=>x.t)};
+const town=t=>t.n+(t.d?` (${t.d})`:''),sug=k=>{const e=$('s-'+k);if(!e)return;const w=S.tf[k],l=find(w);e.innerHTML=S.trip[k]?'':w.trim().length<2?'':l.length?l.map(t=>`<button type="button" data-do="town" data-v="${k}" data-n="${esc(town(t))}">${esc(town(t))}</button>`).join(''):'<p>Ville introuvable : essayez une ville plus grande à côté.</p>'};
+const ville=(k,t)=>`<label for="v-${k}">${t}<input id="v-${k}" data-t="${k}" value="${esc(S.tf[k])}" autocomplete="off" placeholder="Tapez une ville de France"></label><div class="seg" id="s-${k}"></div>`;
+
+const speak=()=>{const{q,o}=S.cur;talk([q.q,...(S.cur.prop?['La marmotte affirme : '+S.cur.prop]:[]),...(S.cur.snow?['Les réponses sont sous la neige : choisis à l\'aveugle']:o.map(i=>q.a[i]))].join('. '))};
+
+/*MATCH*/
+// Comprendre une réponse dite à voix haute
+const WORD={zero:0,un:1,une:1,deux:2,trois:3,quatre:4,cinq:5,six:6,sept:7,huit:8,neuf:9,dix:10,onze:11,douze:12,treize:13,quatorze:14,quinze:15,seize:16,vingt:20,cent:100,premier:1,premiere:1,ier:1,i:1,ii:2,iii:3,iv:4,vi:6,vii:7,viii:8,ix:9,x:10,xii:12,xiii:13,xiv:14,xv:15,xvi:16,xviii:18};
+const flat=t=>t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu,'').replace(/œ/gi,'oe').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/(\d)[\s.,]+(?=\d)/g,'$1').replace(/(\d) virgule (\d)/g,'$1$2').replace(/[^a-z0-9]+/g,' ').trim();
+const SMALL=new Set('le la les l un une des du de d a au aux en dans sur et c est ce je dis pense crois que qu euh ben alors moi reponse numero option choix chez par sa son ses'.split(' '));
+const near=(a,b)=>{if(a==b)return true;if(a.replace(/s$/,'')==b.replace(/s$/,''))return true;if(Math.min(a.length,b.length)<5||Math.abs(a.length-b.length)>1)return false;let i=0,j=0,d=0;while(i<a.length&&j<b.length){if(a[i]==b[j]){i++;j++}else{if(++d>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}}return d+(a.length-i)+(b.length-j)<=1};
+// Renvoie {v:indice} ou {do:'repeat'|'half'|'pass'|'pause'} ou null. o : indices affichés, dans l'ordre annoncé
+const digits=q=>q.a.every(x=>/^\d/.test(plain(x)));
+const hear=(said,q,o,cut=[])=>{const t=flat(said),tk=t.split(' '),open=o.filter(i=>!cut.includes(i));if(!t)return null;
+ const num=x=>x.split(' ').map(w=>WORD[w]??w).join(' ');
+ if(digits(q)){const got=[...new Set((num(t).match(/\d+/g)??[]).map(x=>x.replace(/^0+(?=\d)/,'')))],key=i=>flat(q.a[i]).match(/^\d+/)[0].replace(/^0+(?=\d)/,''),hit=open.filter(i=>got.includes(key(i)));if(hit.length==1)return{v:hit[0]}}
+ else{const text=i=>num(flat(q.a[i])),T=' '+num(t)+' ';
+  let hit=open.filter(i=>T.includes(' '+text(i)+' '));hit=hit.filter(i=>!hit.some(j=>j!=i&&text(j).includes(text(i))&&text(j)!=text(i)));if(hit.length==1&&!(text(hit[0]).length<2&&tk.length>1))return{v:hit[0]};
+  const bare=i=>text(i).replace(/^((le|la|les|l|1|des|du|de|d|dans|en|a|au|aux) )+/,'');hit=open.filter(i=>bare(i).length>2&&T.includes(' '+bare(i)+' '));hit=hit.filter(i=>!hit.some(j=>j!=i&&bare(j)!=bare(i)&&bare(j).includes(bare(i))));if(hit.length==1)return{v:hit[0]};
+  const words=i=>text(i).split(' ').filter(w=>w&&!SMALL.has(w)&&(w.length>2||/\d/.test(w))),own=i=>words(i).filter(w=>!open.some(j=>j!=i&&words(j).some(x=>near(x,w)))),said2=num(t).split(' ').filter(w=>!SMALL.has(w));
+  hit=open.filter(i=>own(i).some(w=>/^\d+$/.test(w)?said2.length>1&&said2.includes(w):said2.some(x=>near(x,w))));if(hit.length==1)return{v:hit[0]};
+  if(!hit.length){const m=t.match(/(?:reponse|numero|option|choix) (?:la |le )?(\w+)/),rest=tk.filter(w=>!SMALL.has(w)||w=='un'||w=='une'),ORD={deuxieme:2,seconde:2,second:2,troisieme:3,quatrieme:4},n=x=>/^[1-4]$/.test(x)?+x:ORD[x]??WORD[x],k=m?n(m[1]):rest.length==1?n(rest[0]):0;if(k>=1&&k<=o.length&&open.includes(o[k-1]))return{v:o[k-1]}}}
+ if(/\b(repete|repeter|repetez|encore une fois)\b/.test(t))return{do:'repeat'};if(/\b(moitie|indice)\b/.test(t))return{do:'half'};if(/\b(pause|stop)\b/.test(t))return{do:'pause'};if(/\b(autre question|change[rz]? (de |la )?question)\b/.test(t))return{do:'swap'};
+ if(/\b(je (ne )?sais pas|je passe|passe|aucune idee)\b/.test(t))return{do:'pass'};return null};
+/*FIN*/
+
+// Micro : une écoute par question, relancée tant que le temps court
+const Rec=window.SpeechRecognition||window.webkitSpeechRecognition;let mic=Rec?'off':'none',rec=null,cr=0,lock=null,lastHeard='';
+const micOff=()=>{const x=rec;rec=null;try{x?.abort()}catch{}};
+const status=t=>{if($('stat'))$('stat').textContent=t};
+const micTest=()=>{micOff();if(!Rec)return;const x=rec=new Rec();x.lang='fr-FR';x.interimResults=true;mic='wait';carInfo();
+ x.onstart=()=>{mic='ok';carInfo('Micro prêt. Dites quelque chose pour essayer.')};x.onresult=e=>carInfo('Micro prêt. J\'ai entendu : « '+e.results[e.results.length-1][0].transcript+' »');
+ x.onerror=e=>{if(/not-allowed|service-not-allowed|audio-capture|language/.test(e.error)){mic='no';carInfo()}};x.onend=()=>{if(rec==x)rec=null;if(mic=='wait'){mic='no';carInfo()}};
+ try{x.start()}catch{mic='no';carInfo()}};
+const carInfo=t=>{if($('micmsg'))$('micmsg').textContent=t||{off:'',wait:'Autorisez le micro si on vous le demande…',ok:'Micro prêt.',no:"Le micro n'a pas démarré. Si vous venez de l'autoriser, touchez à nouveau le bouton. Sinon, un passager touchera les réponses.",none:'La reconnaissance vocale n\'existe pas ici : un passager touchera les réponses.'}[mic]};
+const listen=(my,ms,read=t=>S.cur.snow?hearNum(t):hear(S.cur.prop?vraiFaux(t):t,S.cur.q,S.cur.o,S.cur.cut))=>new Promise(done=>{if(mic!='ok')return done({do:'tap'});const until=Date.now()+ms;let fin=false,fail=0;const end=v=>{if(fin)return;fin=true;clearTimeout(to);micOff();done(v)};const to=setTimeout(()=>{if(fail>1){mic='no';end({do:'tap'})}else end({do:'time'})},ms);
+ const go=()=>{if(fin)return;if(my!=cr)return end({do:'gone'});const x=rec=new Rec();x.lang='fr-FR';x.interimResults=false;x.maxAlternatives=4;x.continuous=false;
+  x.onresult=e=>{if(rec!=x)return;for(let i=e.resultIndex;i<e.results.length;i++)for(const a of e.results[i]){const h=arret(a.transcript)||read(a.transcript);if(h){lastHeard=a.transcript;return end(h)}}status('J\'ai entendu « '+e.results[e.results.length-1][0].transcript+' ». Redites la réponse.')};
+  x.onerror=e=>{if(/not-allowed|service-not-allowed|audio-capture/.test(e.error)){mic='no';end({do:'tap'})}else if(e.error!='no-speech')fail++};
+  x.onend=()=>{if(!fin&&rec==x)Date.now()<until&&fail<4?setTimeout(go,[250,2000,5000,10000][fail]):fail>=4&&(mic='no',end({do:'tap'}))};
+  try{x.start()}catch{if(++fail<6)setTimeout(go,400);else{mic='no';end({do:'tap'})}}};go()});
+
+// Mots d'arrêt, compris à chaque écoute avant toute réponse
+const HALTE=/\b(pause|stop|arrete[sz]?|arreter|attends?|attendez|chut|silence|tais toi|taisez vous)\b/g;
+const arret=t=>{const f=flat(t);if(/\bje conduis\b/.test(f))return{do:'volant'};const o=S.view=='ask'?' '+S.cur.q.a.map(flat).join(' ')+' ':'';return(f.match(HALTE)||[]).some(w=>w=='pause'||!o.includes(' '+w+' '))?{do:'pause'}:null};
+// Ce qu'on peut dire hors des questions
+const vraiFaux=t=>/\b(pas vrai|c est pas ca|elle ment|menteuse)\b/.test(flat(t))?'faux':flat(t).replace(/\b(vraie|vrais|vraies|vrait)\b/g,'vrai').replace(/\bfausse\b/g,'faux').replace(/^((?:(?:c est|euh|ben|moi je dis|je dis) )*)(?:faut|fauts|fau|fo)$/,'$1faux');
+const hearWay=t=>{const f=flat(t);if(/\b(pause|stop)\b/.test(f))return{do:'pause'};if(/\b(repete|repeter|repetez)\b/.test(f))return{do:'repeat'};
+ if(/\bboules?\b/.test(f))return{do:'ball',who:who(f)};if(/\b(cordes?|encorde\w*|encorder)\b/.test(f))return{do:'rope'};
+ if(/\b(parois?|paroit|par roi|pas roi|par oie|falaise|escalade)\b/.test(f))return{do:'way',v:'1'};if(/\b(sentiers?|sentie|senti|chemin)\b/.test(f))return{do:'way',v:''};return null};
+const who=f=>{const c=cibles().filter(i=>(' '+f+' ').includes(' '+flat(said(S.pl[i]))+' '));return c.length==1?c[0]:null};
+const hearVote=t=>{const f=flat(t);if(/\b(pause|stop)\b/.test(f))return{do:'pause'};if(/\bautre\b/.test(f))return{do:'autre'};if(f.split(' ').length>4)return null;if(/\b(rate|ratee|rates|rater|perdu|pas reussi)\b/.test(f))return{do:'vote',v:''};if(/\b(reussie?|reussis|reussit|gagne|bravo)\b/.test(f))return{do:'vote',v:'1'};return null};
+const texte=t=>{const e=document.createElement('p');e.innerHTML=t;return e.textContent};
+// Tour de parole avant la question : sentier ou paroi, corde, boule de neige. Rend false si la voix s'arrête là
+const carPick=async(my,live)=>{const p=P(),go=()=>{A.theme(S.trip.on&&Math.random()<.55?S.th[0]:mix(S.th)[0]);return true};
+ const hello=(S.turn==0?(final()?fun()?'Question finale, ça compte double ! ':'Question finale, quatre étapes en jeu. ':S.round==1?'C\'est parti ! ':`${fun()?'':`Manche ${S.round}. `}${lead()} `):'')+`À toi, ${said(p)}. `;
+ if(auVolant()){S.told=2;S.way='';mute=!await talk(hello.replace(/^Question finale[^.!]*[.!] /,''));return live()&&go()}
+ if(!fun()&&S.told!=2){S.told=2;mute=!await talk(hello);if(!live())return false}
+ if(S.told==2)return carTheme(my,live,go);
+ const suite=t=>{S.told=2;const k=t&&hearTheme(t);if(k!=null&&k!='?'){A.theme(k);return true}return carTheme(my,live,go)};
+ const snow=p.snow?'Tu as reçu une boule de neige : tu répondras à l\'aveugle. ':'',first=S.round==1&&S.turn<2;
+ const ok=S.told||await talk(hello+snow+`Sentier, ${cases(gain(0))}, ou paroi, ${cases(gain(1))} ?`+(first?' Tu peux aussi dire : la corde, ou : boule de neige.':''));if(!live())return false;mute=!ok;S.told=1;
+ if(mute||mic!='ok'){status(mute?`Passager : lisez les choix à voix haute, puis touchez la voie${S.hz?'':' et un thème'}.`:`Passager : touchez la voie${S.hz?'':', puis un thème'}.`);return false}
+ for(let n=0;n<4;n++){status('J\'écoute. Dites «\u00a0sentier\u00a0» ou «\u00a0paroi\u00a0».');if(!NATIVE||NATIVE.ios)beep('ear');await wait(260);if(!live())return false;
+  const x=await listen(my,9000,t=>{const w=hearWay(t);return w&&{...w,t}});if(!live())return false;
+  {const k=await commun(x,live);if(k!=null)return k}
+  if(x.do=='repeat'){await talk('Sentier, ou paroi ?');if(!live())return false;continue}
+  if(x.do=='ball'){let w=x.who;const c=cibles();if(!p.ball||!c.length)await talk((p.ball?'Personne à viser : on ne vise que devant soi.':'Tu n\'as plus de boule de neige.')+' Sentier, ou paroi ?');
+   else{if(w==null&&c.length==1)w=c[0];if(w==null){await talk('Sur qui ? '+c.map(i=>said(S.pl[i])).join(', ou ')+' ?');if(!live())return false;const y=await listen(my,8000,t=>{const i=who(flat(t));return i==null?null:{do:'who',i}});if(!live())return false;const k=await commun(y,live);if(k!=null)return k;w=y.i}
+    if(w==null)await talk('Tant pis, la boule a fondu dans la main. Sentier, ou paroi ?');else{A.hit(w);await talk(texte(S.note)+' Et maintenant, sentier, ou paroi ?')}}
+   if(!live())return false;continue}
+  if(x.do=='rope'){if(p.rope){S.rope=true;S.way='1';draw();await talk('En paroi, avec la corde.')}else{S.way='1';draw();await talk('Plus de corde ! En paroi quand même.')}return live()&&suite(x.t)}
+  if(x.do=='way'){S.way=x.v;S.told=2;draw();return suite(x.t)}
+  await talk('Allez, par le sentier.');return live()&&suite()}
+ return suite()};
+// Choix du thème (ou du lieu) : à la voix, ou au doigt par le passager. Sans réponse, tirage au sort
+const carTheme=async(my,live,go)=>{const L=S.th.map(t=>S.trip.on?t:TH[t]);if(L.length<2)return go();
+ if(mute||mic!='ok'){status(`Passager : touchez ${S.trip.on?'un lieu':'un thème'}.`);if(!mute){mute=!await talk(S.trip.on?'Quel lieu ?':'Quel thème ?');if(live())status(`Passager : touchez ${S.trip.on?'un lieu':'un thème'}.`)}return false}
+ for(let n=0;n<3;n++){status('Choisissez…');mute=!await talk((S.trip.on?'Quel lieu ? ':'Quel thème ? ')+L.slice(0,-1).join(', ')+', ou '+L.at(-1)+' ?');if(!live())return false;
+  if(mute){status(`Passager : touchez ${S.trip.on?'un lieu':'un thème'}.`);return false}
+  status('J\'écoute. Dites votre choix, ou « au hasard ».');if(!NATIVE||NATIVE.ios)beep('ear');await wait(260);if(!live())return false;
+  const x=await listen(my,12000,t=>{if(/\b(repete|repeter|repetez)\b/.test(flat(t)))return{do:'repeat'};const k=hearTheme(t);return k==null?null:{do:'th',k}});if(!live())return false;
+  {const k=await commun(x,live);if(k!=null)return k}
+  if(x.do=='repeat')continue;
+  if(x.do=='th'&&x.k!='?'){A.theme(x.k);return true}
+  if(x.do=='time'){await talk('On tire au sort.');if(!live())return false}
+  return go()}
+ return go()};
+const CLE={a:/\b(animaux|animal|animaus|betes)\b/,s:/\bsciences?\b/,e:/\b(nature|espace)\b/,n:/\b(corps?|humains?)\b/,k:/\b(calculs?|logiques?|maths?|mathematiques?)\b/,g:/\b(monde|geographie|pays)\b/,h:/\bhistoires?\b/,c:/\b(livres?|legendes?|contes?)\b/,r:/\b(peintures?|arts?)\b/,m:/\bmusiques?\b/,p:/\b(films?|series?|cinema)\b/,d:/\b(dessins?|animes?|bd|bede|bandes? dessinees?)\b/,j:/\b(jeux?)\b/,v:/\bsports?\b/,u:/\bcuisines?\b/,f:/\bfamille\b/};
+// Rend le thème entendu, '?' pour le hasard, ou null
+const hearTheme=t=>{const f=flat(t);if(/\b(hasard|n importe|importe|surprise|comme tu veux)\b/.test(f))return'?';
+ if(S.trip.on){const w=' '+f+' ',c=S.th.filter(x=>w.includes(' '+flat(x)+' '));if(c.length)return c.sort((a,b)=>b.length-a.length)[0];const e=S.th.filter(x=>flat(x).split(' ').some(a=>a.length>3&&f.split(' ').some(b=>near(a,b))));return e.length==1?e[0]:null}
+ const c=S.th.filter(k=>CLE[k].test(f));if(c.length==1)return c[0];
+ return S.th[numero(f)-1]||null};
+const numero=f=>{const m=f.match(/^(?:le |la |numero |theme |reponse )*(un|une|deux|trois|quatre|[1-4]|premier|premiere|deuxieme|troisieme|quatrieme)$/);return m?({un:1,une:1,deux:2,trois:3,quatre:4,premier:1,premiere:1,deuxieme:2,troisieme:3,quatrieme:4}[m[1]]||+m[1]):0};
+// Sous la neige : seul un numéro compte. Les autres commandes restent comprises
+const hearNum=t=>{const c=S.cur,i=c.o[numero(flat(t))-1];if(i!=null&&!c.cut.includes(i))return{v:i};const x=hear(t,{a:['\u2400','\u2401']},[],[]);return x?.do?x:null};
+// Réponses communes à toutes les écoutes : pause, « je conduis », panne de micro. Rend true si le jeu doit continuer, false s'il s'arrête, null si ce n'est pas le cas
+const commun=async(x,live)=>{if(x.do=='pause'){A.pause();talk('En pause.');return false}
+ if(x.do=='tap'){A.pause();status('Le micro s\'est arrêté. Passager : relancez-le, ou reprenez au doigt.');talk('Le micro ne marche plus. Le jeu est en pause. Rien à faire au volant.');return false}
+ if(x.do=='volant'){if(!(S.drv>=0)){A.pause();talk('En pause.');return false}S.skip=true;await talk('D\'accord, bonne route. Je saute tes tours.');if(!live())return false;if(S.view!='halt'&&S.turn===S.drv)advance();return true}
+ return null};
+// Halte entre deux manches : annonce, ou défi suivi du vote
+// Court silence pendant lequel on peut dire « pause »
+const souffle=async(my,live)=>{if(mic!='ok'){await wait(900);return live()}status('Vous pouvez dire « pause ».');if(!NATIVE||NATIVE.ios)beep('ear');await wait(260);if(!live())return false;const x=await listen(my,2500,()=>null);if(!live())return false;if(x.do=='time')return true;if(x.do=='volant'){S.skip=S.drv>=0;if(S.skip){await talk('D\'accord, bonne route.');return live()}}return await commun(x,live)??true};
+const carHalt=async(my,live)=>{const e=S.ev,d=e.k=='defi';if(!e.read){mute=!await talk(d?`Manche ${S.round}. Défi du refuge ! ${said(S.pl[e.w])}, en scène. ${DEFI[e.d]}`:`Manche ${S.round}. ${HALT[e.k][0]}. ${texte(e.t)}`);if(!live())return false;e.read=1}
+ if(mute){status(d?'Passager : lisez le défi à voix haute, puis touchez le résultat.':'Passager : lisez l\'annonce à voix haute, puis touchez « On continue ».');return false}
+ if(!d){await wait(500);if(!live())return false;A.go();return true}
+ if(mic!='ok'){status('Passager : touchez le résultat du vote.');return false}
+ status('À la fin, dites « réussi », « raté » ou « autre défi ».');let x=await listen(my,25000,hearVote);if(!live())return false;
+ if(x.do=='time'){await talk('Alors, réussi, ou raté ?');if(!live())return false;x=await listen(my,12000,hearVote);if(!live())return false}
+ {const k=await commun(x,live);if(k!=null)return k}if(x.do=='autre'){newDefi();draw();return true}
+ await talk(x.do!='vote'?'Pas de vote, pas d\'étapes. On repart !':x.v?'Bravo l\'artiste ! 2 étapes de plus.':'Raté, mais bravo quand même.');if(!live())return false;A.defi(x.v||'');return true};
+
+// Mode voiture : le jeu s'enchaîne tout seul. Toute action au doigt relance carRun depuis l'état courant
+const wait=ms=>new Promise(r=>setTimeout(r,ms)),said=p=>p.n.trim()||AN[p.k][0],cases=n=>n+(n>1?' étapes':' étape');
+const awake=async()=>{try{lock??=await navigator.wakeLock.request('screen');lock.onrelease=()=>lock=null}catch{}};
+const carStop=()=>{cr++;hush();micOff();try{lock?.release()}catch{}lock=null};
+const carRun=async()=>{const my=++cr;hush();micOff();if(!S.car||S.pause)return;awake();const live=()=>my==cr&&S.car&&!S.pause;let tries=0;
+ while(live()){const c=S.cur,p=P();
+  if(S.view=='pick'){if(await carPick(my,live))continue;return}if(S.view=='halt'){if(await carHalt(my,live))continue;return}
+  if(S.view=='end'){const w=S.pl.filter(p=>p.s==Math.max(...S.pl.map(x=>x.s)));await talk(`L'ascension est terminée ! ${w.length>1?'Égalité entre '+w.map(said).join(' et '):said(w[0])+' atteint le sommet'}, avec ${cases(w[0].s)}.${S.prix?' Les prix du refuge ! '+S.prix.map((t,i)=>`${said(S.pl[i])} : ${t}.`).join(' '):''}`);return}
+  if(S.view!='ask')return;
+  if(c.r==null){status(mute?'Lisez la question à voix haute.':'Je lis la question…');const N=digits(c.q)&&!c.snow,o=c.o.filter(i=>!c.cut.includes(i));
+   const intro=c.read?'':`${topic(c.q)}. `;c.read=true;
+   const ok=await talk(intro+c.q.q+' … '+(c.prop?`La marmotte affirme : ${plain(c.prop)}. ${c.snow?'':'Vrai, ou faux ?'}`:'')+(c.snow?`Les réponses sont sous la neige. Choisis un numéro : ${o.map(i=>c.o.indexOf(i)+1).join(', ').replace(/, (\d)$/,', ou $1')}.`:'')+(c.prop||c.snow?[]:o).map((i,k)=>N?plain(c.q.a[i])+(k==o.length-2?', ou ':k<o.length-1?', ':''):`${c.o.indexOf(i)+1} : ${plain(c.q.a[i])}. `).join(''));if(!live())return;mute=!ok;
+   if(mute||mic!='ok'){status(mute?'Passager : la voix n\'est pas disponible ici. Lisez la question, puis touchez la réponse.':'Passager : touchez la réponse donnée à voix haute.');return}
+   if(!NATIVE||NATIVE.ios)beep('ear');await wait(260);if(!live())return;status(c.snow?'J\'écoute. Dites un numéro.':N?'J\'écoute. Dites votre réponse.':'J\'écoute. Dites la réponse ou son numéro.');
+   const h=await listen(my,18000);if(!live())return;
+   if(h.v!=null){c.heard=plain(c.q.a[h.v]);answer(h.v);continue}
+   {const k=await commun(h,live);if(k===false)return;if(k)continue}if(h.do=='repeat')continue;
+   if(h.do=='half'){if(p.half&&c.o.length>2&&!c.cut.length){A.half(1);await talk('Moitié-moitié !')}else await talk('Ce joker n\'est plus disponible.');continue}
+   if(h.do=='swap'){if(p.swap){A.swap(1);await talk('Autre question !')}else await talk('Ce joker n\'est plus disponible.');continue}
+   if(h.do=='pass'){answer(-3);continue}
+   if(h.do=='time'){if(!auVolant()&&++tries<2){await talk('Je n\'ai pas compris. Je répète.');continue}answer(-1);continue}
+   return}
+  const ok=await talk((c.heard?`${c.heard}. `:'')+(auVolant()&&c.r<0&&c.r!=-2?`On passe, pas de souci. La bonne réponse était : ${plain(c.real||c.q.a[0])}.`:c.quip?`${c.quip} ${c.r===0?`${cases(worth())} de plus.${c.prop&&c.real!=c.prop?` La bonne réponse était : ${plain(c.real)}.`:''}`:`${c.saved?'La corde a tenu. ':c.fell?`${cases(c.fell)} de moins. `:''}La bonne réponse était : ${plain(c.real||c.q.a[0])}.`}`:c.r===0?`Bravo ${said(p)} ! ${cases(worth())} de plus.`:`${c.r==-1||c.r==-3?'On passe.':'Raté.'} La bonne réponse était : ${plain(c.q.a[0])}.`)+' '+(c.q.f||''));if(!live())return;
+  if(!ok){mute=true;return}if(!await souffle(my,live))return;tries=0;advance()}};
+const quiConduit=t=>`<fieldset style="margin-top:18px"><legend>Qui conduit ? (${t})</legend>${seg('drv',S.drv??'?',[...S.pl.map((p,i)=>[i,name(p)]),[-1,'Quelqu\'un d\'autre']])}</fieldset>`;
+const rentre=()=>{if(S.absent){S.pl.splice(S.absent.i,0,S.absent.p);S.absent=null}};
+const lead=()=>{const m=Math.max(...S.pl.map(p=>p.s)),w=S.pl.filter(p=>p.s==m);return m?w.length>1?`${w.map(said).join(' et ')} sont en tête avec ${cases(m)}.`:`${said(w[0])} est en tête avec ${cases(m)}.`:''};
+
+const P=()=>S.pl[S.turn],final=()=>S.round>S.rounds,worth=()=>gain(S.cur?.way);
+// La montagne : même ligne de crête que le dessin (x sur 1000, y sur 100). Le camp de base est plat, la montée va de 330 à 865
+const CR=[[0,86],[330,84],[420,63],[490,69],[630,45],[700,51],[865,24],[1000,50]],crest=x=>{const i=Math.max(1,CR.findIndex(c=>c[0]>=x)),[a,b]=[CR[i-1],CR[i]];return b[1]+(a[1]-b[1])*(b[0]-x)/(b[0]-a[0])};
+const lanes=()=>{const max=S.fun?2*Math.ceil(S.rounds*1.25+2):S.rounds*2+4,W=$('scene').clientWidth||390,n=S.pl.length,px=v=>v/W*1000,X=s=>330+535*Math.min(1,s/max);
+ if($('climb').children.length!=n||S.view=='setup'){$('climb').innerHTML=S.pl.map(p=>pet(p.k)).join('');$('lanes').innerHTML=S.pl.map(p=>`<div class="lane">${pet(p.k)}<b></b><span></span></div>`).join('')}
+ $('dots').innerHTML=Array.from({length:max/2},(_,i)=>`<i style="left:${X(i*2+2)/10}%;top:${crest(X(i*2+2))}%"></i>`).join('');
+ S.pl.forEach((p,i)=>{const s=p.s||0,on=!['setup','halt'].includes(S.view)&&i==S.turn,tie=S.pl.map((q,j)=>(q.s||0)==s?j:-1).filter(j=>j>=0),k=tie.indexOf(i),
+  // À égalité, on se tient côte à côte ; au départ, on s'aligne au camp
+  x=s?Math.min(960,X(s)+px((k-(tie.length-1)/2)*20)):px(24)+k*Math.min(px(W>800?58:34),(318-px(24))/Math.max(1,tie.length-1)),
+  c=$('climb').children[i],e=$('lanes').children[i];c.style.left=x/10+'%';c.style.top=crest(x)+'%';c.classList.toggle('on',on);e.classList.toggle('on',on);e.querySelector('b').textContent=s;e.querySelector('span').textContent=p.n.trim()||AN[p.k][0]})};
+const ico=d=>`<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const tools=sure=>{const s=$('snd'),q=$('quit'),on=S.car&&['pick','ask','halt'].includes(S.view)?!S.pause:S.sound;s.innerHTML=ico('<path d="M4 9v6h4l5 4V5L8 9z"/>'+(on?'<path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/>':'<path d="M17 9.500l5 5M22 9.500l-5 5"/>'));s.setAttribute('aria-label',S.car?on?'Mettre en pause':'Reprendre':on?'Couper le son':'Activer le son');
+ q.dataset.sure=sure?1:'';q.innerHTML=sure?'Vraiment quitter ?':ico('<path d="M6 6l12 12M18 6L6 18"/>');sure?q.removeAttribute('aria-label'):q.setAttribute('aria-label','Quitter la partie')};
+// Une image et une couleur par thème
+const ORI=(...a)=>`<svg viewBox="-3 -3 106 106" aria-hidden="true">${plis(...a)}</svg>`;
+// Globe : une boule de papier à 20 facettes, mers et terres
+const GLOBE=(()=>{const v=['z 50 50 46'],F=[[],[]],K='abcdefghij',M='klmno',pt=(k,r,t,z)=>v.push(`${k} ${(50+r*Math.sin(t)).toFixed(1)} ${(50-r*Math.cos(t)).toFixed(1)} ${z}`);for(let i=0;i<10;i++)pt(K[i],47,i*Math.PI/5,0);for(let i=0;i<5;i++)pt(M[i],27,i*Math.PI/2.5+.3,34);
+ for(let i=0;i<5;i++){const n=(i+1)%5,a=2*i;F[+[1,0,0,1,0][i]].push('z'+M[i]+M[n]);F[+[1,1,0,0,0][i]].push(M[i]+K[a]+K[a+1]);F[+[0,1,0,1,0][i]].push(M[i]+K[a+1]+M[n]);F[+[0,0,0,1,1][i]].push(M[n]+K[a+1]+K[(a+2)%10])}
+ return ORI(v.join(),`#4f9fc4:${F[0].join(' ')}|#8dbb55:${F[1].join(' ')}`,[],{seul:1})})();
+const TI={a:['#e6d3a3',pet(0)],
+e:['#c4d98a',ORI('t 50 0 2,a 50 20 18,b 50 40 22,c 50 60 18,d 50 80 8,e 30 20 0,f 16 40 6,g 18 60 0,h 34 76 4,u 46 80 0,w 50 101 4','#5fa648:tea eab ebf fbc fcg gcd gdh|#7d5a33:duw',[],{tour:32})],
+g:['#a9d3e0',GLOBE],
+h:['#d9984a',ORI('A 50 3 6,B 2 30 0,C 50 34 10,D 50 13 0,E 24 27 0,F 50 28 0,G 6 32 0,H 6 40 4,I 50 41 8,J 10 41 2,K 10 84 2,L 50 84 2,M 50 41 2,a 13 41 0,b 18 41 9,c 23 41 0,d 12 84 0,e 18 84 9,f 24 84 0,g 33 41 0,h 38 41 9,i 43 41 0,j 32 84 0,k 38 84 9,l 44 84 0,m 6 84 0,n 50 84 6,o 6 90 6,p 50 90 10,q 1 90 0,r 50 91 6,s 1 98 8,v 50 98 12','#7a4a24:JKL JLM|#f3dfb4:abd bed bcf bfe ghj hkj hil hlk|#f7e6c0:ABE AED BCE GHI GIC ECF|#c98f4e:DEF|#f0d8a6:mno npo qrs rvs')],
+c:['#f0a78a',ORI('S 50 40 0,T 50 94 0,O 4 30 2,P 4 84 2,M 26 27 16,N 26 81 16,a 1 36 0,b 1 91 0,c 26 90 8,d 50 101 0,e 50 94 0,s 50 0 0,t 45 11 3,u 33 15 0,v 45 20 3,w 50 32 0,z 50 15 14','#a8412a:abc bcd aPc cde PcN|#fdf3e2:SMT MNT OMP MNP|#f0b84a:stz tuz uvz vwz',[['#cf7a5a','10,41 21,39 21,42 10,44'],['#cf7a5a','10,51 21,49 21,52 10,54'],['#cf7a5a','10,61 21,59 21,62 10,64'],['#cf7a5a','31,41 44,47 44,50 31,44'],['#cf7a5a','31,51 44,57 44,60 31,54']])],
+v:['#c9c0e0',ORI('o 21 7 0,p 2 10 4,q 7 34 0,r 29 47 4,i 22 16 0,k 12 18 4,l 16 30 0,m 27 37 4,a 18 4 0,b 34 6 12,c 50 4 16,d 24 36 2,e 37 40 16,f 50 42 22,g 40 58 2,h 50 60 8,s 44 57 0,x 50 58 6,u 40 76 0,y 50 77 6,A 28 75 0,B 50 75 10,C 22 97 0,E 50 97 10','#d9952f:opk oki pql plk qrm qml|#c8862a:sxu xyu|#f2b843:abd bed bce cfe deg ehg efh|#7a4b32:ABC BEC',[['#fdf0d0','50,14 46.5,21 39,22 44.5,27 43,35 50,31']])],
+p:['#9fd8cb',ORI('A 13 46 0,B 26 49 7,C 38 46 3,D 50 49 11,a 25 98 0,b 33 100 7,c 42 98 3,d 50 100 11,p 11 45 0,q 7 32 0,r 17 20 4,s 31 15 8,t 34 30 18,u 23 36 12,v 38 3 4,w 50 1 9,x 50 19 22,y 40 47 8,z 50 42 18','#d1432a:ABa Bba CDc Ddc|#fdf3e2:BCb Ccb|#fff3cf:pqu rst svx txz yzt upy|#f4c95a:qru rtu stx vwx tuy')],
+// Dessins ajoutés
+s:['#bfe0c8',ORI('a 40 4 2,b 50 4 10,c 60 4 2,d 40 38 4,e 50 38 16,f 60 38 4,g 25 64 4,h 50 60 22,i 75 64 4,j 8 97 0,k 50 97 14,l 92 97 0,m 35 4 0,n 65 4 0,o 64 12 0,p 36 12 0,q 50 12 8','#eef6f4:ade abe bce cef dgh deh efh fih|#3f8fb0:gjk ghk hik ikl|#c9dfe0:mpq mbq bnq noq',[['#a9dcec','44,76 50,72 54,78 48,83'],['#a9dcec','60,86 65,83 67,88 62,91'],['#a9dcec','32,88 36,85 39,89 34,92']])],
+n:['#f3c1c1',ORI('a 50 26 6,b 38 9 4,c 20 8 2,d 4 24 0,e 4 46 0,f 24 72 4,g 50 98 0,h 76 72 4,i 96 46 0,j 96 24 0,k 80 8 2,l 62 9 4,m 27 34 20,n 73 34 20,o 50 58 16','#d1432a:abm bcm cdm dem efm fom oam fgo|#c23a2c:aln lkn kjn jin ihn hon oan hgo',[['#f7b3a3','18,20 27,16 23,25 15,30']])],
+k:['#c3cdf0',ORI('a 4 4 0,b 50 4 6,c 96 4 0,d 4 50 6,e 50 50 14,f 96 50 6,g 4 96 0,h 50 96 6,i 96 96 0','#e0573a:abd bed|#f2b843:bcf bef|#4f9fc4:dge egh|#5fa648:efi ehi',[['#fdf3e2','24,14 30,14 30,24 40,24 40,30 30,30 30,40 24,40 24,30 14,30 14,24 24,24',1],['#fdf3e2','60,24 86,24 86,30 60,30',1],['#fdf3e2','18,60 27,69 36,60 40,64 31,73 40,82 36,86 27,77 18,86 14,82 23,73 14,64',1],['#fdf3e2','60,66 86,66 86,71 60,71',1],['#fdf3e2','60,76 86,76 86,81 60,81',1]],{seul:1})],
+r:['#f7e08c',ORI('a 30 14 0,b 60 6 0,c 88 18 0,d 98 46 0,e 84 66 2,f 66 64 4,g 62 78 2,h 50 94 0,i 24 88 0,j 5 64 0,k 8 34 0,m 48 42 14','#d9a66a:abm bcm cdm dem efm fgm ghm him ijm jkm kam',[['#d1432a','32,24 42,22 45,31 36,35 29,31',1],['#f2c53d','57,17 68,17 71,26 62,30 55,25',1],['#4f9fc4','77,32 87,35 87,45 78,47 73,40',1],['#5fa648','18,42 28,42 31,52 22,57 15,51',1],['#8a5fb0','25,66 36,65 39,74 31,80 23,75',1],['#7a4a24','52,48 60,46 62,53 55,57 50,54',1]],{seul:1})],
+m:['#d9c3ea',ORI('a 30 14 4,b 92 2 4,c 92 22 0,d 30 34 0,e 38 32 2,f 38 80 2,g 30 78 2,h 84 23 2,i 92 68 2,j 84 66 2,k 4 84 0,l 16 70 6,m 38 74 2,n 34 92 0,o 14 98 0,p 21 84 14,q 58 74 0,r 70 60 6,s 92 64 2,t 88 82 0,u 68 88 0,v 75 74 14','#7a4aa0:abd bcd|#5f3a86:def dgf hci hji|#8a5fb0:klp lmp mnp nop okp|#8a5fb0:qrv rsv stv tuv uqv',[],{seul:1})],
+d:['#f5b56b',ORI('a 14 8 0,b 50 2 4,c 88 8 0,d 98 38 0,e 86 68 0,f 50 74 4,g 40 74 2,h 18 99 0,i 22 71 2,j 12 66 0,k 2 38 0,m 50 38 14','#fdf3e2:abm bcm cdm dem efm fgm gim ijm jkm kam|#f3dfb4:ghi',[['#e0573a','50,14 56,29 72,30 60,40 64,56 50,47 36,56 40,40 28,30 44,29'],['#f2b843','50,24 53,33 62,34 55,40 57,48 50,43 43,48 45,40 38,34 47,33']],{seul:1})],
+j:['#f7c4d8',ORI('a 50 2 0,b 94 24 0,c 50 48 20,d 6 24 0,e 6 74 0,f 50 100 0,g 94 74 0,h 50 25 14,i 28 62 14,k 72 62 14','#fdf6ea:abh bch cdh dah|#f0b84a:dci cfi fei edi|#d9803a:cbk bgk gfk fck',[['#14242a','50,19 59,25 50,31 41,25'],['#14242a','13,38 20,41 20,50 13,47'],['#14242a','25,57 32,60 32,69 25,66'],['#14242a','37,76 44,79 44,88 37,85'],['#14242a','57,52 64,49 64,58 57,61'],['#14242a','79,41 86,38 86,47 79,50'],['#14242a','57,77 64,74 64,83 57,86'],['#14242a','79,66 86,63 86,72 79,75']],{seul:1})],
+u:['#b5d6c9',ORI('a 4 20 0,b 26 8 6,c 50 4 8,d 74 8 6,e 96 20 0,f 90 33 0,g 72 24 6,h 50 20 8,i 28 24 6,j 10 33 0,k 50 99 0,m 50 52 14','#b9722f:abi aji bci chi cdh dgh deg efg|#f2c53d:jim ihm hgm gfm jkm fkm',[['#d1432a','28,33 38,30 43,38 37,46 28,43'],['#d1432a','60,31 70,32 73,41 65,47 57,41'],['#d1432a','44,60 53,57 58,65 53,73 44,70'],['#5fa648','47,42 54,40 51,48'],['#5fa648','46,80 52,77 51,85']])],
+// Fin des dessins ajoutés
+f:['#fbe3c0',ORI('E 12 42 0,F 12 97 0,G 50 42 10,H 50 97 10,I 28 66 14,A 50 4 16,B 1 46 0,C 50 48 12,K 26 50 14','#f4e4cb:EFI EIG GIH FHI|#c9553a:ABK AKC',[['#4f9fc4','20,60 32,58 32,71 20,72'],['#2b6470','40,97 40,72 50,66 50,97'],['#fdf0d0','45.5,85 47.5,84 47.5,87 45.5,88',1],['#f0b84a','50,22 43,28 45,36 50,38']])]};
+const PIN=ORI('t 50 1 2,a 25 9 2,b 12 31 0,c 20 54 2,d 50 100 6,k 50 36 28','#d1432a:tak abk bck cdk',[['#fdf0e0','50,22 39,26 35,36 39,46 50,50']]),TC=['#c4d98a','#a9d3e0','#f0a78a','#e6d3a3'];
+
+
+// Surprises : voies, sac à dos, haltes entre les manches, répliques. En mode voiture, tout se joue à la voix (voir carPick et carHalt)
+const route=()=>S.car||S.trip.on,auVolant=()=>S.car&&S.turn===S.drv,fun=()=>S.fun,one=a=>a[Math.random()*a.length|0],et=(n,s='')=>`${n}\u00a0étape${n>1?'s':''}${s}`;
+const gain=way=>{const k=fun()?S.sky:null,b=final()?(way?6:4):k=='vf'?(way?2:1):way?(k=='verglas'?4:3):2;return Math.max(way?2:1,b+(k=='vent'))},fall=()=>final()||S.sky=='verglas'?2:1;
+const OK=['Quel jarret !','Un vrai chamois !','La marmotte applaudit !','Les vaches en restent bouche bée.','Le grand-duc prend des notes.','Respect, dit le bouquetin.','Même pas mal aux mollets !','Le cerveau a pris le téléphérique !','Du haut niveau, altitude comprise.','L\'ours en lâche son pot de miel.','Tartiflette pour tout le monde !','Le yéti demande un autographe.'],
+KO=['L\'écho répond : non, non, non…','La marmotte se cache les yeux.','C\'est la faute de l\'altitude.','Pause chocolat, on en reparle.','Le GPS du cerveau recalcule…','Bien tenté, dit la vache.','Le yéti aussi s\'est trompé.','On dira que c\'était le vent.','La réponse était sous l\'autre caillou.','Un caillou dans la chaussure, sûrement.'],
+HOP=['Et hop, sur les fesses !','Glissade artistique : 9 sur 10.','Descente express, sans supplément !','Le caillou avait l\'air solide, pourtant.','Toboggan improvisé !'],
+PAF=['a de la neige plein les lunettes','ressemble à un bonhomme de neige','a un glaçon dans le cou','cherche encore d\'où c\'est venu'],
+DEFI=['Imite une marmotte qui donne l\'alerte.','Fais ton plus beau yodel pendant 5 secondes.','Présente la météo comme si tu étais au sommet, en pleine tempête.','Garde ton sérieux 20 secondes pendant que les autres font des grimaces.','Mime un bouquetin qui a perdu ses lunettes.','Dis trois fois, très vite : « Trois gros rats gris dans trois gros trous ronds. »','Invente un fromage qui n\'existe pas et donne-nous envie d\'en manger.','Fais rire quelqu\'un sans dire un mot.','Mime un animal : les autres ont 20 secondes pour le trouver.','Chante une chanson connue en ne disant que « meuh ».','Tiens sur un pied en récitant les jours de la semaine.','Fais un compliment à chaque joueur, avec le plus grand sérieux.','Imite quelqu\'un de la famille : les autres devinent qui.','Cite cinq choses à mettre dans un sac à dos, dont une totalement inutile.','Vends-nous ta chaussette préférée comme à la télé.','Mime une bouchée de fondue beaucoup trop chaude.','Invente l\'excuse du yéti qui arrive en retard à l\'école.','Fais le bruit d\'un télésiège qui grince.','Raconte ta journée comme si tu étais une vache.','Prends la pose du vainqueur au sommet et ne bouge plus pendant 10 secondes.','Dis ton prénom à l\'envers, puis présente-toi avec ce nouveau nom.','Parle comme un robot jusqu\'à ton prochain tour.','Raconte une blague, même très mauvaise.','Trouve cinq mots qui riment avec « montagne ».','Imite un GPS de très mauvaise humeur.','Commente ton petit déjeuner à voix basse, comme un documentaire sur les animaux.','Parle de tes pieds comme si c\'étaient deux grandes vedettes.','Invente le nom et le slogan d\'un dentifrice goût raclette.','Explique ce qu\'est une fourchette à un extraterrestre qui n\'en a jamais vu.','Donne trois excuses très sérieuses pour ne pas ranger ta chambre.','Dis « J\'ai perdu mon fromage » de trois façons : triste, amoureuse, puis très snob.','Fais la publicité d\'un caillou : il faut nous donner envie de l\'acheter.','Récite la recette des crêpes comme un robot enrhumé.','Donne à chaque joueur un nom de fromage et explique pourquoi.','Raconte « Les Trois Petits Cochons » en trois phrases, du point de vue du loup.','Invente une loi ridicule et défends-la comme un ministre.','Raconte tes vacances pendant 20 secondes sans jamais dire « euh ».','Lis-nous le bulletin scolaire d\'une marmotte qui dort en classe.','Fais parler ton nez : de quoi se plaint-il ?','Remercie le jury : tu viens de gagner le prix de la plus belle sieste.','Laisse un message sur le répondeur du yéti, qui t\'a encore emprunté tes chaussettes.','Explique très sérieusement pourquoi les vaches ne jouent pas au tennis.','Chante « Au clair de la lune » en remplaçant tous les mots par « fromage ».','Marche comme un pingouin très pressé d\'aller aux toilettes.','Prends la pose de la statue la plus ridicule du musée pendant 10 secondes.','Défile comme un mannequin avec un coussin sur la tête.','Mime quelqu\'un qui marche pieds nus sur des petites briques de jeu.','Fais ta plus belle danse de la victoire, au ralenti.','Mime un chat qui fait semblant de ne pas avoir cassé le vase.','Dessine une vache dans l\'air avec le bout de ton nez.','Fais deviner une émotion en n\'utilisant que tes sourcils.','Imite un poisson rouge qui découvre la télévision.','Fais semblant de soulever un éléphant, puis repose-le sans le réveiller.','Mime un spaghetti qui cuit, du paquet jusqu\'à l\'assiette.','Rejoue ton réveil du lundi matin comme dans un film d\'horreur.','Mime un combat contre une couette qui ne veut pas se laisser plier.'];
+// Sécurité en voiture. Défis : seulement parlés, assis, sans cris, sans gestes, sans bruit de route ni fausse consigne de conduite
+const VOIX=[5,6,11,13,14,16,18,20,22,23,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41];
+// Annonces : jamais « verglas », « brouillard » ou « vent », qu'on pourrait prendre pour un vrai danger
+const ROUTE=['vf','tele','choucas'];
+const HALT={
+vent:['Vent dans le dos','Ça pousse ! Pendant cette manche, chaque bonne réponse rapporte une étape de plus.',(()=>{const v=['z 50 38 24','s 47 40 0','t 50 40 8','u 53 40 0','x 47 101 0','y 50 101 8','w 53 101 0'],F=[],K='abcdefghijkl';for(let i=0;i<4;i++)[[-36,-32,2],[2,-37,10],[13,-17,20]].forEach(([x,y,z],j)=>{for(let n=0;n<i;n++)[x,y]=[-y,x];v.push(`${K[i*3+j]} ${50+x} ${38+y} ${z}`)});
+ for(let i=0;i<4;i++)F.push(`${['#e0573a','#f2b843','#4f9fc4','#7fb24a'][i]}:z${K[i*3]}${K[i*3+1]}`,`#fdf0e0:z${K[i*3+1]}${K[i*3+2]}`);
+ return ORI(v.join(),'#8a5a3a:stx txy tuy uyw|'+F.join('|'),[['#c23b1e','50,33 54,36 54,41 50,43 46,41 46,36',1]],{seul:1})})()],
+verglas:['Verglas sur la paroi','Ça brille, c\'est beau, ça glisse. Pendant cette manche, la paroi rapporte 4 étapes, mais une chute en coûte 2.',ORI('a 50 0 2,b 33 22 0,c 48 30 24,d 67 20 0,e 36 90 0,f 52 98 16,g 65 88 0,h 20 34 0,i 8 50 0,j 21 54 16,k 33 46 0,l 12 88 0,m 25 95 10,n 38 92 0,o 80 28 0,p 68 44 0,q 80 50 16,r 93 42 0,s 64 92 0,t 78 97 10,u 90 86 0','#8ecbe4:hij hjk ijl jlm jkn jmn|#79bfde:opq oqr pqs qst qrt rtu|#a9dcf0:abc acd bce cef cdg cfg',[['#ffffff','42,28 46,31 43,58 40,52',1]],{seul:1})],
+brouillard:['Brouillard','On ne voit plus ses propres chaussures. Pendant cette manche, les thèmes sont cachés : choisissez à l\'aveugle.',ORI('a 58 0 4,b 32 52 0,c 56 50 18,d 90 56 0,e 47 21 3,f 54 27 9,g 60 20 10,h 67 24 3,A 2 66 0,B 12 48 2,C 28 40 4,D 45 47 4,E 60 38 4,F 80 44 2,G 97 62 0,H 88 78 0,I 60 82 2,J 30 82 2,K 10 78 0,L 24 62 20,M 50 64 22,N 74 60 20,O 14 88 0,P 50 86 5,Q 84 88 0,R 76 98 0,S 48 95 5,T 22 97 0','#2f7280:abc acd|#fdf6ec:aef agf agh|#e3ebee:ABL BCL CDL DML DEM EFN EMN FGN GHN HIN IMN IJM JLM JKL KAL|#cfdbe0:OPT PST PQS QRS',[],{seul:1})],
+vf:['La marmotte sait tout','Enfin, c\'est elle qui le dit. Pendant cette manche, elle souffle une réponse à chaque question : vrai ou faux ? Une bonne réponse vaut 1 étape, 2 par la paroi.',''],
+tele:['Le télésiège est réparé !','Il grince, mais il monte.',ORI('a 0 12 0,b 100 0 0,c 100 4 3,d 0 16 3,e 47 8 0,f 53 7 0,g 54 40 4,h 48 40 4,i 14 40 0,j 50 36 8,k 86 40 0,l 84 74 4,m 50 76 12,n 16 74 4,o 8 78 2,p 50 84 14,q 92 78 2,r 88 88 0,s 50 95 8,t 12 88 0','#5d4638:abc acd|#7a5f4c:efg egh|#d1432a:ijn jmn jkm klm|#b03420:onp nmp mlp lqp|#d1432a:opt pst pqs qrs',[],{seul:1},pet(2,'x="24" y="30" width="52" height="52"'))],
+choucas:['Un choucas passe à table','',ORI('a 25 30 4,b 12 34 2,c 17 46 4,d 30 48 18,e 40 36 14,f 62 50 20,g 56 66 6,h 38 62 8,i 78 56 6,j 100 60 0,k 96 72 0,l 76 66 4,m 66 3 0,n 99 0 0,o 86 24 0,p 66 30 16,q 50 22 8,w 84 10 6,y 76 40 2,r 0 42 0,s 13 41 8,t 54 80 0,u 60 79 0,v 60 66 2','#d1532a:gtv tuv|#33444f:abd bcd ade cdh dhe ehf hgf fgl fil|#26343d:ijl jkl|#3f5361:emq qmp mwp mnw wno wop epq efp poy pyf|#f2b233:bcs brs rcs',[['#fff','19,35 23,33.5 26,36 24.5,40 20.5,40.5',1],['#14242a','20.5,36 23,35.5 24,37.5 22,39.5 20.5,38.5',1],['#f3dfb4','1,45 18,50 3,66',1],['#7fb24a','4,67 19,51 21,53 6,69',1],['#e0573a','6,69 21,53 23,55 8,71',1],['#e3bd7d','8,71 23,55 26,59 10,75',1]],{seul:1})],
+defi:['Défi du refuge','','']};
+const halt=()=>{S.sky=null;S.view='halt';const sc=S.pl.map(p=>p.s),mx=Math.max(...sc),mn=Math.min(...sc),l=t=>t.map(name),liste=a=>a.length>1?a.slice(0,-1).join(', ')+' et '+a.at(-1):a[0];
+ if(S.round%2&&!(S.car&&S.drv>=0&&S.pl.length<3)){const T=S.pl.map((_,i)=>i).filter(i=>!S.car||i!=S.drv);let c=T.filter(i=>!S.dn.includes(i));if(!c.length){S.dn=[];c=T}const w=one(c);S.dn.push(w);S.ev={k:'defi',w};return newDefi()}
+ let k;do{if(!S.deck.length)S.deck=mix(route()?ROUTE:['vent','verglas','brouillard','vf','tele','choucas']);k=S.deck.pop()}while(k=='tele'&&mn==mx||k=='choucas'&&(!mx||sc.filter(s=>s==mx).length>1));
+ S.ev={k,t:S.car&&k=='vf'?'Elle souffle une réponse à chaque question : vrai, ou faux ?':HALT[k][1]};
+ if(k=='tele'){const d=S.pl.filter(p=>p.s==mn);S.ev.t+=` ${liste(l(d))} ${d.length>1?'montent':'monte'} de 2 étapes sans transpirer.`;d.forEach(p=>p.s+=2)}
+ else if(k=='choucas'){const p=S.pl.find(p=>p.s==mx);p.s--;S.ev.t=`Il a repéré qui est en tête et vole le sandwich de ${name(p)}, qui redescend d'une étape pour lui courir après.`}
+ else S.sky=k};
+const newDefi=()=>{S.ev.read=0;const T=route()?VOIX:DEFI.map((_,i)=>i);let c=T.filter(i=>!S.dq.includes(i));if(!c.length){S.dq=[];c=T}S.ev.d=one(c);S.dq.push(S.ev.d)};
+// On ne vise que devant soi, ou à sa hauteur
+const cibles=()=>S.pl.map((_,i)=>i).filter(i=>i!=S.turn&&!(S.car&&i===S.drv)&&S.pl[i].s>=P().s&&!S.pl[i].snow);
+const st=(p,k)=>{p.st??={};p.st[k]=(p.st[k]||0)+1};
+const prix=()=>{const L=[['fall',route()?'Meilleur moral de la cordée':'Plus belle glissade'],['def','Star du refuge'],['par',route()?'Fan numéro un de la paroi':'Casse-cou de la paroi'],['ball','As de la boule de neige'],['hit','Bonhomme de neige officiel'],['ok','Grosse tête, petit sac'],['rope','Prudence récompensée']],o=new Map();
+ for(const[k,t]of L){const c=S.pl.filter(p=>!o.has(p)&&p.st?.[k]).sort((a,b)=>b.st[k]-a.st[k])[0];if(c)o.set(c,t)}
+ const R=mix(['Meilleur pique-nique','Plus belles chaussettes','Meilleure ambiance de cordée','Ami préféré des marmottes','Plus beau bonnet','Spécialiste du paysage']);return S.pl.map(p=>o.get(p)||R.pop())};
+
+const seg=(id,cur,o)=>`<div class="seg">${o.map(([v,t])=>`<button data-do="${id}" data-v="${v}" aria-pressed="${v==cur}">${t}</button>`).join('')}</div>`;
+const V={
+setup:()=>`<div class="setup"><div><h2>Qui joue ?</h2><p>Touchez un emblème pour en changer.</p><div class="team">${S.pl.map((p,i)=>`<div class="row${S.pl.length>2?'':' duo'}"><button class="pic" data-do="pic" data-v="${i}" aria-label="Changer d'emblème : ${AN[p.k][0]}">${pet(p.k)}</button><input id="n${i}" data-i="${i}" maxlength="14" value="${esc(p.n)}" placeholder="Prénom" aria-label="Prénom" autocomplete="off"><select id="l${i}" data-i="${i}" aria-label="Âge">${Object.entries(AGE).map(([k,t])=>`<option value="${k}"${k==p.l?' selected':''}>${t}</option>`).join('')}</select>${S.pl.length>2?`<button class="x" data-do="del" data-v="${i}" aria-label="Retirer ${name(p)}">✕</button>`:''}</div>`).join('')}
+${S.pl.length<6?'<button class="add" data-do="add">Ajouter un joueur</button>':''}</div></div>
+<div class="opts"><fieldset><legend>Manches</legend>${seg('rounds',S.rounds,[[4,'4'],[6,'6'],[10,'10']])}</fieldset><fieldset><legend>Chrono (sauf 4 à 6 ans)</legend>${seg('time',S.time,[[0,'Sans'],[30,'30 s'],[15,'15 s']])}</fieldset><fieldset><legend>Questions, à chaque âge</legend>${seg('dif',S.dif,Object.entries(DIF))}</fieldset><fieldset><legend>Thème de chaque question</legend>${seg('hz',S.hz?1:0,[[0,'Au choix'],[1,'Au hasard']])}</fieldset><fieldset><legend>Surprises et coups tordus</legend>${seg('fun',S.fun?1:0,[[1,'Avec'],[0,'Sans']])}</fieldset></div><div class="act"><button class="go" data-do="start">Commencer l'ascension</button><button data-do="car">Mode voiture</button><button data-do="trip">Mode voyage</button><button data-do="lib">Bibliothèque de questions</button><button data-do="voix">Choisir la voix</button></div></div>`,
+voix:()=>{const L=listeVoix(),k=L.some(x=>x[0]==choix)?choix:L[0]?.[0];return`<div class="meta"><h2 tabindex="-1">La voix du jeu</h2><button data-do="voixok">Terminé</button></div><p>Touchez une voix pour l'écouter. La dernière touchée est gardée.</p><p id="vmsg" role="status" style="min-height:1.5em;margin-top:8px"></p>
+${L.length?`<div class="vx">${L.map(([c,n,d])=>`<button data-do="vx" data-v="${esc(c)}" aria-pressed="${c==k}"><b>${esc(n)}</b><small>${esc(d)}</small></button>`).join('')}</div>`:'<p><b>Aucune voix française trouvée sur cet appareil.</b></p>'}
+<p style="margin-top:22px">${NATIVE&&!NATIVE.ios?'<b>Toutes les voix sonnent mal ?</b> Dans les réglages du téléphone, cherchez « synthèse vocale », choisissez le moteur de Google, puis installez les données vocales en français.':NATIVE||/iPhone|iPad|Macintosh/.test(navigator.userAgent)?'<b>Toutes les voix sonnent mal ?</b> Sur iPhone : Réglages, Accessibilité, Lire et énoncer (ou Contenu énoncé), Voix, Français. Téléchargez une voix « améliorée » ou « premium ».':'Cette liste dépend de votre appareil et de votre navigateur.'} Les voix en ligne ont besoin de réseau. S\'il coupe, une voix de l\'appareil prend le relais.${enr()?' La voix naturelle laisse le téléphone lire les prénoms rares et les questions que vous avez ajoutées.</p><p style="font-size:14px;margin-top:12px">Voix naturelle : Kokoro-82M (Apache 2.0), d\'après le corpus SIWIS (CC BY 4.0).':''}</p>`},
+car:()=>`<div class="meta"><h2 tabindex="-1">Mode voiture</h2><button data-do="home">Retour au jeu</button></div><p>Le jeu lit les questions à voix haute, écoute les réponses et enchaîne tout seul. </p><p style="margin-top:10px"><b>Seul en voiture ? N'utilisez pas ce jeu.</b> Il faut un passager pour tenir le téléphone. Au volant, on ne regarde pas l'écran, on ne perd jamais d'étape, et on peut se taire sans rien dire.</p>
+<p style="margin-top:14px">${S.pl.map(p=>name(p)+' ('+LV[p.l]+')').join(', ')}. ${S.rounds} manches, ${S.trip.on?`questions sur les lieux proches, ${S.trip.to?`de ${esc(S.trip.from.n)} à ${esc(S.trip.to.n)}`:`autour de : ${esc(S.trip.from.n)}`}`:S.hz?'thèmes au hasard':'thèmes au choix'}.</p>
+${quiConduit('jamais de défi ni d\'écran au volant')}
+<ul class="cmd">${fun()?'<li><b>Choisir sa voie</b> « Sentier », « Paroi »</li><li><b>S\'encorder</b> « Paroi avec la corde »</li><li><b>Viser quelqu\'un</b> « Boule de neige sur Zoé »</li><li><b>Voter</b> « Réussi », « Raté », « Autre défi »</li>':''}<li><b>Choisir son thème</b> « Animaux », ou « Au hasard ». Tout d'un coup : « Paroi, animaux »</li><li><b>Répondre</b> « Le Pacifique », ou « numéro deux »</li><li><b>Réentendre</b> « Répète »</li><li><b>Jokers</b> « Moitié-moitié », « Change de question »</li><li><b>Passer</b> « Je ne sais pas »</li><li><b>S'arrêter</b> « Pause », « Stop » ou « Chut », quand le jeu écoute</li><li><b>Laisser conduire</b> « Je conduis » : le jeu saute les tours de cette personne</li></ul>
+<div class="joker">${Rec?'<button data-do="mic">Activer le micro</button>':''}<button data-do="voix">Choisir la voix</button></div><p id="micmsg" role="status" style="margin:14px 0 22px"></p><button class="go" data-do="drive">Un passager tient le téléphone : démarrer</button>`,
+trip:()=>`<div class="meta"><h2 tabindex="-1">Mode voyage</h2><button data-do="home">Retour au jeu</button></div><p>Les questions portent sur les lieux les plus proches de vous : villes, monuments, spécialités, départements. ${NATIVE?'Avec le GPS, elles suivent votre route. Sans lui, indiquez où vous êtes et, si vous voulez, votre arrivée.':'La page n\'a pas accès au GPS : indiquez où vous êtes. Avec une arrivée, le jeu estime votre avancée au fil du trajet.'}</p>${NATIVE?`<button data-do="gps" aria-pressed="${!!S.trip.gps}" style="margin-top:18px;min-height:56px">${S.trip.gps?'GPS activé':'Utiliser le GPS'}</button>`:''}
+<div class="route">${ville('from','Vous êtes à')}${S.trip.gps?'':ville('to','Arrivée (facultatif)')}</div>${quiConduit('à l\'écran, cette personne ne joue pas')}<p id="msg" role="status"></p><div class="joker" style="margin-top:18px"><button class="go" data-do="tripgo" data-v="car">Jouer à la voix, en voiture</button><button data-do="tripgo" data-v="" style="min-height:56px">Jouer à l'écran</button></div><p style="font-size:14px;margin-top:26px">France métropolitaine. Villes : GeoNames (CC BY 4.0). Départements : découpage officiel, Etalab.</p>`,
+pos:()=>`<h2 tabindex="-1">Où êtes-vous maintenant ?</h2><p>Position estimée : près de cette ville, ${esc(town(nearTown()))}.</p><div class="route">${ville('now','Vous êtes à')}</div><p id="msg" role="status"></p><div class="joker" style="margin-top:18px"><button data-do="posok">Garder l'estimation</button></div>`,
+lib:()=>{const f=S.form,L=S.lib,op=(o,v)=>Object.entries(o).map(([k,t])=>`<option value="${k}"${k==v?' selected':''}>${t}</option>`).join(''),inp=(k,t,m,x='')=>`<label for="f-${k}">${t}<input id="f-${k}" data-f="${k}" maxlength="${m}" value="${esc(f[k])}" autocomplete="off"${x}></label>`;
+return`<div class="meta"><h2 tabindex="-1">Bibliothèque de questions</h2><button data-do="home">Retour au jeu</button></div><p id="where"></p>
+${f?`<form id="form"><h3 class="big">${f.id?'Modifier la question':'Nouvelle question'}</h3>${inp('q','Question',160,' required')}${inp('g','Bonne réponse',60,' required')}<div class="tri">${inp('w1','Mauvaise réponse',60,' required')}${inp('w2','Autre mauvaise réponse (facultatif)',60)}${inp('w3','Autre mauvaise réponse (facultatif)',60)}</div><div class="tri"><label for="f-l">Pour qui<select id="f-l" data-f="l">${op(LL,f.l)}</select></label><label for="f-t">Thème<select id="f-t" data-f="t">${op(TH,f.t)}</select></label>${inp('f','Anecdote après la réponse (facultatif)',200)}</div><div class="joker"><button class="go" id="f-ok">Enregistrer</button><button type="button" data-do="cancel">Annuler</button></div></form>`
+:'<button class="go" data-do="new">Ajouter une question</button>'}<p id="msg" role="status"></p>
+<div class="filt"><label for="q-w">Chercher<input id="q-w" data-q="w" type="search" value="${esc(L.w)}"></label><label for="q-l">Âge<select id="q-l" data-q="l">${op({'':'Tous',...LL,tous:'Questions pour tous'},L.l)}</select></label><label for="q-t">Thème<select id="q-t" data-q="t">${op({'':'Tous',...TH},L.t)}</select></label><label for="q-s">Afficher<select id="q-s" data-q="s">${op({'':'Toutes',norm:'Normales',hard:'Difficiles',own:'Nos questions',off:'Écartées'},L.s)}</select></label></div>
+<div id="list"></div>`},
+pick:()=>{const F=fun(),p=P(),lieu=S.trip.on,tire=S.hz&&S.tire;S.tire=0;const fog=F&&S.sky=='brouillard',c=F&&p.ball?cibles():[],hard=!S.trip.on&&S.dif=='mix';
+return`<div class="turn">${pet(p.k)}<div><p>${final()?F?'Question finale, ça compte double !':'Question finale, 4 étapes en jeu':`Manche ${S.round} sur ${S.rounds}`}</p><h2 tabindex="-1">À toi, ${name(p)} !</h2><p>${S.hz?F?'Choisis ta voie et joue !':`Le hasard a choisi ${lieu?'le lieu':'le thème'}.`:F?'Choisis ta voie, puis '+(lieu?'un lieu.':'un thème.'):lieu?'Choisis un lieu proche.':'Choisis ton thème.'}</p></div></div>
+${F?`${S.sky?`<p class="sky"><b>${HALT[S.sky][0]}.</b> ${{vent:'Une étape de plus par bonne réponse.',verglas:'La paroi paie plus, mais glisse plus.',brouillard:'Thèmes cachés.',vf:'Vrai ou faux ?'}[S.sky]}</p>`:''}${p.snow?`<p class="sky"><b>Tu as reçu une boule de neige !</b> Tu répondras à l\'aveugle.</p>`:''}<div class="ways" role="group" aria-label="Voie"><button data-do="way" data-v="" aria-pressed="${!S.way}">Sentier<small>${et(gain(0))}, sans risque</small></button><button data-do="way" data-v="1" aria-pressed="${!!S.way}">Paroi<small>${et(gain(1))}${hard?', plus dur':''}<br>${S.rope?'Corde : zéro chute':`Raté : −${fall()}`}</small></button></div>`:''}
+<div class="grid themes${S.hz?' sort':''}${tire?' tire':''}">${S.th.map((t,i)=>fog?`<button class="fog" data-do="theme" data-v="${esc(t)}" aria-label="Thème mystère ${i+1}">?</button>`:`<button data-do="theme" data-v="${esc(t)}" style="--c:${S.trip.on?TC[i%4]:TI[t][0]}">${S.trip.on?`${esc(t)}<small>≈ ${Math.max(1,Math.round(S.thd[i]))} km</small>`:TH[t]}${S.hz?'<span class="jouer">Jouer</span>':''}${S.trip.on?PIN:TI[t][1]}</button>`).join('')}</div>
+${F&&(p.rope||c.length||S.note)?`<div class="joker bag">${S.note?`<p role="status">${S.note}</p>`:''}${S.aim?`<p>Sur qui ? À sa prochaine question, les réponses seront cachées sous la neige : choix à l'aveugle !</p>${c.map(i=>`<button data-do="hit" data-v="${i}">${name(S.pl[i])}</button>`).join('')}<button data-do="aim">Annuler</button>`:`${p.rope?`<button data-do="rope" aria-pressed="${!!S.rope}">M'encorder</button>`:''}${c.length?'<button data-do="aim">Boule de neige</button>':''}`}</div>`:''}${S.trip.on?'<button data-do="pos" style="margin-top:12px">Corriger notre position</button>':''}`},
+halt:()=>{const e=S.ev,p=S.pl[e.w];return e.k=='defi'?`<div class="halt">${pet(p.k)}<p>Défi du refuge</p><h2 tabindex="-1">${name(p)}, en scène !</h2><div class="q"><p>${DEFI[e.d]}</p></div><p>Les autres votent : pouce levé ou pouce baissé ?</p><div class="joker"><button class="go" data-do="defi" data-v="1">Réussi : +2</button><button data-do="defi" data-v="">Raté, mais bravo</button><button data-do="autre">Autre défi</button></div></div>`
+:`<div class="halt">${e.k=='vf'?pet(2):HALT[e.k][2]}<p>Manche ${S.round} sur ${S.rounds}</p><h2 tabindex="-1">${HALT[e.k][0]}</h2><p>${e.t}</p><div class="joker"><button class="go" data-do="go">On continue</button></div></div>`},
+ask:()=>{const p=P(),c=S.cur,q=c.q,done=c.r!=null,ok=c.r===0;
+return`<div class="meta"><p>${name(p)}${c.duo!=null?' et '+name(S.pl[c.duo]):''}, ${q.pl?esc('près d\'ici : '+q.pl):TH[q.t].toLowerCase()}${c.way?', par la paroi':''}</p><p id="left"></p></div><div class="q"><h2 tabindex="-1">${esc(q.q).replace(/\S+-\S+/g,"<span class=nb>$&</span>")}</h2>${c.prop?`<p class="prop">La marmotte affirme : «\u00a0${esc(c.prop)}\u00a0»</p>`:''}${c.end&&!done?'<div class="bar"><i id="bar"></i></div>':''}</div>
+${c.snow&&!done?'<p class="sky" style="margin:12px 0 0"><b>Les réponses sont sous la neige !</b> Choisis à l\'aveugle.</p>':''}<div class="grid ${p.l}${digits(q)&&!(c.snow&&!done)?' num':''}">${c.o.map((i,k)=>`<button data-do="ans" data-v="${i}" class="${done?i===0?'good':i===c.r?'bad':'off':c.cut.includes(i)?'off':c.snow?'snow':''}"${done||c.cut.includes(i)?' disabled':''}${c.snow&&!done?` aria-label="Réponse ${k+1}, sous la neige"><span class="sn">Réponse ${k+1}</span>`:`>${esc(q.a[i])}`}</button>`).join('')}</div>
+${done?`<div class="say"><div>${c.quip?`<p class="big" style="font-size:24px">${c.quip}</p><p><b>${ok?c.duo!=null?et(Math.ceil(worth()/2),' chacun'):et(worth(),' de plus'):c.saved?'La corde a tenu : aucune étape perdue.':c.fell?et(c.fell,' de moins'):c.way?'Au camp de base, rien à perdre !':c.r==-1?'Temps écoulé.':'On reste sur place.'}</b></p>`:`<p class="big" style="font-size:26px">${ok?c.duo!=null?`Bravo à vous deux ! ${et(Math.ceil(worth()/2),' chacun')}`:`Bravo ! ${et(worth())} de\u00a0plus`:c.r==-1?'Temps écoulé !':c.r==-3?'On passe !':'Raté, ce sera pour la prochaine !'}</p>`}${ok&&!c.prop?'':`<p>La bonne réponse : ${esc(c.real||q.a[0])}</p>`}${q.f?`<p>${esc(q.f)}</p>`:''}</div>${S.car?`<button data-do="fix">${ok?'Compter faux':'Compter juste'}</button>`:''}<button class="go" data-do="next">Continuer</button></div>`
+:c.ask?`<div class="joker"><p>Qui vient t'aider ?</p>${S.pl.map((x,i)=>i==S.turn?'':`<button data-do="mate" data-v="${i}">${name(x)}</button>`).join('')}<button data-do="duo">Annuler</button></div>`
+:S.car?'':`<div class="joker aide">${synth?'<button data-do="speak">Écouter</button>':''}${p.half&&c.o.length>2?'<button data-do="half" aria-label="Moitié-moitié">Moitié<span>-moitié</span></button>':''}${p.duo&&c.duo==null?'<button data-do="duo">Duo</button>':''}${p.swap?'<button data-do="swap" aria-label="Changer de question">Changer<span> de question</span></button>':''}</div>`}`},
+end:()=>{const r=S.pl.map(p=>({...p,rk:1+S.pl.filter(x=>x.s>p.s).length})).sort((a,b)=>b.s-a.s),w=r.filter(p=>p.rk==1).map(name),top=r.slice(0,3),pod=top.length>2?[top[1],top[0],top[2]]:top;
+return`<h2 tabindex="-1" style="text-align:center">${w.length>1?`Égalité au sommet entre ${w.slice(0,-1).join(', ')} et ${w.at(-1)} !`:`${w[0]} atteint le sommet !`}</h2><div class="pod">${pod.map(p=>`<div class="r${p.rk}">${pet(p.k)}<p style="--h:${[270,190,140][p.rk-1]}px"><span class="big">${p.rk==1?'1er':p.rk+'e'}</span>${name(p)}<br>${p.s} étape${p.s>1?'s':''}</p></div>`).join('')}</div>
+${r.slice(3).map(p=>`<p class="rest">${p.rk==1?'1er':p.rk+'e'} : ${name(p)}, ${p.s} étape${p.s>1?'s':''}</p>`).join('')}${fun()?`<ul class="prix" aria-label="Les prix du refuge">${(S.prix??=prix()).map((t,i)=>`<li>${pet(S.pl[i].k)}<span><b>${name(S.pl[i])}</b> : ${t}</span></li>`).join('')}</ul>`:''}<div class="joker" style="justify-content:center;margin-top:22px"><button class="go" data-do="${route()?'rev':'start'}">Revanche !</button><button data-do="home">Changer les joueurs</button></div>`}};
+
+const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const list=()=>{const el=$('list');if(!el)return;const L=S.lib,o=off(),mine=new Set(own().map(x=>x.id)),w=norm(L.w.trim());
+ const r=every().filter(x=>(!L.l||x.l==L.l)&&(!L.t||x.t==L.t)&&(!L.s||(L.s=='own'?mine.has(x.id):L.s=='off'?o.has(x.id):x.h===(L.s=='hard')))&&(!w||norm(x.q+(L.show?' '+x.a.join(' '):'')).includes(w)));
+ $('where').textContent='Vos ajouts sont enregistrés sur cet appareil seulement.';
+ el.innerHTML=`<div class="meta" style="align-items:center"><p>${r.length} question${r.length>1?'s':''}</p><button data-do="show" aria-pressed="${L.show}">${L.show?'Masquer les réponses':'Voir les réponses'}</button></div>${r.length?'':`<p class="say">${L.s=='own'?'Vous n\'avez pas encore ajouté de question ici.':L.s=='off'?'Aucune question écartée.':'Aucune question ne correspond à cette recherche.'}</p>`}${r.slice(0,L.n).map(x=>`<div class="item${o.has(x.id)?' out':''}"><div><p class="qq">${esc(x.q)}</p><p>${LL[x.l]}, ${TH[x.t].toLowerCase()}${x.h?', difficile':''}${o.has(x.id)?', écartée':''}</p>${L.show?`<p><b>${esc(x.a[0])}</b> / ${x.a.slice(1).map(esc).join(' / ')}</p>`:''}</div><div class="seg">${mine.has(x.id)?`<button data-do="edit" data-v="${esc(x.id)}">Modifier</button><button data-do="drop" data-v="${esc(x.id)}">Supprimer</button>`:`<button data-do="off" data-v="${esc(x.id)}">${o.has(x.id)?'Remettre':'Écarter'}</button>`}</div></div>`).join('')}${r.length>L.n?'<button data-do="more" style="margin-top:16px">Afficher plus</button>':''}`};
+const say=t=>{if($('msg'))$('msg').textContent=t};
+const guard=async(f,ok)=>{try{await f();if(ok)say(ok);list();return true}catch{say("L'enregistrement a échoué. Vérifiez la connexion, ou demandez le droit de modifier à la personne qui a partagé le jeu.")}};
+const draw=focus=>{if(focus)vue=performance.now();document.body.classList.toggle('lib',['lib','car','trip','pos'].includes(S.view));clearInterval(tick);document.body.classList.toggle('play',S.view!='setup');$('rules').hidden=S.view!='setup';$('rules').style.display=S.view=='setup'?'':'none';
+ tools();const g=['pick','ask','halt'].includes(S.view);for(const[k,v]of[['game',g],['fun',fun()],['asking',S.view=='ask'],['end',S.view=='end']])document.body.classList.toggle(k,v);
+ app.innerHTML=V[S.view]();document.body.classList.toggle('car',!!S.car);if(S.view=='car')carInfo();if(S.view=='trip'){sug('from');sug('to')}if(S.car&&['pick','halt'].includes(S.view)){app.insertAdjacentHTML('beforeend',`<p id="stat" role="status"></p><div class="joker ctl"><button data-do="pause">${S.pause?'Reprendre':'Pause'}</button>${Rec&&mic!='ok'?'<button data-do="remic">Relancer le micro</button>':''}</div>`);if(S.pause)status('En pause.')}
+ if(S.car&&S.view=='ask'){app.insertAdjacentHTML('beforeend',`<p id="stat" role="status"></p><div class="joker ctl"><button data-do="pause">${S.pause?'Reprendre':'Pause'}</button>${S.cur.r==null?`<button data-do="again">Répéter</button>${P().half&&S.cur.o.length>2?'<button data-do="half">Moitié-moitié</button>':''}${P().swap?'<button data-do="swap">Changer de question</button>':''}${S.trip.on&&S.pause?'<button data-do="pos">Corriger notre position</button>':''}${Rec&&mic!='ok'?'<button data-do="remic">Relancer le micro</button>':''}`:''}</div>`);if(S.pause)status('En pause.')}lanes();list();if(focus){app.querySelector('h2')?.focus({preventScroll:true});scrollTo(0,0)}
+ if(S.view=='ask'&&S.cur.end&&S.cur.r==null){const f=()=>{const ms=S.cur.end-Date.now();if(ms<=0)return answer(-1);$('left').textContent=Math.ceil(ms/1000)+' s';$('bar').style.width=ms/S.time/10+'%'};tick=setInterval(f,200);f()}};
+const themes=()=>{S.way='';S.rope=S.aim=false;S.note='';S.told=0;if(S.trip.on){const l=P().l,at=here(),sn=new Set(seen);let g=around(l,at,S.used,sn);if(!g.length){S.used=[];g=around(l,at,[],sn)}g=g.slice(0,4);if(S.hz)g=[one(g)];S.tire=1;S.th=g.map(x=>x.pl);S.thd=g.map(x=>x.d);S.view='pick';return}
+ const all=pool(P().l);let left=all.filter(x=>!S.used.includes(x.q));if(!left.length){const t=new Set(all.map(x=>x.q));S.used=S.used.filter(q=>!t.has(q));left=all}
+ // D'abord les thèmes qui ont encore de l'inédit, sur chaque voie si la paroi est plus dure
+ const vues=new Set(seen),deux=fun()&&S.dif=='mix',neuf=t=>{const r=left.filter(x=>x.t==t),ok=g=>!g.length||g.some(x=>!vues.has(x.q));return r.some(x=>!vues.has(x.q))+(deux&&ok(r.filter(x=>x.h))&&ok(r.filter(x=>!x.h)))};
+ const t=mix([...new Set(left.map(x=>x.t))]).map(t=>[t,neuf(t)]).sort((a,b)=>b[1]-a[1]);S.tire=1;S.th=S.hz?[t[0][0]]:[...t.filter(x=>x[0]=='f'&&x[1]),...t.filter(x=>x[0]!='f'||!x[1])].map(x=>x[0]).slice(0,4);S.view='pick'};
+const answer=v=>{const c=S.cur,p=P();if(c.r!=null)return;hush();c.r=v;if(v===0){const w=worth();if(c.duo!=null){p.s+=Math.ceil(w/2);S.pl[c.duo].s+=Math.ceil(w/2)}else p.s+=w;c.d=w;st(p,'ok');beep('good')}else if(c.way&&!c.rope&&!auVolant()){c.fell=Math.min(p.s,fall());p.s-=c.fell;if(c.fell)st(p,'fall');beep(c.fell&&!route()?'fall':'bad')}else{c.saved=!!c.rope;beep('bad')}
+ if(fun())c.quip=one(v===0?OK:route()?KO.filter(t=>!/GPS|vent|caillou/i.test(t)):c.fell?HOP:KO);draw();app.querySelector('.say button').focus({preventScroll:true});app.querySelector('.say').scrollIntoView({block:'nearest'})};
+const advance=()=>{++S.turn;if(S.car&&S.skip&&S.turn===S.drv)++S.turn;if(S.turn>=S.pl.length){S.turn=0;S.round++;S.sky=null;if(S.car&&S.skip&&S.drv===0)S.turn=1;if(fun()&&!final()){halt();beep('halt');return draw(1)}}if(S.round>S.rounds+1){S.view='end';S.turn=0;beep('end')}else themes();draw(1)};
+// Tire une question du thème (ou de n'importe lequel), en commençant par l'inédit
+const tirage=t=>{const l=P().l,F=fun();let all=(S.trip.on?TRIP.filter(x=>x.l.includes(l)&&(!t||x.pl==t)):pool(l).filter(x=>!t||x.t==t)).filter(x=>!S.used.includes(x.q));if(!all.length)return null;if(F&&S.dif=='mix'&&!S.trip.on){const v=all.filter(x=>S.way?x.h:!x.h);if(v.length)all=v}// Tout a déjà été posé : on reprend parmi les plus anciennes
+ const vues=new Set(seen);let c=all.filter(x=>!vues.has(x.q));if(!c.length){const n=new Map(seen.map((q,i)=>[q,i]));c=[...all].sort((a,b)=>n.get(a.q)-n.get(b.q)).slice(0,Math.ceil(all.length/4))}
+ const q=mix(c)[0];S.used.push(q.q);seen=[...seen.filter(x=>x!=q.q),q.q];save('pcg-seen',seen);return q};
+const vf=c=>{const q=c.q,v=Math.random()<.5;c.real=q.a[0];c.prop=v?q.a[0]:one(q.a.slice(1));c.q={...q,a:v?['Vrai','Faux']:['Faux','Vrai']};c.o=v?[0,1]:[1,0];if(c.snow)c.o=mix(c.o)};
+const A={
+pic:v=>{const u=S.pl.map(p=>p.k),p=S.pl[v];do p.k=(p.k+1)%6;while(u.length<6&&u.includes(p.k));keep();draw();app.querySelectorAll('.pic')[v].focus()},
+del:v=>{S.drv=null;S.pl.splice(v,1);keep();draw()},
+add:()=>{const k=[0,1,2,3,4,5].find(k=>!S.pl.some(p=>p.k==k))??0;S.pl.push({n:'',k,l:'enfants'});keep();draw();$('n'+(S.pl.length-1)).focus()},
+rounds:v=>{S.rounds=+v;keep();draw()},time:v=>{S.time=+v;keep();draw()},dif:v=>{S.dif=v;keep();draw()},drv:v=>{S.drv=+v;draw()},hz:v=>{S.hz=v=='1';keep();draw()},fun:v=>{S.fun=v=='1';keep();draw()},
+start:()=>{S.pause=false;const e=!S.trip.on&&S.pl.find(p=>!pool(p.l).length);if(e){S.view='lib';S.lib.s='off';S.lib.l=e.l;draw(1);return say('Toutes les questions de cet âge sont écartées : remettez-en quelques-unes pour jouer.')}keep();S.pl.forEach(p=>Object.assign(p,{s:0,half:1,duo:1,swap:1,rope:1,ball:1,snow:0,st:{}}));Object.assign(S,{sky:null,ev:null,prix:null,deck:[],dn:[],round:1,turn:0,used:[],cur:null});themes();beep('start');draw(1);if(S.car)setTimeout(carRun,700)},
+theme:t=>{const l=P().l,F=fun(),q=tirage(t);if(!q){themes();return draw(1)}
+ S.cur={q,o:mix(q.a.map((x,i)=>i)),cut:[],r:null,duo:null,end:S.time&&!route()&&l!='petits'?Date.now()+S.time*1000:0};if(F){const p=P(),c=S.cur;c.way=S.way?1:0;if(c.way)st(p,'par');if(S.way&&S.rope){c.rope=1;p.rope=0;st(p,'rope')}if(p.snow){c.snow=1;p.snow=0}
+  if(S.sky=='vf')vf(c)}
+ S.view='ask';draw(1);if(l=='petits'&&S.sound&&!S.car)speak()},
+way:v=>{S.way=v;if(!v)S.rope=false;draw();app.querySelector(`[data-do=way][data-v="${v}"]`).focus()},rope:()=>{S.rope=!S.rope;if(S.rope)S.way='1';draw();app.querySelector('[data-do=rope]').focus()},aim:()=>{S.aim=!S.aim;S.note='';draw()},
+hit:v=>{const p=P(),x=S.pl[v];p.ball=0;x.snow=1;st(p,'ball');st(x,'hit');S.aim=false;S.note=`Paf ! ${name(x)} ${one(route()?PAF.slice(1):PAF)}.`;if(!route())beep('paf');draw()},
+go:()=>{themes();draw(1)},defi:v=>{const p=S.pl[S.ev.w];if(v){p.s+=2;st(p,'def');beep('good')}A.go()},autre:()=>{newDefi();draw(1)},
+ans:v=>{answer(+v);if(S.car){S.pause=false;draw();carRun()}},speak,
+half:auto=>{P().half=0;const w=S.cur.o.filter(i=>i);S.cur.cut=mix(w).slice(1);draw();if(S.car&&auto!==1)carRun()},
+duo:()=>{S.cur.ask=!S.cur.ask;draw()},
+// Joker « autre question » : même thème et même voie ; les autres jokers déjà joués restent acquis
+swap:auto=>{const p=P(),c=S.cur;if(!p.swap||c.r!=null)return;let q=null;for(const t of[c.q.pl||c.q.t,...S.th])if(q=tirage(t))break;if(!q&&!S.trip.on)q=tirage();if(!q)return;p.swap=0;const cut=c.cut.length;Object.assign(c,{q,o:mix(q.a.map((x,i)=>i)),cut:[],ask:false,read:false,prop:null,real:null});if(cut)c.cut=mix(c.o.filter(i=>i)).slice(1);if(c.end)c.end=Date.now()+S.time*1000;if(fun()&&S.sky=='vf')vf(c);S.pause=false;draw(1);if(p.l=='petits'&&S.sound&&!S.car)speak();if(S.car&&auto!==1)carRun()},
+mate:v=>{P().duo=0;S.cur.duo=+v;S.cur.ask=false;draw()},
+next:()=>{S.pause=false;advance();if(S.car)carRun()},
+trip:()=>{S.drv=null;S.voix=false;S.view='trip';draw(1)},
+gps:async()=>{if(S.trip.gps){NATIVE.stopGps();S.trip.gps=false;S.trip.from=null;S.tf.from='';return draw()}
+ say('Recherche de votre position…');try{const move=at=>{if(S.trip.gps)S.trip.from={n:S.trip.from.n,...at}},at=await NATIVE.gps(move);if(S.view!='trip')return NATIVE.stopGps();
+  Object.assign(S.trip,{gps:true,from:{n:'',...at},to:null});const t=nearTown();if(km(at,t)>80){NATIVE.stopGps();S.trip.gps=false;S.trip.from=null;S.tf.from='';draw();return say('Vous semblez hors de France métropolitaine : le mode voyage ne couvre pas encore cet endroit.')}
+  S.trip.from.n=t.n;S.tf.from='Position GPS, près de '+town(t);draw()}catch(e){say(e.message=='refus'?"L'accès à la position est refusé. Autorisez-le dans les réglages du téléphone, ou tapez votre ville.":'Position introuvable pour le moment. Réessayez dehors, ou tapez votre ville.')}},
+town:(k,b)=>{if(k=='now'&&S.trip.gps){NATIVE.stopGps();S.trip.gps=false}const t=find(S.tf[k]).find(t=>town(t)==b.dataset.n);if(!t)return;if(k=='now'){S.trip.from=t;S.trip.t0=Date.now();return A.posok()}S.trip[k]=t;S.tf[k]=town(t);draw();save('pcg-trip',{from:S.trip.from,to:S.trip.to})},
+tripgo:v=>{const T=S.trip;for(const k of['from','to']){if(T[k]||!S.tf[k].trim())continue;const l=find(S.tf[k]);if(l.length==1)T[k]=l[0];else return say(l.length?'Touchez la bonne ville dans la liste proposée.':'Ville introuvable : essayez une ville plus grande à côté.')}
+ if(!T.from)return say('Indiquez d\'abord où vous êtes.');if(!v){if(S.drv==null)return say('Indiquez d\'abord qui conduit.');if(S.drv>=0){if(S.pl.length<3)return say('À deux, il ne reste personne pour jouer à l\'écran contre vous : choisissez « Jouer à la voix ».');S.absent={i:S.drv,p:S.pl.splice(S.drv,1)[0]};S.drv=-1}}
+ T.on=true;T.t0=Date.now();if(v){S.view='car';draw(1)}else A.start()},
+pos:()=>{S.back=S.view;S.tf.now='';S.view='pos';draw(1)},posok:()=>{S.view=S.back||'pick';if(S.view=='pick')themes();S.pause=false;draw(1);if(S.car)carRun()},
+car:()=>{S.drv=null;S.trip.on=false;S.view='car';draw(1)},mic:micTest,voix:()=>{hush();S.vb=S.view;S.view='voix';draw(1)},voixok:()=>{hush();S.view=S.vb=='car'?'car':'setup';draw(1)},
+vx:v=>{choix=v;save(MEM,v);delete panne[v];draw();[...app.querySelectorAll('.vx button')].find(b=>b.dataset.v==v)?.focus();$('vmsg').textContent='Lecture en cours…';talk('Bonjour ! En route pour le sommet. Quel animal siffle pour prévenir du danger ? La marmotte, bien sûr !',v).then(ok=>{if($('vmsg')&&choix==v)$('vmsg').textContent=ok?'':'Cette voix ne répond pas. Essayez-en une autre.'})},
+drive:async()=>{if(S.drv==null)return carInfo('Indiquez d\'abord qui conduit.');micOff();if(NATIVE&&mic!='ok'){mic=await NATIVE.mic()?'ok':'no';if(S.view!='car')return}S.trip.t0=Date.now();S.car=S.voix=true;S.skip=false;mute=false;hush();A.start();if(S.view=='lib')S.car=false},
+pause:()=>{S.pause=!S.pause;if(S.pause)carStop();draw();if(!S.pause)carRun()},again:()=>{S.pause=false;draw();carRun()},
+remic:()=>{carStop();micTest();const x=rec,k=cr;setTimeout(()=>{if(rec==x)micOff();if(k!=cr)return;S.pause=false;if(S.car){draw();carRun();if(mic!='ok')status('Le micro n\'est pas disponible. Touchez la réponse.')}},1500)},
+fix:()=>{const c=S.cur,p=P();carStop();c.heard='';if(c.r===0){c.r=-2;p.s-=c.d;c.fell=c.way&&!c.rope&&!auVolant()?Math.min(p.s,fall()):0;c.saved=!!c.rope;p.s-=c.fell}else{c.r=0;p.s+=(c.fell||0)+(c.d=worth());c.fell=0;c.saved=false}if(fun())c.quip=one(c.r===0?OK:KO.filter(t=>!/GPS|vent|caillou/i.test(t)));S.pause=false;draw();carRun()},
+lib:()=>{S.view='lib';draw(1)},
+new:()=>{S.form={id:'',q:'',g:'',w1:'',w2:'',w3:'',f:'',l:'tous',t:'f'};draw();$('f-q').focus()},cancel:()=>{S.form=null;draw()},
+edit:id=>{const x=own().find(x=>x.id==id);if(!x)return;const[g,w1,w2='',w3='']=x.a;S.form={id,q:x.q,g,w1,w2,w3,f:x.f,l:x.l,t:x.t,at:x.at};draw(1);$('f-q').focus()},
+drop:(id,b)=>{if(b.textContent=='Supprimer'){b.textContent='Confirmer ?';setTimeout(()=>b.textContent='Supprimer',3000)}else guard(()=>delOwn(id),'Question supprimée.')},
+off:id=>{const h=!off().has(id);guard(()=>setOff(id,h),h?'Question écartée : elle ne sortira plus.':'Question remise dans le jeu.')},
+show:()=>{S.lib.show=!S.lib.show;list()},more:()=>{S.lib.n+=40;list()},
+rev:()=>{carStop();rentre();S.car=S.pause=false;S.drv=null;S.view=S.trip.on&&!S.voix?'trip':'car';if(S.view=='trip')S.trip.on=false;S.pl.forEach(p=>p.s=0);draw(1)},
+home:()=>{rentre();S.drv=null;if(S.trip.gps){NATIVE?.stopGps();S.trip.gps=false;S.trip.from=null;S.tf.from=''}S.trip.on=false;carStop();S.car=S.pause=false;S.view='setup';S.pl.forEach(p=>p.s=0);draw(1)}};
+app.addEventListener('click',e=>{const b=e.target.closest('[data-do]');if(!b||b.disabled||e.detail>1&&performance.now()-vue<600)return;const k=b.dataset.do;A[k](b.dataset.v,b);
+ // En voiture, un geste du passager relance la voix là où on en est
+ if(S.car&&['theme','way','rope','hit','go','defi','autre'].includes(k)){if(k=='way'||k=='rope')S.told=2;if(S.pause){S.pause=false;draw()}carRun()}else if(k=='aim'&&S.car){cr++;hush();micOff()}});
+app.addEventListener('submit',async e=>{e.preventDefault();const f=S.form,a=[f.g,f.w1,f.w2,f.w3].map(v=>v.trim()).filter(Boolean),q=f.q.trim();
+ if(!q||!f.g.trim()||a.length<2)return say('Il faut une question, la bonne réponse et au moins une mauvaise.');if(new Set(a.map(norm)).size<a.length)return say('Deux réponses sont identiques.');
+ $('f-ok').disabled=true;const ok=await guard(()=>putOwn({id:f.id||Date.now().toString(36)+Math.random().toString(36).slice(2,8),l:f.l,t:f.t,q,a,f:f.f.trim(),at:f.at||Date.now()}));
+ if(ok){S.form=null;S.lib={...S.lib,l:'',t:'',w:'',s:'own'};draw();say('Question enregistrée.')}else if($('f-ok'))$('f-ok').disabled=false});
+app.addEventListener('input',e=>{const d=e.target.dataset;if(d.f){S.form[d.f]=e.target.value;return}if(d.t){S.tf[d.t]=e.target.value;if(d.t=='from'&&S.trip.gps){NATIVE.stopGps();S.trip.gps=false;const b=app.querySelector('[data-do=gps]');b.textContent='Utiliser le GPS';b.ariaPressed='false'}if(d.t!='now')S.trip[d.t]=null;return sug(d.t)}if(d.q){S.lib[d.q]=e.target.value;S.lib.n=40;return list()}const p=S.pl[e.target.dataset.i];if(!p)return;p[e.target.tagName=='SELECT'?'l':'n']=e.target.value;keep();if(e.target.tagName!='SELECT')lanes()});
+$('snd').onclick=()=>{if(S.car&&['pick','ask','halt'].includes(S.view))return A.pause();S.sound=!S.sound;if(!S.sound)hush();tools();keep()};
+$('quit').onclick=()=>{if(S.view=='end'||$('quit').dataset.sure)A.home();else{tools(1);setTimeout(()=>tools(),3000)}};
+addEventListener('resize',()=>S&&lanes());
+addEventListener('keydown',e=>{if(S?.view=='ask'&&S.cur.r==null&&/^[1-4]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey){const b=app.querySelectorAll('.grid button')[e.key-1];b?.click()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&S?.car&&!S.pause&&['ask','pick','halt'].includes(S.view))A.pause()});
+addEventListener('retour',()=>{if(S.view=='setup')NATIVE.quit();else if(S.view=='pos')A.posok();else if(S.view=='voix')A.voixok();else if(['pick','ask','halt'].includes(S.view))$('quit').click();else A.home()});
+const boot=d=>{S=d?.view?d:fresh();S.lib??={l:'',t:'',w:'',s:'',n:40,show:false};S.form??=null;if(!DIF[S.dif])S.dif='mix';S.fun??=true;S.deck??=[];S.dn??=[];S.dq??=[];S.absent??=null;S.drv??=null;if(!S.trip){const t=load('pcg-trip',{}),ok=x=>x&&typeof x.n=='string'&&isFinite(x.la)&&isFinite(x.lo)?x:null;S.trip={on:false,from:ok(t.from),to:ok(t.to),t0:0}}S.tf??={from:S.trip.from?town(S.trip.from):'',to:S.trip.to?town(S.trip.to):'',now:''};if(S.trip.gps&&!NATIVE)S.trip.gps=false;if(S.car){S.pause=true;}if(!Array.isArray(S.used))S.used=[];if(S.cur&&!S.cur.q?.a){S.cur=null;S.view='setup'}draw();};
+boot();
+}</script></body></html>
